@@ -1,4 +1,7 @@
 date,scheme_code,scheme_name,nav
+2026-11-29,100046,Aditya Birla Sun Life Liquid Fund,100.1950
+2026-11-29,100047,Aditya Birla Sun Life Liquid Fund,458.6389
+2026-11-29,100051,Aditya Birla Sun Life Liquid Fund,100.2629
 2026-11-29,100233,JM Liquid Fund,11.0118
 2026-11-29,100234,JM Liquid Fund,77.5526
 2026-11-29,100244,JM Liquid Fund,43.8956
@@ -9,8 +12,8 @@ date,scheme_code,scheme_name,nav
 2026-11-29,100546,Franklin India Liquid Fund,4289.1132
 2026-11-29,100547,Franklin India Liquid Fund,1000.0000
 2026-11-29,100548,Franklin India Liquid Fund,1039.1661
-2026-11-29,100813,UTI - Overnight Fund,1943.1867
-2026-11-29,100814,UTI - Overnight Fund,3771.9681
+2026-11-29,100813,UTI Overnight Fund - Regular Plan - Periodic IDCW,1943.1867
+2026-11-29,100814,UTI - Overnight  Fund - Regular Plan - Growth Option,3771.9681
 2026-11-29,100833,Kotak Liquid Fund,1283.5466
 2026-11-29,100835,Kotak Liquid Fund,5748.1444
 2026-11-29,100837,Nippon India Liquid Fund,6151.1744
@@ -29,22 +32,24 @@ date,scheme_code,scheme_name,nav
 2026-11-29,101078,JM Liquid Fund,10.4302
 2026-11-29,101184,LIC MF Liquid Fund,1000.1751
 2026-11-29,101185,LIC MF Liquid Fund,5143.2256
-2026-11-29,101407,BARODA BNP PARIBAS LIQUID FUND,3972.2000
-2026-11-29,101408,BARODA BNP PARIBAS LIQUID FUND,4814.2291
+2026-11-29,101206,SBI OVERNIGHT FUND,4469.9745
+2026-11-29,101407,Baroda BNP Paribas LIQUID FUND-Defunct Plan- IDCW Option,3972.2000
+2026-11-29,101408,Baroda BNP Paribas LIQUID FUND- Defunct Plan -Growth Option,4814.2291
 2026-11-29,101549,JM Liquid Fund,24.8326
 2026-11-29,101714,Tata Liquid Fund,1001.5157
 2026-11-29,101996,HDFC Overnight Fund,4086.5546
 2026-11-29,101997,HDFC Overnight Fund,1042.66
-2026-11-29,102007,UTI - Liquid Fund,114.8263
-2026-11-29,102008,UTI - Liquid Fund,106.9109
-2026-11-29,102009,UTI - Liquid Fund,423.7815
-2026-11-29,102010,UTI - Liquid Fund,122.9321
-2026-11-29,102011,UTI - Liquid Fund,109.805
-2026-11-29,102012,UTI - Liquid Fund,467.0076
-2026-11-29,102013,UTI - Liquid Fund,105.4176
+2026-11-29,102007,UTI Liquid Fund - Discontinued -Regular Plan Periodic Dividend Option,114.8263
+2026-11-29,102008,UTI Liquid Fund - Discontinued - Regular Plan - Monthly Dividend Option,106.9109
+2026-11-29,102009,UTI Liquid Fund - Discontinued - Regular Plan -Growth,423.7815
+2026-11-29,102010,UTI Liquid Fund - Regular Plan - Daily IDCW (Reinvestment),122.9321
+2026-11-29,102011,UTI Liquid Fund - Regular Plan - Monthly IDCW,109.805
+2026-11-29,102012,UTI Liquid Fund - Regular Plan - Growth Option,467.0076
+2026-11-29,102013,UTI Liquid Fund - Regular Plan - Weekly IDCW,105.4176
 2026-11-29,102442,Franklin India Liquid Fund- Institution,1054.7184
 2026-11-29,102443,Franklin India Liquid Fund- Institution,1000.0000
 2026-11-29,102672,Tata Liquid Fund,4480.7768
+2026-11-29,103140,SBI OVERNIGHT FUND,1429.4816
 2026-11-29,103225,Quant Liquid Fund,44.6852
 2026-11-29,103226,Quant Liquid Fund,12.5731
 2026-11-29,103227,Quant Liquid Fund,14.525
@@ -55,29 +60,40 @@ date,scheme_code,scheme_name,nav
 2026-11-29,103347,DSP Liquid Fund,4064.4967
 2026-11-29,103348,DSP Liquid Fund,1001.9269
 2026-11-29,103349,DSP Liquid Fund,1001.4663
-2026-11-29,103734,Quantum Liquid Fund,38.1883
-2026-11-29,103735,Quantum Liquid Fund,10.0197
-2026-11-29,103736,Quantum Liquid Fund,10.0090
+2026-11-29,103734,Quantum Liquid Fund - Direct Plan Growth Option,38.1883
+2026-11-29,103735,Quantum Liquid Fund - Direct Plan Monthly IDCW,10.0197
+2026-11-29,103736,Quantum Liquid Fund - Direct Plan Daily IDCW,10.0090
+2026-11-29,103885,Aditya Birla Sun Life Liquid Fund,106.3277
 2026-11-29,104484,Invesco India Liquid Fund,1002.7594
 2026-11-29,104485,Invesco India Liquid Fund,1019.5809
 2026-11-29,104486,Invesco India Liquid Fund,3912.8087
 2026-11-29,104488,Invesco India Liquid Fund,3440.8223
 2026-11-29,104489,Invesco India Liquid Fund,1005.0021
 2026-11-29,104492,Invesco India Liquid Fund,1003.511
+2026-11-29,105274,SBI LIQUID FUND,4488.0958
+2026-11-29,105275,SBI LIQUID FUND,1441.8645
+2026-11-29,105280,SBI LIQUID FUND,4446.0547
+2026-11-29,105281,SBI LIQUID FUND,1140.7391
+2026-11-29,105282,SBI LIQUID FUND,1379.1146
+2026-11-29,105283,SBI LIQUID FUND,1459.1124
 2026-11-29,108690,BANDHAN LIQUID Fund,3433.3211
 2026-11-29,108691,BANDHAN LIQUID Fund,1001.7487
 2026-11-29,108692,BANDHAN LIQUID Fund,1001.4161
 2026-11-29,108693,BANDHAN LIQUID Fund,1001.2670
-2026-11-29,109254,BANK OF INDIA LIQUID FUND,3280.2386
-2026-11-29,109255,BANK OF INDIA LIQUID FUND,1005.9498
+2026-11-29,109254,BANK OF INDIA Liquid Fund- Regular Plan- Growth,3280.2386
+2026-11-29,109255,BANK OF INDIA Liquid Fund- Regular Plan- Weekly IDCW,1005.9498
 2026-11-29,109349,Canara Robeco Liquid Fund,1005.5000
 2026-11-29,109350,Canara Robeco Liquid Fund,1000.6803
 2026-11-29,109351,Canara Robeco Liquid Fund,1000.6807
 2026-11-29,109353,Canara Robeco Liquid Fund,3425.0148
-2026-11-29,111704,BARODA BNP PARIBAS LIQUID FUND,3270.0180
-2026-11-29,111705,BARODA BNP PARIBAS LIQUID FUND,1000.6771
-2026-11-29,111707,BARODA BNP PARIBAS LIQUID FUND,1001.1996
-2026-11-29,111971,BANK OF INDIA LIQUID FUND,1005.0000
+2026-11-29,111644,Mirae Asset Liquid Fund,1153.2352
+2026-11-29,111645,Mirae Asset Liquid Fund,1152.9948
+2026-11-29,111646,Mirae Asset Liquid Fund,2981.5005
+2026-11-29,111647,Mirae Asset Liquid Fund,1066.4347
+2026-11-29,111704,Baroda BNP Paribas LIQUID FUND - Regular Plan - GROWTH OPTION,3270.0180
+2026-11-29,111705,Baroda BNP Paribas LIQUID FUND - Regular Plan - WEEKLY IDCW OPTION,1000.6771
+2026-11-29,111707,Baroda BNP Paribas LIQUID FUND - Regular Plan - DAILY IDCW OPTION,1001.1996
+2026-11-29,111971,BANK OF INDIA Liquid Fund- Regular Plan- Daily IDCW,1005.0000
 2026-11-29,112210,Axis Liquid Fund,3171.1861
 2026-11-29,112211,Axis Liquid Fund,1001.3998
 2026-11-29,112212,Axis Liquid Fund,1003.0267
@@ -91,6 +107,12 @@ date,scheme_code,scheme_name,nav
 2026-11-29,112713,Axis Liquid Fund,2883.7029
 2026-11-29,112714,Axis Liquid Fund,1001.2750
 2026-11-29,112715,Axis Liquid Fund,1001.7647
+2026-11-29,114297,SBI OVERNIGHT FUND,1399.9872
+2026-11-29,115398,Union Liquid Fund,2738.6388
+2026-11-29,115399,Union Liquid Fund,1001.7727
+2026-11-29,115400,Union Liquid Fund,1001.2576
+2026-11-29,115401,Union Liquid Fund,1001.4576
+2026-11-29,115402,Union Liquid Fund,1002.3748
 2026-11-29,115489,BANDHAN LIQUID Fund,1482.3007
 2026-11-29,115505,ICICI Prudential Liquid Fund -,195.6796
 2026-11-29,115991,Groww Liquid Fund,2752.9854
@@ -116,6 +138,10 @@ date,scheme_code,scheme_name,nav
 2026-11-29,118698,Nippon India Liquid Fund,1015.8166
 2026-11-29,118700,Nippon India Liquid Fund,1531.2381
 2026-11-29,118701,Nippon India Liquid Fund,7046.9338
+2026-11-29,118859,Mirae Asset Liquid Fund,3037.4938
+2026-11-29,118860,Mirae Asset Liquid Fund,1135.3421
+2026-11-29,118861,Mirae Asset Liquid Fund,1075.8332
+2026-11-29,118862,Mirae Asset Liquid Fund,1216.9450
 2026-11-29,118901,HSBC Liquid Fund,1001.3789
 2026-11-29,118902,HSBC Liquid Fund,2836.4411
 2026-11-29,118903,HSBC Liquid Fund,1002.8887
@@ -142,14 +168,30 @@ date,scheme_code,scheme_name,nav
 2026-11-29,119162,Navi Liquid Fund,10.0132
 2026-11-29,119163,Navi Liquid Fund,10.0129
 2026-11-29,119164,Navi Liquid Fund,30.9958
-2026-11-29,119368,BANK OF INDIA LIQUID FUND,1005.0000
-2026-11-29,119369,BANK OF INDIA LIQUID FUND,3314.8927
-2026-11-29,119370,BANK OF INDIA LIQUID FUND,1005.9596
-2026-11-29,119414,BARODA BNP PARIBAS LIQUID FUND,1002.0849
-2026-11-29,119415,BARODA BNP PARIBAS LIQUID FUND,3316.0791
-2026-11-29,119416,BARODA BNP PARIBAS LIQUID FUND,1220.5434
+2026-11-29,119301,Union Liquid Fund,1004.0984
+2026-11-29,119302,Union Liquid Fund,1001.6939
+2026-11-29,119303,Union Liquid Fund,2775.8956
+2026-11-29,119304,Union Liquid Fund,1002.1030
+2026-11-29,119305,Union Liquid Fund,1001.7942
+2026-11-29,119368,BANK OF INDIA Liquid Fund- Direct Plan- Daily IDCW,1005.0000
+2026-11-29,119369,BANK OF INDIA Liquid Fund- Direct Plan- Growth,3314.8927
+2026-11-29,119370,BANK OF INDIA Liquid Fund- Direct Plan- Weekly IDCW,1005.9596
+2026-11-29,119414,Baroda BNP Paribas LIQUID FUND - DIRECT PLAN - DAILY IDCW OPTION,1002.0849
+2026-11-29,119415,Baroda BNP Paribas LIQUID FUND - DIRECT PLAN - GROWTH OPTION,3316.0791
+2026-11-29,119416,Baroda BNP Paribas LIQUID FUND - DIRECT PLAN - WEEKLY IDCW OPTION,1220.5434
+2026-11-29,119568,Aditya Birla Sun Life Liquid Fund,465.0637
+2026-11-29,119569,Aditya Birla Sun Life Liquid Fund,100.1950
+2026-11-29,119570,Aditya Birla Sun Life Liquid Fund,100.2636
+2026-11-29,119571,Aditya Birla Sun Life Liquid Fund,139.8649
 2026-11-29,119764,Kotak Liquid Fund,1222.81
 2026-11-29,119766,Kotak Liquid Fund,5813.4298
+2026-11-29,119799,SBI LIQUID FUND,1386.0156
+2026-11-29,119800,SBI LIQUID FUND,4498.0123
+2026-11-29,119804,SBI LIQUID FUND,1468.8274
+2026-11-29,119805,SBI LIQUID FUND,1144.0484
+2026-11-29,119831,SBI OVERNIGHT FUND,1406.7227
+2026-11-29,119832,SBI OVERNIGHT FUND,1436.4655
+2026-11-29,119833,SBI OVERNIGHT FUND,4532.1481
 2026-11-29,119861,Tata Liquid Fund,4542.3620
 2026-11-29,119862,Tata Liquid Fund,1001.5187
 2026-11-29,120037,HSBC Liquid Fund,1001.576
@@ -162,7 +204,7 @@ date,scheme_code,scheme_name,nav
 2026-11-29,120197,ICICI Prudential Liquid Fund -,425.7458
 2026-11-29,120248,LIC MF Liquid Fund,1035.2975
 2026-11-29,120249,LIC MF Liquid Fund,5223.3183
-2026-11-29,120304,UTI - Liquid Fund,471.886
+2026-11-29,120304,UTI Liquid Fund - Direct Plan - Growth Option,471.886
 2026-11-29,120388,Axis Liquid Fund,1000.9560
 2026-11-29,120389,Axis Liquid Fund,3202.7198
 2026-11-29,120390,Axis Liquid Fund,1003.0441
@@ -175,26 +217,26 @@ date,scheme_code,scheme_name,nav
 2026-11-29,120535,Invesco India Liquid Fund,1073.4384
 2026-11-29,120536,Invesco India Liquid Fund,1082.5148
 2026-11-29,120537,Invesco India Liquid Fund,3949.7795
-2026-11-29,120558,UTI - Liquid Fund,106.5304
-2026-11-29,120777,UTI - Liquid Fund,106.916
-2026-11-29,120785,UTI - Overnight Fund,3815.6844
-2026-11-29,120786,UTI - Overnight Fund,2002.5242
-2026-11-29,120794,UTI - Liquid Fund,104.9588
+2026-11-29,120558,UTI Liquid Fund - Direct Plan - Daily IDCW (Reinvestment),106.5304
+2026-11-29,120777,UTI Liquid Fund - Direct Plan - Weekly IDCW,106.916
+2026-11-29,120785,UTI - Overnight Fund - Direct Plan - Growth Option,3815.6844
+2026-11-29,120786,UTI Overnight Fund - Direct Plan - Periodic IDCW,2002.5242
+2026-11-29,120794,UTI Liquid Fund - Direct Plan - Monthly IDCW,104.9588
 2026-11-29,120836,Quant Liquid Fund,13.1305
 2026-11-29,120837,Quant Liquid Fund,46.0422
 2026-11-29,120838,Quant Liquid Fund,15.7819
 2026-11-29,120839,Quant Liquid Fund,14.7272
-2026-11-29,124265,UTI - Overnight Fund,1370.8617
-2026-11-29,124266,UTI - Overnight Fund,1371.6621
+2026-11-29,124265,UTI Overnight Fund - Regular Plan - Daily IDCW,1370.8617
+2026-11-29,124266,UTI Overnight Fund - Direct Plan - Daily IDCW,1371.6621
 2026-11-29,125259,360 ONE Liquid Fund,2183.9000
 2026-11-29,125337,360 ONE Liquid Fund,1005.5386
 2026-11-29,125342,360 ONE Liquid Fund,1000.4171
 2026-11-29,125343,360 ONE Liquid Fund,1005.5513
 2026-11-29,125345,360 ONE Liquid Fund,2200.8875
 2026-11-29,125349,360 ONE Liquid Fund,1000.4171
-2026-11-29,133973,UTI - Liquid Fund,205.9227
-2026-11-29,134427,UTI - Liquid Fund,207.5294
-2026-11-29,135721,UTI - Liquid Fund,194.4368
+2026-11-29,133973,UTI Liquid Fund - Regular Plan - Annual IDCW,205.9227
+2026-11-29,134427,UTI Liquid Fund - Direct Plan - Annual IDCW,207.5294
+2026-11-29,135721,UTI Liquid Fund - Regular Plan - Quarterly IDCW,194.4368
 2026-11-29,138285,PGIM India Liquid Fund,100.304
 2026-11-29,138287,PGIM India Liquid Fund,115.4413
 2026-11-29,138288,PGIM India Liquid Fund,370.5968
@@ -209,22 +251,22 @@ date,scheme_code,scheme_name,nav
 2026-11-29,139388,Invesco India Liquid Fund,1000
 2026-11-29,139389,Invesco India Liquid Fund,1872.1141
 2026-11-29,139390,Invesco India Liquid Fund,1000
-2026-11-29,139534,Mahindra Manulife Liquid Fund,1001.6443
-2026-11-29,139535,Mahindra Manulife Liquid Fund,1316.5807
-2026-11-29,139536,Mahindra Manulife Liquid Fund,1003.5469
-2026-11-29,139537,Mahindra Manulife Liquid Fund,1852.1581
-2026-11-29,139538,Mahindra Manulife Liquid Fund,1874.8989
-2026-11-29,139541,Mahindra Manulife Liquid Fund,1009.9606
+2026-11-29,139534,Mahindra Manulife Liquid Fund - Regular Plan - Daily IDCW,1001.6443
+2026-11-29,139535,Mahindra Manulife Liquid Fund - Direct Plan - Daily IDCW,1316.5807
+2026-11-29,139536,Mahindra Manulife Liquid Fund - Direct Plan - Weekly IDCW,1003.5469
+2026-11-29,139537,Mahindra Manulife Liquid Fund - Regular Plan - Growth,1852.1581
+2026-11-29,139538,Mahindra Manulife Liquid Fund - Direct Plan -Growth,1874.8989
+2026-11-29,139541,Mahindra Manulife Liquid Fund - Regular Plan - Weekly IDCW,1009.9606
 2026-11-29,139582,BANDHAN LIQUID Fund,1.8503
 2026-11-29,139583,BANDHAN LIQUID Fund,1.0000
 2026-11-29,139584,BANDHAN LIQUID Fund,1.8503
 2026-11-29,139585,BANDHAN LIQUID Fund,1.0000
-2026-11-29,139838,UTI - Liquid Fund,115.7127
+2026-11-29,139838,UTI Liquid Fund - Regular Plan - Fortnightly IDCW,115.7127
 2026-11-29,139889,Franklin India Liquid Fund,18.2646
 2026-11-29,139890,Franklin India Liquid Fund,18.2646
 2026-11-29,139891,Franklin India Liquid Fund,10.0000
 2026-11-29,139892,Franklin India Liquid Fund,10.0000
-2026-11-29,140024,UTI - Liquid Fund,195.9974
+2026-11-29,140024,UTI Liquid Fund - Direct Plan - Quarterly IDCW,195.9974
 2026-11-29,140086,Nippon India ETF Nifty 1D Rate Liquid BeES,1000.0000
 2026-11-29,140176,Edelweiss Liquid Fund,3312.0055
 2026-11-29,140177,Edelweiss Liquid Fund,1187.0379
@@ -247,24 +289,32 @@ date,scheme_code,scheme_name,nav
 2026-11-29,140198,Edelweiss Liquid Fund,3567.6062
 2026-11-29,140199,Edelweiss Liquid Fund,2473.4586
 2026-11-29,140437,Navi Liquid Fund,10
-2026-11-29,140504,UTI - Liquid Fund,162.1076
-2026-11-29,140517,UTI - Liquid Fund,169.717
-2026-11-29,140913,UTI - Liquid Fund,115.7973
-2026-11-29,141065,Quantum Liquid Fund,10.0002
-2026-11-29,141066,Quantum Liquid Fund,37.8625
-2026-11-29,141067,Quantum Liquid Fund,10.0168
-2026-11-29,141768,UTI - Liquid Fund,170.9306
+2026-11-29,140504,UTI Liquid Fund - Direct Plan - Half-Yearly IDCW,162.1076
+2026-11-29,140517,UTI Liquid Fund - Regular Plan - Flexi IDCW,169.717
+2026-11-29,140913,UTI Liquid Fund - Direct Plan - Fortnightly IDCW,115.7973
+2026-11-29,141065,Quantum Liquid Fund - Regular Plan Daily IDCW,10.0002
+2026-11-29,141066,Quantum Liquid Fund - Regular Plan Growth Option,37.8625
+2026-11-29,141067,Quantum Liquid Fund - Regular Plan Monthly IDCW,10.0168
+2026-11-29,141768,UTI Liquid Fund - Direct Plan - Flexi IDCW,170.9306
 2026-11-29,142589,DSP NIFTY 1D Rate Liquid ETF,1000.0000
-2026-11-29,143260,Parag Parikh Liquid Fund,1577.2541
-2026-11-29,143261,Parag Parikh Liquid Fund,1009.4664
-2026-11-29,143262,Parag Parikh Liquid Fund,1009.5549
-2026-11-29,143263,Parag Parikh Liquid Fund,1000.5405
-2026-11-29,143264,Parag Parikh Liquid Fund,1000.5404
-2026-11-29,143265,Parag Parikh Liquid Fund,1001.9445
-2026-11-29,143266,Parag Parikh Liquid Fund,1001.9290
-2026-11-29,143269,Parag Parikh Liquid Fund,1590.8535
-2026-11-29,144475,UTI - Liquid Fund,143.4873
+2026-11-29,143260,Parag Parikh Liquid Fund- Regular Plan- Growth,1577.2541
+2026-11-29,143261,Parag Parikh Liquid Fund- Regular Plan- Monthly IDCW,1009.4664
+2026-11-29,143262,Parag Parikh Liquid Fund- Direct Plan- Monthly IDCW,1009.5549
+2026-11-29,143263,Parag Parikh Liquid Fund- Direct Plan- Daily Reinvestment of IDCW,1000.5405
+2026-11-29,143264,Parag Parikh Liquid Fund- Regular Plan- Daily Reinvestment of IDCW,1000.5404
+2026-11-29,143265,Parag Parikh Liquid Fund- Direct Plan- Weekly Reinvestment of IDCW,1001.9445
+2026-11-29,143266,Parag Parikh Liquid Fund- Regular Plan- Weekly Reinvestment of IDCW,1001.9290
+2026-11-29,143269,Parag Parikh Liquid Fund- Direct Plan- Growth,1590.8535
+2026-11-29,144475,UTI Liquid Fund - Regular Plan - Half-Yearly IDCW,143.4873
 2026-11-29,144947,ICICI Prudential BSE Liquid Rate ETF - IDCW,1000.0000
+2026-11-29,145481,ADITYA BIRLA SUN LIFE OVERNIGHT FUND,1493.7827
+2026-11-29,145482,ADITYA BIRLA SUN LIFE OVERNIGHT FUND,1000.3289
+2026-11-29,145483,ADITYA BIRLA SUN LIFE OVERNIGHT FUND,1000.0200
+2026-11-29,145485,ADITYA BIRLA SUN LIFE OVERNIGHT FUND,1000.3279
+2026-11-29,145486,ADITYA BIRLA SUN LIFE OVERNIGHT FUND,1507.6772
+2026-11-29,145487,ADITYA BIRLA SUN LIFE OVERNIGHT FUND,1000.0200
+2026-11-29,145488,ADITYA BIRLA SUN LIFE OVERNIGHT FUND,1000.3366
+2026-11-29,145489,ADITYA BIRLA SUN LIFE OVERNIGHT FUND,1000.3209
 2026-11-29,145535,ICICI Prudential Overnight Fund,1492.3056
 2026-11-29,145536,ICICI Prudential Overnight Fund,1502.1289
 2026-11-29,145537,ICICI Prudential Overnight Fund,1000.0050
@@ -281,18 +331,18 @@ date,scheme_code,scheme_name,nav
 2026-11-29,145827,Nippon India Overnight Fund,100.1736
 2026-11-29,145830,Nippon India Overnight Fund,100.0050
 2026-11-29,145833,Nippon India Overnight Fund,101.3381
-2026-11-29,145834,Motilal Oswal Liquid Fund,15.1344
-2026-11-29,145946,Motilal Oswal Liquid Fund,14.9443
-2026-11-29,145963,WhiteOak Capital Liquid Fund,1001.9023
-2026-11-29,145964,WhiteOak Capital Liquid Fund,1002.3698
-2026-11-29,145965,WhiteOak Capital Liquid Fund,1004.6161
-2026-11-29,145966,WhiteOak Capital Liquid Fund,1003.5042
-2026-11-29,145967,WhiteOak Capital Liquid Fund,1004.2026
-2026-11-29,145968,WhiteOak Capital Liquid Fund,1528.5030
-2026-11-29,145969,WhiteOak Capital Liquid Fund,1001.9025
-2026-11-29,145970,WhiteOak Capital Liquid Fund,1002.4212
-2026-11-29,145971,WhiteOak Capital Liquid Fund,1539.8889
-2026-11-29,145972,WhiteOak Capital Liquid Fund,1003.7665
+2026-11-29,145834,Motilal Oswal Liquid Fund - Direct Growth,15.1344
+2026-11-29,145946,Motilal Oswal Liquid Fund - Regular Growth,14.9443
+2026-11-29,145963,WhiteOak Capital Liquid Fund- Regular plan-Daily Reinvestment of Income Distribution cum capital withdrawal option (IDCW),1001.9023
+2026-11-29,145964,WhiteOak Capital Liquid Fund- Regular plan-Weekly Payout/ Reinvestment of Income Distribution cum capital withdrawal option (IDCW),1002.3698
+2026-11-29,145965,WhiteOak Capital Liquid Fund- Regular plan-Fortnightly Payout/ Reinvestment of Income Distribution cum capital withdrawal option (IDCW),1004.6161
+2026-11-29,145966,WhiteOak Capital Liquid Fund- Direct plan-Fortnightly Payout/ Reinvestment of Income Distribution cum capital withdrawal option (IDCW),1003.5042
+2026-11-29,145967,WhiteOak Capital Liquid Fund- Direct plan-Monthly  Payout/ Reinvestment of Income Distribution cum capital withdrawal option (IDCW),1004.2026
+2026-11-29,145968,WhiteOak Capital Liquid Fund- Regular plan-Growth Option,1528.5030
+2026-11-29,145969,WhiteOak Capital Liquid Fund- Direct plan-Daily Reinvestment of Income Distribution cum capital withdrawal option (IDCW),1001.9025
+2026-11-29,145970,WhiteOak Capital Liquid Fund- Direct plan-Weekly Payout/ Reinvestment of Income Distribution cum capital withdrawal option (IDCW),1002.4212
+2026-11-29,145971,WhiteOak Capital Liquid Fund- Direct plan-Growth Option,1539.8889
+2026-11-29,145972,WhiteOak Capital Liquid Fund- Regular plan-Monthly Payout/ Reinvestment of Income Distribution cum capital withdrawal option (IDCW),1003.7665
 2026-11-29,146061,DSP Overnight Fund,1483.8849
 2026-11-29,146062,DSP Overnight Fund,1493.1958
 2026-11-29,146063,DSP Overnight Fund,1001.7778
@@ -312,16 +362,16 @@ date,scheme_code,scheme_name,nav
 2026-11-29,146190,BANDHAN Overnight Fund,1000.0098
 2026-11-29,146191,BANDHAN Overnight Fund,1486.7814
 2026-11-29,146192,BANDHAN Overnight Fund,1000.3215
-2026-11-29,146218,Motilal Oswal Liquid Fund,10.5107
-2026-11-29,146220,Motilal Oswal Liquid Fund,10.0336
-2026-11-29,146222,Motilal Oswal Liquid Fund,10.4914
-2026-11-29,146223,Motilal Oswal Liquid Fund,10.0337
-2026-11-29,146224,Motilal Oswal Liquid Fund,10.0166
-2026-11-29,146226,Motilal Oswal Liquid Fund,10.0080
-2026-11-29,146227,Motilal Oswal Liquid Fund,10.0055
-2026-11-29,146228,Motilal Oswal Liquid Fund,10.0077
-2026-11-29,146229,Motilal Oswal Liquid Fund,10.0095
-2026-11-29,146230,Motilal Oswal Liquid Fund,10.0078
+2026-11-29,146218,Motilal Oswal Liquid Fund Direct - IDCW  Quarterly Payout/Reinvestment,10.5107
+2026-11-29,146220,Motilal Oswal Liquid Fund Regular - IDCW Monthly Payout/Reinvestment,10.0336
+2026-11-29,146222,Motilal Oswal Liquid Fund Regular - IDCW Quarterly Payout/Reinvestment,10.4914
+2026-11-29,146223,Motilal Oswal Liquid Fund Direct - IDCW Monthly Payout/Reinvestment,10.0337
+2026-11-29,146224,Motilal Oswal Liquid Fund Regular - IDCW Weekly Reinvestment,10.0166
+2026-11-29,146226,Motilal Oswal Liquid Fund Direct - IDCW Fortnightly Reinvestment,10.0080
+2026-11-29,146227,Motilal Oswal Liquid Fund Regular - IDCW Daily Reinvestment,10.0055
+2026-11-29,146228,Motilal Oswal Liquid Fund Direct - IDCW Reinvestment,10.0077
+2026-11-29,146229,Motilal Oswal Liquid Fund Direct - IDCW Weekly Reinvestment,10.0095
+2026-11-29,146230,Motilal Oswal Liquid Fund Regular - IDCW Fortnightly Reinvestment,10.0078
 2026-11-29,146675,Axis Overnight Fund,1475.8197
 2026-11-29,146676,Axis Overnight Fund,1001.6384
 2026-11-29,146677,Axis Overnight Fund,1001.4655
@@ -340,6 +390,12 @@ date,scheme_code,scheme_name,nav
 2026-11-29,146978,Tata Overnight Fund,1000.0000
 2026-11-29,146979,Tata Overnight Fund,1000.0000
 2026-11-29,146980,Tata Overnight Fund,1471.8898
+2026-11-29,146997,Union Overnight Fund,1456.3051
+2026-11-29,146998,Union Overnight Fund,1001.2621
+2026-11-29,147000,Union Overnight Fund,1001.2263
+2026-11-29,147002,Union Overnight Fund,1000.8116
+2026-11-29,147003,Union Overnight Fund,1467.3766
+2026-11-29,147006,Union Overnight Fund,1001.2341
 2026-11-29,147153,ITI Liquid Fund,1476.7035
 2026-11-29,147154,ITI Liquid Fund,1001.0000
 2026-11-29,147155,ITI Liquid Fund,1001.4207
@@ -351,12 +407,12 @@ date,scheme_code,scheme_name,nav
 2026-11-29,147162,ITI Liquid Fund,1487.2727
 2026-11-29,147163,ITI Liquid Fund,1001.4268
 2026-11-29,147164,ITI Liquid Fund,1001.7200
-2026-11-29,147193,Baroda BNP Paribas Overnight Fund,1457.2493
-2026-11-29,147194,Baroda BNP Paribas Overnight Fund,1000.0018
-2026-11-29,147195,Baroda BNP Paribas Overnight Fund,1000.7327
-2026-11-29,147196,Baroda BNP Paribas Overnight Fund,1464.4430
-2026-11-29,147197,Baroda BNP Paribas Overnight Fund,1000.0028
-2026-11-29,147198,Baroda BNP Paribas Overnight Fund,1001.2139
+2026-11-29,147193,Baroda BNP Paribas Overnight Fund - Regular Plan - Growth,1457.2493
+2026-11-29,147194,Baroda BNP Paribas Overnight Fund - Regular Plan - Daily IDCW,1000.0018
+2026-11-29,147195,Baroda BNP Paribas Overnight Fund - Direct Plan - Weekly IDCW,1000.7327
+2026-11-29,147196,Baroda BNP Paribas Overnight Fund - Direct Plan - Growth,1464.4430
+2026-11-29,147197,Baroda BNP Paribas Overnight Fund - Direct Plan - Daily IDCW,1000.0028
+2026-11-29,147198,Baroda BNP Paribas Overnight Fund - Regular Plan - Weekly IDCW,1001.2139
 2026-11-29,147211,Franklin India Overnight Fund,1000.0026
 2026-11-29,147212,Franklin India Overnight Fund,1000.0007
 2026-11-29,147213,Franklin India Overnight Fund,1449.2367
@@ -371,10 +427,10 @@ date,scheme_code,scheme_name,nav
 2026-11-29,147296,HSBC Overnight Fund,1000.6324
 2026-11-29,147300,HSBC Overnight Fund,1000.6198
 2026-11-29,147301,HSBC Overnight Fund,1000.6121
-2026-11-29,147441,Motilal Oswal Liquid Fund,14.7419
-2026-11-29,147442,Motilal Oswal Liquid Fund,10.0000
-2026-11-29,147443,Motilal Oswal Liquid Fund,10.0000
-2026-11-29,147444,Motilal Oswal Liquid Fund,14.4484
+2026-11-29,147441,Motilal Oswal Liquid Fund - Unclaimed Dividend- Upto 3 years,14.7419
+2026-11-29,147442,Motilal Oswal Liquid Fund - Unclaimed Dividend - Greater than 3 years,10.0000
+2026-11-29,147443,Motilal Oswal Liquid Fund - Unclaimed Redemption - Greater than 3 years,10.0000
+2026-11-29,147444,Motilal Oswal Liquid Fund - Unclaimed Redemption - Upto 3 years,14.4484
 2026-11-29,147450,Groww Overnight Fund,1435.3285
 2026-11-29,147451,Groww Overnight Fund,1002.4811
 2026-11-29,147452,Groww Overnight Fund,1215.4856
@@ -407,10 +463,10 @@ date,scheme_code,scheme_name,nav
 2026-11-29,147556,Edelweiss Overnight Fund,1364.9654
 2026-11-29,147557,Edelweiss Overnight Fund,1000.2628
 2026-11-29,147558,Edelweiss Overnight Fund,1379.3842
-2026-11-29,147563,Mahindra Manulife Overnight Fund,1446.2421
-2026-11-29,147564,Mahindra Manulife Overnight Fund,1442.6793
-2026-11-29,147565,Mahindra Manulife Overnight Fund,1432.0071
-2026-11-29,147566,Mahindra Manulife Overnight Fund,1270.0417
+2026-11-29,147563,Mahindra Manulife Overnight Fund - Direct Plan - Daily IDCW,1446.2421
+2026-11-29,147564,Mahindra Manulife Overnight Fund - Direct Plan -Growth,1442.6793
+2026-11-29,147565,Mahindra Manulife Overnight Fund - Regular Plan - Growth,1432.0071
+2026-11-29,147566,Mahindra Manulife Overnight Fund - Regular Plan - Daily IDCW,1270.0417
 2026-11-29,147569,Edelweiss Overnight Fund,1436.2247
 2026-11-29,147570,Edelweiss Overnight Fund,1441.9948
 2026-11-29,147600,PGIM India Overnight Fund,1429.5604
@@ -428,6 +484,14 @@ date,scheme_code,scheme_name,nav
 2026-11-29,147716,ITI Overnight Fund,1001.4762
 2026-11-29,147717,ITI Overnight Fund,1001.4616
 2026-11-29,147718,ITI Overnight Fund,1001.4551
+2026-11-29,147736,Mirae Asset Overnight Fund,1429.6052
+2026-11-29,147737,Mirae Asset Overnight Fund,1000.0247
+2026-11-29,147738,Mirae Asset Overnight Fund,1000.6292
+2026-11-29,147739,Mirae Asset Overnight Fund,1420.4232
+2026-11-29,147740,Mirae Asset Overnight Fund,1000.6140
+2026-11-29,147741,Mirae Asset Overnight Fund,1000.6236
+2026-11-29,147742,Mirae Asset Overnight Fund,1000.6212
+2026-11-29,147743,Mirae Asset Overnight Fund,1000.0070
 2026-11-29,147834,JM Overnight Fund,1000.7401
 2026-11-29,147835,JM Overnight Fund,1000.7576
 2026-11-29,147836,JM Overnight Fund,1404.4977
@@ -441,13 +505,13 @@ date,scheme_code,scheme_name,nav
 2026-11-29,147883,Invesco India Overnight Fund,1408.6461
 2026-11-29,147884,Invesco India Overnight Fund,1000.5303
 2026-11-29,147886,Invesco India Overnight Fund,1000.384
-2026-11-29,147936,BANK OF INDIA OVERNIGHT FUND,1413.9655
-2026-11-29,147948,BANK OF INDIA OVERNIGHT FUND,1000.4588
-2026-11-29,147949,BANK OF INDIA OVERNIGHT FUND,1000.4535
-2026-11-29,147950,BANK OF INDIA OVERNIGHT FUND,1000.9215
-2026-11-29,147951,BANK OF INDIA OVERNIGHT FUND,1418.3287
-2026-11-29,147952,BANK OF INDIA OVERNIGHT FUND,1000.0000
-2026-11-29,147953,BANK OF INDIA OVERNIGHT FUND,1000.0000
+2026-11-29,147936,BANK OF INDIA Overnight Fund Regular Plan Growth,1413.9655
+2026-11-29,147948,BANK OF INDIA Overnight Fund Direct Plan- Monthly IDCW,1000.4588
+2026-11-29,147949,BANK OF INDIA Overnight Fund Regular Plan- Monthly IDCW,1000.4535
+2026-11-29,147950,BANK OF INDIA Overnight Fund Direct Plan- Weekly IDCW,1000.9215
+2026-11-29,147951,BANK OF INDIA Overnight Fund Direct Plan Growth,1418.3287
+2026-11-29,147952,BANK OF INDIA Overnight Fund Direct Plan- Daily IDCW,1000.0000
+2026-11-29,147953,BANK OF INDIA Overnight Fund Regular Plan- Daily IDCW,1000.0000
 2026-11-29,148413,JM Liquid Fund,41.4437
 2026-11-29,148414,JM Liquid Fund,41.4437
 2026-11-29,148833,TRUSTMF Liquid Fund,1380.8608
@@ -469,16 +533,20 @@ date,scheme_code,scheme_name,nav
 2026-11-29,149409,ICICI Prudential Overnight Fund,1000.0000
 2026-11-29,149410,ICICI Prudential Overnight Fund,1325.3658
 2026-11-29,149411,ICICI Prudential Overnight Fund,1000.0000
-2026-11-29,149412,BANK OF INDIA OVERNIGHT FUND,1000.0000
-2026-11-29,149413,BANK OF INDIA OVERNIGHT FUND,1333.7090
-2026-11-29,149414,BANK OF INDIA OVERNIGHT FUND,1333.4704
-2026-11-29,149415,BANK OF INDIA OVERNIGHT FUND,1000.0000
+2026-11-29,149412,BANK OF INDIA Overnight Fund Unclaimed IDCW Plan - Greater than 3 Years,1000.0000
+2026-11-29,149413,BANK OF INDIA Overnight Fund Unclaimed Redemption Plan - Upto 3 Years,1333.7090
+2026-11-29,149414,BANK OF INDIA Overnight Fund Unclaimed IDCW Plan - Up to 3 Years,1333.4704
+2026-11-29,149415,BANK OF INDIA Overnight Fund Unclaimed Redemption Plan - Greater than 3 Years,1000.0000
 2026-11-29,149443,Franklin India Overnight Fund,13.2017
 2026-11-29,149444,Franklin India Overnight Fund,10.0000
 2026-11-29,149445,Franklin India Overnight Fund,10.0000
 2026-11-29,149446,Franklin India Overnight Fund,13.2017
-2026-11-29,149470,Mahindra Manulife Overnight Fund,1322.8655
-2026-11-29,149471,Mahindra Manulife Overnight Fund,1000.0000
+2026-11-29,149451,Union Overnight Fund,1000.0000
+2026-11-29,149452,Union Overnight Fund,1321.6594
+2026-11-29,149453,Union Overnight Fund,1000.0000
+2026-11-29,149454,Union Overnight Fund,1321.6604
+2026-11-29,149470,Mahindra Manulife Overnight Fund - Unclaimed Redemption/IDCW upto 3 years,1322.8655
+2026-11-29,149471,Mahindra Manulife Overnight Fund - Unclaimed Redemption/IDCW beyond 3 years,1000.0000
 2026-11-29,149476,Edelweiss Overnight Fund,1000
 2026-11-29,149477,Edelweiss Overnight Fund,1319.3465
 2026-11-29,149478,Edelweiss Overnight Fund,1319.3448
@@ -495,12 +563,12 @@ date,scheme_code,scheme_name,nav
 2026-11-29,149827,JM Overnight Fund,1073.9936
 2026-11-29,149828,JM Overnight Fund,1416.9881
 2026-11-29,149829,JM Overnight Fund,1411.3877
-2026-11-29,149988,Baroda BNP Paribas Overnight Fund,1000.0000
-2026-11-29,149989,Baroda BNP Paribas Overnight Fund,1313.9073
-2026-11-29,149990,Baroda BNP Paribas Overnight Fund,1000.0000
-2026-11-29,149991,Baroda BNP Paribas Overnight Fund,1313.9378
-2026-11-29,150368,NJ Overnight Fund,1284.3070
-2026-11-29,150369,NJ Overnight Fund,1289.8643
+2026-11-29,149988,Baroda BNP Paribas Overnight Fund - Plan C - Unclaimed IDCW - Greater than 3 years,1000.0000
+2026-11-29,149989,Baroda BNP Paribas Overnight Fund - Plan C - Unclaimed Redemption - Up to 3 years,1313.9073
+2026-11-29,149990,Baroda BNP Paribas Overnight Fund - Plan C - Unclaimed Redemption - Greater than 3 years,1000.0000
+2026-11-29,149991,Baroda BNP Paribas Overnight Fund - Plan C - Unclaimed IDCW - Up to 3 years,1313.9378
+2026-11-29,150368,NJ Overnight Fund - Regular Plan - Growth Option,1284.3070
+2026-11-29,150369,NJ Overnight Fund - Direct Plan - Growth Option,1289.8643
 2026-11-29,150499,HSBC Overnight Fund,1294.5985
 2026-11-29,150500,HSBC Overnight Fund,1000
 2026-11-29,150501,HSBC Overnight Fund,1000
@@ -512,6 +580,7 @@ date,scheme_code,scheme_name,nav
 2026-11-29,151193,quant Overnight Fund,12.73
 2026-11-29,151195,quant Overnight Fund,12.6751
 2026-11-29,151358,Kotak Nifty 1D Rate Liquid ETF,1134.3465
+2026-11-29,151533,Aditya Birla Sun Life CRISIL Liquid Overnight ETF,1000.0000
 2026-11-29,151833,Bajaj Finserv Liquid Fund,1256.2052
 2026-11-29,151834,Bajaj Finserv Liquid Fund,1035.7127
 2026-11-29,151835,Bajaj Finserv Liquid Fund,1034.6939
@@ -532,15 +601,21 @@ date,scheme_code,scheme_name,nav
 2026-11-29,151850,Bajaj Finserv Overnight Fund,1035.2340
 2026-11-29,151851,Bajaj Finserv Overnight Fund,1221.5500
 2026-11-29,151852,Bajaj Finserv Overnight Fund,1032.8859
+2026-11-29,151908,Mirae Asset Nifty 1D Rate Liquid ETF-IDCW,1000.0000
 2026-11-29,151927,LIC MF Liquid Fund,1002.9323
 2026-11-29,151928,LIC MF Liquid Fund,1245.3986
 2026-11-29,151930,LIC MF Liquid Fund,1267.3262
 2026-11-29,151932,LIC MF Liquid Fund,1132.5395
-2026-11-29,152116,NJ Overnight Fund,1120.4336
-2026-11-29,152298,Quantum Liquid Fund,12.0036
-2026-11-29,152299,Quantum Liquid Fund,10.0000
-2026-11-29,152300,Quantum Liquid Fund,11.5246
-2026-11-29,152301,Quantum Liquid Fund,10.0000
+2026-11-29,152116,NJ Overnight Fund - Unclaimed Redemption Plan - Upto 3 Years,1120.4336
+2026-11-29,152151,Helios Overnight Fund,1000.0000
+2026-11-29,152152,Helios Overnight Fund,1194.6796
+2026-11-29,152153,Helios Overnight Fund,1192.8535
+2026-11-29,152154,Helios Overnight Fund,1000.0000
+2026-11-29,152168,SBI NIFTY 1D Rate Liquid ETF - IDCW,1000.0000
+2026-11-29,152298,Quantum Liquid Fund - Unclaimed IDCW Plan Below 3 years,12.0036
+2026-11-29,152299,Quantum Liquid Fund - Unclaimed IDCW Plan Above 3 years,10.0000
+2026-11-29,152300,Quantum Liquid Fund - Unclaimed Redemption Plan Below 3 years,11.5246
+2026-11-29,152301,Quantum Liquid Fund - Unclaimed Redemption Plan Above 3 years,10.0000
 2026-11-29,152327,Zerodha CASE Nifty 1D Rate Liquid ETF,117.1552
 2026-11-29,152555,DSP BSE Liquid Rate ETF,1156.8594
 2026-11-29,152638,Bajaj Finserv Nifty 1D Rate Liquid ETF - Growth,1110.1073
@@ -549,6 +624,7 @@ date,scheme_code,scheme_name,nav
 2026-11-29,153021,Samco Overnight Fund,1112.0150
 2026-11-29,153035,Shriram Liquid Fund,1135.9341
 2026-11-29,153036,Shriram Liquid Fund,1132.7121
+2026-11-29,153045,Mirae Asset Nifty 1D Rate Liquid ETF - Growth,1115.1067
 2026-11-29,153280,Shriram Liquid Fund,1120.6797
 2026-11-29,153281,Shriram Liquid Fund,1000
 2026-11-29,153282,Shriram Liquid Fund,1108.0103
@@ -573,6 +649,7 @@ date,scheme_code,scheme_name,nav
 2026-11-29,153702,360 ONE Overnight Fund,1074.7985
 2026-11-29,153703,360 ONE Overnight Fund,1075.9957
 2026-11-29,153725,Nippon India Nifty 1D Rate Liquid ETF- Growth,1066.5965
+2026-11-29,153796,SBI NIFTY 1D Rate Liquid ETF - Growth,1067.1880
 2026-11-29,153883,The Wealth Company Liquid Fund,1074.6319
 2026-11-29,153884,The Wealth Company Liquid Fund,1002.5987
 2026-11-29,153885,The Wealth Company Liquid Fund,1002.7702
@@ -606,29 +683,29 @@ date,scheme_code,scheme_name,nav
 2026-11-29,154398,Shriram Overnight Fund,1000.0092
 2026-11-29,154399,Shriram Overnight Fund,1282.7697
 2026-11-29,154402,Shriram Overnight Fund,1001.9561
-2026-11-29,154413,Choice Overnight Fund,102.1526
-2026-11-29,154414,Choice Overnight Fund,100.1000
-2026-11-29,154415,Choice Overnight Fund,102.1084
-2026-11-29,154416,Choice Overnight Fund,100.1000
+2026-11-29,154413,Choice Overnight Fund - Growth Option - Direct Plan,102.1526
+2026-11-29,154414,Choice Overnight Fund - Daily IDCW Option - Regular Plan,100.1000
+2026-11-29,154415,Choice Overnight Fund - Growth Option - Regular Plan,102.1084
+2026-11-29,154416,Choice Overnight Fund - Daily IDCW Option - Direct Plan,100.1000
 2026-11-29,154466,UTI Nifty 1D Rate Liquid ETF - Growth,1018.8849
 2026-11-29,154521,Abakkus Liquid Fund,102.1736
-2026-11-29,154581,ASK Liquid Fund,1015.3259
-2026-11-29,154583,ASK Liquid Fund,1000.9925
-2026-11-29,154586,ASK Liquid Fund,1000.1188
-2026-11-29,154589,ASK Liquid Fund,1015.7106
-2026-11-29,154590,ASK Liquid Fund,1006.4024
-2026-11-29,154591,ASK Liquid Fund,1000.1153
-2026-11-29,154592,ASK Liquid Fund,1006.3812
+2026-11-29,154581,ASK Liquid Fund Regular Growth,1015.3259
+2026-11-29,154583,ASK Liquid Fund Direct Weekly IDCW,1000.9925
+2026-11-29,154586,ASK Liquid Fund Regular Daily IDCW,1000.1188
+2026-11-29,154589,ASK Liquid Fund Direct Growth,1015.7106
+2026-11-29,154590,ASK Liquid Fund Regular Monthly IDCW,1006.4024
+2026-11-29,154591,ASK Liquid Fund Direct Daily IDCW,1000.1153
+2026-11-29,154592,ASK Liquid Fund Direct Monthly IDCW,1006.3812
 2026-11-29,154605,Kotak Liquid Fund,1013.9332
 2026-11-29,154606,Kotak Liquid Fund,1018.7179
-2026-11-29,154624,Choice Overnight Fund,101.6089
+2026-11-29,154624,Choice Overnight Fund -Direct -Unclaimed Less than 3 years Redemption Plan,101.6089
 2026-11-29,154640,JioBlackRock Overnight Fund,1014.0474
 2026-11-29,154645,JioBlackRock Liquid Fund,1016.7861
 2026-11-29,154705,Monarch Overnight Fund,1000.6072
 2026-11-29,154706,Monarch Overnight Fund,1011.9603
 2026-11-29,154711,Monarch Overnight Fund,1011.8262
-2026-11-29,154736,LAKSHYA OVERNIGHT FUND,1010.362
-2026-11-29,154737,LAKSHYA OVERNIGHT FUND,1010.1432
+2026-11-29,154736,LAKSHYA OVERNIGHT FUND-Direct,1010.362
+2026-11-29,154737,LAKSHYA OVERNIGHT FUND-Regular,1010.1432
 2026-11-29,154780,Carnelian Liquid Fund,1006.3681
 2026-11-29,154781,Carnelian Liquid Fund,1000
 2026-11-29,154782,Carnelian Liquid Fund,1006.4523
