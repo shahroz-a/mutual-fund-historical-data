@@ -8,8 +8,8 @@ date,scheme_code,scheme_name,nav
 2026-12-02,100051,Aditya Birla Sun Life Liquid Fund -weekly IDCW,100.3123
 2026-12-02,100057,Aditya Birla Sun Life Gilt Fund -Regular - Quarterly IDCW,10.6207
 2026-12-02,100058,Aditya Birla Sun Life Gilt Fund  - Growth - Regular Plan,81.4708
-2026-12-02,100063,Aditya Birla Sun Life MNC Fund,203.64
-2026-12-02,100064,Aditya Birla Sun Life MNC Fund,1266.28
+2026-12-02,100063,Aditya Birla Sun Life MNC Fund - Regular - IDCW,203.64
+2026-12-02,100064,Aditya Birla Sun Life MNC Fund - Growth - Regular Plan,1266.28
 2026-12-02,100077,DSP Medium Term Fund - IDCW,11.6672
 2026-12-02,100078,DSP Medium Term Fund - Growth,86.5418
 2026-12-02,100079,DSP Medium Term Fund - IDCW - Monthly,11.1542
@@ -68,7 +68,7 @@ date,scheme_code,scheme_name,nav
 2026-12-02,100354,ICICI Prudential ELSS - Tax Saver Fund - Growth,974.64
 2026-12-02,100355,ICICI Prudential Aggressive Hybrid Fund - Monthly IDCW,43.46
 2026-12-02,100356,ICICI Prudential Aggressive Hybrid Fund - Growth,417.13
-2026-12-02,100363,ICICI Prudential Technology Fund,187.00
+2026-12-02,100363,ICICI Prudential Technology Fund - Growth,187.00
 2026-12-02,100365,ICICI Prudential Long Term Fund - Growth,91.1424
 2026-12-02,100367,ICICI Prudential Long Term Fund - Quarterly IDCW,12.1068
 2026-12-02,100368,ICICI Prudential Gilt Fund - IDCW,17.5181
@@ -103,9 +103,9 @@ date,scheme_code,scheme_name,nav
 2026-12-02,100497,Templeton India Value Fund - IDCW,93.4754
 2026-12-02,100519,Franklin India Flexi Cap Fund - IDCW,64.9116
 2026-12-02,100520,Franklin India Flexi Cap Fund - Growth,1677.6122
-2026-12-02,100521,Franklin India Technology Fund,39.1766
-2026-12-02,100522,Franklin India Technology Fund,487.1123
-2026-12-02,100524,Franklin India Opportunities Fund,34.7636
+2026-12-02,100521,Franklin India Technology Fund - IDCW,39.1766
+2026-12-02,100522,Franklin India Technology Fund-Growth,487.1123
+2026-12-02,100524,Franklin INDIA OPPORTUNITIES FUND - IDCW,34.7636
 2026-12-02,100525,Franklin India ELSS Tax Saver Fund - IDCW,63.3364
 2026-12-02,100526,Franklin India ELSS Tax Saver Fund-Growth,1498.8846
 2026-12-02,100527,Franklin India Corporate Debt Fund - Plan A - Annual - IDCW,17.1103
@@ -137,7 +137,7 @@ date,scheme_code,scheme_name,nav
 2026-12-02,100639,SBI Medium to Long Term Fund-REGULAR PLAN-Growth,73.8255
 2026-12-02,100640,SBI Medium to Long Term Fund-REGULAR PLAN-Bonus,44.7316
 2026-12-02,100641,SBI ULTRA SHORT TERM FUND - REGULAR PLAN - GROWTH,6507.3528
-2026-12-02,100643,SBI TECHNOLOGY OPPORTUNITIES FUND,124.6973
+2026-12-02,100643,SBI Technology Opportunities Fund - Regular Plan - Income Distribution cum Capital Withdrawal Option (IDCW),124.6973
 2026-12-02,100644,SBI Healthcare Opportunities Fund - Regular Plan - Income Distribution cum Capital Withdrawal Option (IDCW),352.9875
 2026-12-02,100645,SBI Consumption Opportunities Fund - Regular Plan - Income Distribution cum Capital Withdrawal Option (IDCW),167.1049
 2026-12-02,100646,UTI - Unit Linked Insurance Plan,43.7831
@@ -193,7 +193,7 @@ date,scheme_code,scheme_name,nav
 2026-12-02,100875,HDFC Liquid Fund - IDCW Daily,1019.82
 2026-12-02,100876,HDFC Liquid Fund - IDCW Monthly,1026.6304
 2026-12-02,100900,HDFC Childrens Fund - Growth Plan,296.886
-2026-12-02,100915,SBI CONTRA FUND,66.8771
+2026-12-02,100915,SBI Contra Fund - Regular Plan - Income Distribution cum Capital Withdrawal Option (IDCW),66.8771
 2026-12-02,100927,SBI Conservative Hybrid Fund - Regular Plan - Monthly Income Distribution cum Capital Withdrawal Option (IDCW),20.8439
 2026-12-02,100928,SBI Conservative Hybrid Fund - Regular Plan - Quarterly Income Distribution cum Capital Withdrawal Option (IDCW),22.1842
 2026-12-02,100929,SBI Conservative Hybrid Fund - Regular Plan - Annual Income Distribution cum Capital Withdrawal Option (IDCW),27.1319
@@ -213,14 +213,14 @@ date,scheme_code,scheme_name,nav
 2026-12-02,101066,quant Mid Cap Fund - IDCW Option - Regular Plan,75.849
 2026-12-02,101069,quant Aggressive Hybrid Fund-IDCW Option - Regular Plan,63.7926
 2026-12-02,101070,quant Aggressive Hybrid Fund - Growth Option - Regular Plan,462.51
-2026-12-02,101071,Quant Multi Asset Allocation Fund,145.9816
-2026-12-02,101072,Quant Multi Asset Allocation Fund,159.2488
+2026-12-02,101071,quant Multi Asset Allocation Fund - IDCW Option - Regular Plan,145.9816
+2026-12-02,101072,quant Multi Asset Allocation Fund-GROWTH OPTION - Regular Plan,159.2488
 2026-12-02,101078,JM Liquid Fund (Regular) - Daily IDCW,10.4302
 2026-12-02,101083,HDFC Gilt Fund - Growth Plan,56.8409
 2026-12-02,101084,HDFC Gilt Fund - IDCW Plan,12.093
 2026-12-02,101127,ICICI Prudential Children's Fund - Regular Plan,325.69
-2026-12-02,101143,ICICI Prudential Multi Asset Allocation Fund,33.8910
-2026-12-02,101144,ICICI Prudential Multi Asset Allocation Fund,809.2063
+2026-12-02,101143,ICICI Prudential Multi Asset Allocation Fund - IDCW,33.8910
+2026-12-02,101144,ICICI Prudential Multi Asset Allocation Fund - Growth,809.2063
 2026-12-02,101161,Nippon India Multi Cap Fund-Growth Plan-Growth Option,306.8432
 2026-12-02,101162,Nippon India Multi Cap Fund-Growth Plan-Bonus Option,306.8432
 2026-12-02,101163,NIPPON INDIA MULTI CAP FUND - IDCW Option,60.4454
@@ -261,7 +261,7 @@ date,scheme_code,scheme_name,nav
 2026-12-02,101408,Baroda BNP Paribas LIQUID FUND- Defunct Plan -Growth Option,4816.6940
 2026-12-02,101491,Tata Childrens Fund -Regular Plan-Growth Option,57.4083
 2026-12-02,101525,HDFC Nifty 50 Index Fund - Growth Plan,245.2972
-2026-12-02,101530,SBI LARGE & MIDCAP FUND,292.7265
+2026-12-02,101530,SBI Large & Midcap Fund - Regular Plan - Income Distribution cum Capital Withdrawal Option (IDCW),292.7265
 2026-12-02,101538,Sundaram Mid Cap Fund Regular Plan - Income Distribution cum Capital Withdrawal (IDCW),63.5436
 2026-12-02,101539,Sundaram Mid Cap Fund Regular Plan - Growth,1472.3352
 2026-12-02,101547,Tata Short Term Bond Fund- Regular Plan - Monthly Payout of IDCW Option,22.8807
@@ -281,8 +281,8 @@ date,scheme_code,scheme_name,nav
 2026-12-02,101619,ICICI Prudential Ultra Short to Short Term Fund - Growth,591.8764
 2026-12-02,101635,DSP Large Cap Fund - Regular Plan - Growth,488.4840
 2026-12-02,101636,DSP Large Cap Fund - Regular Plan - IDCW,24.9060
-2026-12-02,101656,Franklin India Dynamic Asset Allocation Active Fund of Funds,172.6418
-2026-12-02,101657,Franklin India Dynamic Asset Allocation Active Fund of Funds,40.9061
+2026-12-02,101656,Franklin India Dynamic Asset Allocation Active Fund of Funds-Growth,172.6418
+2026-12-02,101657,Franklin India Dynamic Asset Allocation Active Fund of funds - IDCW,40.9061
 2026-12-02,101659,Tata Nifty 50 Index Fund -Regular Plan,160.4807
 2026-12-02,101665,Nippon India Short Term Fund-Growth Plan,56.4765
 2026-12-02,101667,NIPPON INDIA SHORT TERM FUND - MONTHLY IDCW Option,11.5007
@@ -293,8 +293,8 @@ date,scheme_code,scheme_name,nav
 2026-12-02,101705,ICICI Prudential BSE Sensex ETF,963.3562
 2026-12-02,101706,ICICI Prudential Multi Cap Fund - IDCW,33.59
 2026-12-02,101714,Tata Liquid Fund- Regular Plan - Daily Reinvestment of IDCW Option,1001.5157
-2026-12-02,101737,Aditya Birla Sun Life Dividend Yield Fund,24.56
-2026-12-02,101738,Aditya Birla Sun Life Dividend Yield Fund,447.45
+2026-12-02,101737,Aditya Birla Sun Life Dividend Yield Fund -REGULAR - IDCW,24.56
+2026-12-02,101738,Aditya Birla Sun Life Dividend Yield Fund - Growth - Regular Plan,447.45
 2026-12-02,101746,Tata S&P BSE Sensex Index Fund -Regular Plan,210.9140
 2026-12-02,101758,ICICI Prudential Short Term Fund - Growth Option,64.6449
 2026-12-02,101762,HDFC Flexi Cap Fund - Growth Plan,2199.488
@@ -372,10 +372,10 @@ date,scheme_code,scheme_name,nav
 2026-12-02,102054,SBI Medium Term Fund - Regular Plan - Income Distribution cum Capital Withdrawal Option (IDCW),21.0879
 2026-12-02,102133,ICICI Prudential Multi Sector Passive FOF - Growth,177.9609
 2026-12-02,102134,ICICI Prudential Multi Sector Passive FOF - IDCW,138.6540
-2026-12-02,102135,ICICI Prudential Aggressive Hybrid Active FOF,235.0629
-2026-12-02,102136,ICICI Prudential Aggressive Hybrid Active FOF - Dividend Option,182.2179
-2026-12-02,102137,ICICI Prudential Dynamic Asset Allocation Active FOF,127.2447
-2026-12-02,102138,ICICI Prudential Dynamic Asset Allocation Active FOF- Dividend,97.7867
+2026-12-02,102135,ICICI Prudential Aggressive Hybrid Active FOF - Growth,235.0629
+2026-12-02,102136,ICICI Prudential Aggressive Hybrid Active FOF - IDCW,182.2179
+2026-12-02,102137,ICICI Prudential Dynamic Asset Allocation Active FOF - Growth,127.2447
+2026-12-02,102138,ICICI Prudential Dynamic Asset Allocation Active FOF - IDCW,97.7867
 2026-12-02,102139,ICICI Prudential Income Plus Arbitrage Omni FOF - Growth,67.3763
 2026-12-02,102140,ICICI Prudential Income plus Arbitrage Omni FOF - IDCW,51.7005
 2026-12-02,102141,ICICI Prudential Diversified Debt Strategy Active FOF - Growth,47.9358
@@ -410,7 +410,7 @@ date,scheme_code,scheme_name,nav
 2026-12-02,102398,UTI-Transportation and Logistics  Fund-Growth Option,302.6206
 2026-12-02,102401,UTI Banking and Financial Services Fund - Regular Plan - Growth Option,211.3105
 2026-12-02,102402,UTI Banking and Financial Services Fund - Regular Plan - IDCW,82.241
-2026-12-02,102414,SBI CONTRA FUND,385.6691
+2026-12-02,102414,SBI CONTRA FUND - REGULAR PLAN -GROWTH,385.6691
 2026-12-02,102428,Tata Value Fund Regular Plan - Payout of IDCW-Option B(10%),120.9945
 2026-12-02,102431,Nippon India Pharma Fund-Growth Plan-Growth Option,601.0872
 2026-12-02,102432,Nippon India Pharma Fund-Growth Plan-Bonus Option,601.0872
@@ -447,8 +447,8 @@ date,scheme_code,scheme_name,nav
 2026-12-02,102541,UTI Ultra Short to Short Term Fund - Discontinued - Quarterly Dividend Option,2410.1106
 2026-12-02,102544,UTI Ultra Short to Short Term Fund - Regular Plan - Growth Option,3853.8799
 2026-12-02,102545,UTI Ultra Short to Short Term Fund - Regular Plan - Bonus Option,3221.0234
-2026-12-02,102573,Kotak Multi Asset Omni FOF,242.341
-2026-12-02,102574,Kotak Multi Asset Omni FOF,248.963
+2026-12-02,102573,Kotak Multi Asset Omni FOF - Payout of Income Distribution cum capital withdrawal option,242.341
+2026-12-02,102574,Kotak Multi Asset Omni FOF - Growth- Regular,248.963
 2026-12-02,102591,Kotak Ultra Short Term Fund -Growth,46.5077
 2026-12-02,102592,Kotak Ultra Short Term Fund -Monthly Payout of Income Distribution cum capital withdrawal option,10.7321
 2026-12-02,102594,ICICI Prudential Value Fund (erstwhile Value Discovery Fund) - Growth,484.78
@@ -462,10 +462,10 @@ date,scheme_code,scheme_name,nav
 2026-12-02,102751,Nippon India Consumption Fund-Growth Plan-Growth Option,194.8655
 2026-12-02,102752,Nippon India Consumption Fund-Growth Plan-Bonus Option,194.8655
 2026-12-02,102753,NIPPON INDIA CONSUMPTION FUND - IDCW Option,35.2171
-2026-12-02,102756,SBI FOCUSED FUND,412.8575
+2026-12-02,102756,SBI FOCUSED FUND - REGULAR PLAN -GROWTH,412.8575
 2026-12-02,102760,HDFC Focused Fund - GROWTH PLAN,250.301
 2026-12-02,102761,HDFC Focused Fund - IDCW PLAN,25.448
-2026-12-02,102765,SBI FOCUSED FUND,75.5152
+2026-12-02,102765,SBI Focused Fund - Regular Plan - Income Distribution cum Capital Withdrawal Option (IDCW),75.5152
 2026-12-02,102766,Aditya Birla Sun Life Dynamic Term Fund -Regular - Quarterly IDCW,10.7204
 2026-12-02,102767,Aditya Birla Sun Life Dynamic Term Fund - Growth - Regular Plan,49.2908
 2026-12-02,102823,SBI HEALTHCARE OPPORTUNITIES FUND - REGULAR PLAN -GROWTH,560.3438
@@ -489,7 +489,7 @@ date,scheme_code,scheme_name,nav
 2026-12-02,102942,SBI Midcap Fund - Regular Plan - Income Distribution cum Capital Withdrawal Option (IDCW),96.3297
 2026-12-02,102947,HDFC Aggressive Hybrid Fund - IDCW Plan,15.637
 2026-12-02,102948,HDFC Aggressive Hybrid Fund - Growth Plan,119.449
-2026-12-02,103024,SBI LARGE & MIDCAP FUND,647.9314
+2026-12-02,103024,SBI LARGE & MIDCAP FUND- REGULAR PLAN -Growth,647.9314
 2026-12-02,103025,UTI Dividend Yield Fund - Regular Plan - IDCW,34.4114
 2026-12-02,103026,UTI-Dividend Yield Fund.-Growth,182.8311
 2026-12-02,103034,SBI MNC FUND - REGULAR PLAN -GROWTH,421.0988
@@ -513,7 +513,7 @@ date,scheme_code,scheme_name,nav
 2026-12-02,103146,SBI Comma Fund - Regular Plan - Income Distribution cum Capital Withdrawal Option (IDCW),64.9088
 2026-12-02,103149,ICICI Prudential Infrastructure Fund - Growth,196.78
 2026-12-02,103150,ICICI Prudential Infrastructure Fund - IDCW,27.71
-2026-12-02,103151,Franklin India Opportunities Fund,260.5862
+2026-12-02,103151,Franklin India Opportunities Fund - Growth,260.5862
 2026-12-02,103154,Aditya Birla Sun Life Aggressive Hybrid Fund -Regular - IDCW,172.95
 2026-12-02,103155,Aditya Birla Sun Life Aggressive Hybrid Fund - Regular Plan-Growth,1606.89
 2026-12-02,103158,Tata Treasury Advantage Fund Regular Plan - Weekly Payout of IDCW Option,1008.1884
@@ -522,8 +522,8 @@ date,scheme_code,scheme_name,nav
 2026-12-02,103164,Aditya Birla Sun Life ELSS Tax Saver Fund-Regular - IDCW,196.69
 2026-12-02,103165,Aditya Birla Sun Life Flexi Cap Fund -Regular - IDCW,162.81
 2026-12-02,103166,Aditya Birla Sun Life Flexi Cap Fund - Growth - Regular Plan,2032.37
-2026-12-02,103167,Aditya Birla Sun Life Digital India Fund,37.18
-2026-12-02,103168,Aditya Birla Sun Life Digital India Fund,161.12
+2026-12-02,103167,Aditya Birla Sun Life Digital India Fund -Regular - IDCW,37.18
+2026-12-02,103168,Aditya Birla Sun Life Digital India Fund - Growth - Regular Plan,161.12
 2026-12-02,103173,Aditya Birla Sun Life Large Cap Fund-Regular - IDCW,37.96
 2026-12-02,103174,Aditya Birla Sun Life Large Cap Fund-Growth,548.28
 2026-12-02,103178,Aditya Birla Sun Life Corporate Bond Fund - Growth - Regular Plan,119.6248
@@ -569,8 +569,8 @@ date,scheme_code,scheme_name,nav
 2026-12-02,103633,ICICI Prudential Money Market Fund Option - Growth,414.5979
 2026-12-02,103634,ICICI Prudential Money Market Fund Option - Daily IDCW,100.1295
 2026-12-02,103635,ICICI Prudential Money Market Fund Option - Weekly IDCW,100.7300
-2026-12-02,103678,Franklin India Dividend Yield Fund,135.2828
-2026-12-02,103679,Franklin India Dividend Yield Fund,22.3496
+2026-12-02,103678,Franklin India Dividend Yield Fund-Growth Plan,135.2828
+2026-12-02,103679,Franklin India Dividend Yield Fund - IDCW,22.3496
 2026-12-02,103734,Quantum Liquid Fund - Direct Plan Growth Option,38.2037
 2026-12-02,103735,Quantum Liquid Fund - Direct Plan Monthly IDCW,10.0238
 2026-12-02,103736,Quantum Liquid Fund - Direct Plan Daily IDCW,10.0085
@@ -718,16 +718,16 @@ date,scheme_code,scheme_name,nav
 2026-12-02,106260,NIPPON INDIA GROWTH MID CAP FUND - INSTITUTIONAL Plan - IDCW Option,1370.5648
 2026-12-02,106316,Invesco India Balanced Advantage Fund - Regular Plan - IDCW (Payout / Reinvestment),17.74
 2026-12-02,106317,Invesco India Balanced Advantage Fund - Regular Plan - Growth,55.44
-2026-12-02,106369,Sundaram Global Brand Theme-Equity Active FOF,31.0146
-2026-12-02,106370,Sundaram Global Brand Theme-Equity Active FOF,41.2686
+2026-12-02,106369,Sundaram Global Brand Theme-Equity Active FOF - Regular IDCW,31.0146
+2026-12-02,106370,Sundaram Global Brand Theme-Equity Active FOF - Regular Growth,41.2686
 2026-12-02,106383,UTI Short Term Fund - Discontinued Regular Option - Dividend Sub Option,25.1888
 2026-12-02,106384,UTI Short Term Fund - Discontinued Regular Option -Growth Sub Option,47.6476
 2026-12-02,106425,UTI India Consumer Fund - Regular Plan - Growth Option,59.2768
 2026-12-02,106426,UTI India Consumer Fund - Regular Plan - IDCW,51.8161
-2026-12-02,106441,Kotak Global Emerging Market Overseas Equity Active FOF,33.449
-2026-12-02,106442,Kotak Global Emerging Market Overseas Equity Active FOF,33.451
-2026-12-02,106596,DSP World Gold Mining Overseas Equity Omni FoF,31.2230
-2026-12-02,106597,DSP World Gold Mining Overseas Equity Omni FoF,51.5420
+2026-12-02,106441,Kotak Global Emerging Market Overseas Equity Active FOF- Growth,33.449
+2026-12-02,106442,Kotak Global Emerging Market Overseas Equity Active FOF - Payout of Income Distribution cum capital withdrawal option,33.451
+2026-12-02,106596,DSP World Gold Mining Overseas Equity Omni FoF - Regular Plan - IDCW,31.2230
+2026-12-02,106597,DSP World Gold Mining Overseas Equity Omni FoF - Regular Plan - Growth,51.5420
 2026-12-02,106624,UTI Short Term Fund - Regular Plan - Growth Option,33.8487
 2026-12-02,106653,Invesco India Infrastructure Fund - Regular Plan - IDCW (Payout / Reinvestment),41.35
 2026-12-02,106654,Invesco India Infrastructure Fund - Regular Plan - Growth Option,64.32
@@ -739,11 +739,11 @@ date,scheme_code,scheme_name,nav
 2026-12-02,106840,HDFC Floating Interest Rates Fund - Weekly IDCW Option,10.035
 2026-12-02,106841,HDFC Floating Interest Rates Fund - Growth Option,53.956
 2026-12-02,106871,LIC MF Large Cap Fund-Regular Plan-Growth,56.8777
-2026-12-02,106872,Aditya Birla Sun Life International Equity Fund,20.8454
-2026-12-02,106873,Aditya Birla Sun Life International Equity Fund,48.9158
+2026-12-02,106872,Aditya Birla Sun Life International Equity Fund - Regular - IDCW,20.8454
+2026-12-02,106873,Aditya Birla Sun Life International Equity Fund - Growth - Regular Plan,48.9158
 2026-12-02,106929,Kotak Nifty PSU Bank ETF,95.8374
-2026-12-02,106978,Franklin Asian Equity Fund,19.8730
-2026-12-02,106979,Franklin Asian Equity Fund,42.1021
+2026-12-02,106978,Franklin Asian Equity Fund - IDCW,19.8730
+2026-12-02,106979,Franklin Asian Equity Fund - Growth Plan,42.1021
 2026-12-02,106980,UTI Short Term Fund - Regular Plan - Discontinued Quarterly IDCW,17.5157
 2026-12-02,107287,JM ELSS - Tax Saver Fund (Regular) - IDCW,52.594
 2026-12-02,107288,JM ELSS - Tax Saver Fund (Regular) - Growth option,52.5948
@@ -768,12 +768,12 @@ date,scheme_code,scheme_name,nav
 2026-12-02,107745,Aditya Birla Sun Life ELSS Tax Saver Fund - Growth Option,64.11
 2026-12-02,107763,LIC MF Infrastructure Fund-Regular Plan-Growth,54.6701
 2026-12-02,107764,LIC MF Infrastructure Fund-Regular Plan-IDCW,54.6716
-2026-12-02,107988,HSBC Global Emerging Markets Fund,28.6229
-2026-12-02,107989,HSBC Global Emerging Markets Fund,20.1931
+2026-12-02,107988,HSBC Global Emerging Markets Fund - Growth,28.6229
+2026-12-02,107989,HSBC Global Emerging Markets Fund - IDCW,20.1931
 2026-12-02,108166,Aditya Birla Sun Life Value Fund - Regular - IDCW,42.2140
 2026-12-02,108167,Aditya Birla Sun Life Value Fund - Growth Option,138.0029
-2026-12-02,108202,DSP Natural Resources And New Energy Fund,104.8240
-2026-12-02,108203,DSP Natural Resources And New Energy Fund,30.7990
+2026-12-02,108202,DSP Natural Resources And New Energy Fund - Regular - Growth,104.8240
+2026-12-02,108203,DSP Natural Resources And New Energy Fund - Regular Plan - IDCW,30.7990
 2026-12-02,108249,Nippon India Quant Fund -Growth Plan - Growth Option,76.3399
 2026-12-02,108252,NIPPON INDIA QUANT FUND - IDCW Option,40.6962
 2026-12-02,108258,Nippon India Quant Fund -Growth Plan -Bonus Option,76.3399
@@ -960,8 +960,8 @@ date,scheme_code,scheme_name,nav
 2026-12-02,111992,ICICI Prudential Corporate Bond Fund -Quarterly IDCW,11.2578
 2026-12-02,112012,Edelweiss Aggressive Hybrid Fund- Plan B-Growth Option,66.8
 2026-12-02,112013,Edelweiss Aggressive Hybrid Fund  - Plan B - IDCW Option,65.5
-2026-12-02,112038,Quantum Diversified Equity All Cap Active FOF,89.210
-2026-12-02,112039,Quantum Diversified Equity All Cap Active FOF,90.493
+2026-12-02,112038,Quantum Diversified Equity All Cap Active FOF - Direct Plan IDCW,89.210
+2026-12-02,112039,Quantum Diversified Equity All Cap Active FOF - Direct Plan Growth Option,90.493
 2026-12-02,112076,UTI Money Market Fund - Regular Plan - Daily IDCW (Reinvestment),1067.3607
 2026-12-02,112077,UTI MMF - Regular Plan - Growth Option,3371.3007
 2026-12-02,112083,UTI Ultra Short Term Fund - Discontinued - INSTN GROWTH OPTION,3294.7216
@@ -983,8 +983,8 @@ date,scheme_code,scheme_name,nav
 2026-12-02,112122,Invesco India Money Market Fund - Regular - Monthly IDCW (Payout / Reinvestment),1542.5144
 2026-12-02,112123,Invesco India Money Market Fund - Growth,3319.3193
 2026-12-02,112125,Invesco India Money Market Fund - Monthly IDCW (Payout / Reinvestment),1018.5505
-2026-12-02,112126,DSP Global Clean Energy Overseas Equity Omni FoF,25.6417
-2026-12-02,112127,DSP Global Clean Energy Overseas Equity Omni FoF,17.8289
+2026-12-02,112126,DSP Global Clean Energy Overseas Equity Omni FoF - Regular Plan - Growth,25.6417
+2026-12-02,112127,DSP Global Clean Energy Overseas Equity Omni FoF - Regular Plan - IDCW,17.8289
 2026-12-02,112152,CANARA ROBECO CONSUMPTION FUND - REGULAR PLAN - GROWTH OPTION,112.8100
 2026-12-02,112153,CANARA ROBECO CONSUMPTION FUND - REGULAR PLAN - IDCW (Payout/Reinvestment),46.0900
 2026-12-02,112171,Invesco India PSU Equity Fund - Regular Plan - Growth,64.09
@@ -1000,7 +1000,7 @@ date,scheme_code,scheme_name,nav
 2026-12-02,112218,Tata Value Fund - Regular Plan - Payout of IDCW-Option A(5%),134.4608
 2026-12-02,112277,Axis Large Cap Fund - Regular Plan - Growth,64.62
 2026-12-02,112278,Axis Large Cap Fund - Regular Plan - IDCW,18.92
-2026-12-02,112293,DSP World Mining Overseas Equity Omni FoF,27.3971
+2026-12-02,112293,DSP World Mining Overseas Equity Omni FoF - Regular Plan - Growth,27.3971
 2026-12-02,112322,Axis ELSS Tax Saver Fund - Regular Plan - IDCW,25.3895
 2026-12-02,112323,Axis ELSS Tax Saver Fund - Regular Plan - Growth,103.6973
 2026-12-02,112327,Bandhan Conservative Hybrid Passive FOF - Regular Plan - Growth,34.7963
@@ -1012,7 +1012,7 @@ date,scheme_code,scheme_name,nav
 2026-12-02,112340,NIPPON INDIA LIQUID FUND - QUARTERLY IDCW OPTION,1015.9430
 2026-12-02,112341,NIPPON INDIA MONEY MARKET FUND - QUARTERLY IDCW Option,1021.5409
 2026-12-02,112342,ICICI Prudential Banking and PSU Debt Fund - Growth,34.9590
-2026-12-02,112347,DSP World Mining Overseas Equity Omni FoF,24.7849
+2026-12-02,112347,DSP World Mining Overseas Equity Omni FoF - Regular Plan - IDCW,24.7849
 2026-12-02,112351,Kotak Nifty 50 ETF,285.4279
 2026-12-02,112352,BANDHAN Conservative Hybrid Fund - Regular Plan - IDCW,11.2398
 2026-12-02,112353,BANDHAN Conservative Hybrid Fund - Regular Plan - Growth,33.6687
@@ -1130,7 +1130,7 @@ date,scheme_code,scheme_name,nav
 2026-12-02,114859,Kotak Conservative Hybrid Fund - Growth,60.4798
 2026-12-02,114930,Mirae Asset Great Consumer Fund - Regular Plan - IDCW,27.041
 2026-12-02,114931,Mirae Asset Great Consumer Fund - Regular Plan - Growth,96.520
-2026-12-02,114984,Motilal Oswal Nasdaq 100 ETF,248.5990
+2026-12-02,114984,Motilal Oswal Nasdaq 100 ETF (MOFN100),248.5990
 2026-12-02,115068,Axis Dynamic Bond Fund - Regular Plan - Growth Option,31.7246
 2026-12-02,115069,Axis Dynamic Bond Fund - Regular Plan - Quarterly IDCW,11.5261
 2026-12-02,115077,CANARA ROBECO SHORT TERM FUND - REGULAR PLAN - GROWTH OPTION,27.0704
@@ -1139,15 +1139,15 @@ date,scheme_code,scheme_name,nav
 2026-12-02,115091,ICICI Prudential Ultra Short Term Fund - Quarterly IDCW,11.0658
 2026-12-02,115092,ICICI Prudential Ultra Short Term Fund - Growth,30.1480
 2026-12-02,115094,ICICI Prudential Ultra Short Term Fund - Monthly IDCW,10.6508
-2026-12-02,115116,HSBC Brazil Fund,9.0319
-2026-12-02,115117,HSBC Brazil Fund,9.0319
+2026-12-02,115116,HSBC Brazil Fund-Growth,9.0319
+2026-12-02,115117,HSBC Brazil Fund - IDCW,9.0319
 2026-12-02,115127,Aditya Birla Sun Life Gold ETF,109.0635
 2026-12-02,115131,Axis Dynamic Bond Fund - Regular Plan - Half Yearly IDCW,11.8607
 2026-12-02,115132,Quantum Gold ETF FOF - Direct Plan Growth Option,47.4811
 2026-12-02,115270,Union Flexi Cap Fund - Growth Option,55.60
 2026-12-02,115284,Invesco India Nifty 50 Exchange Traded Fund,294.9189
 2026-12-02,115290,Union Flexi Cap Fund - IDCW Option,30.99
-2026-12-02,115294,ICICI Prudential Technology Fund,52.22
+2026-12-02,115294,ICICI Prudential Technology Fund - IDCW,52.22
 2026-12-02,115398,Union Liquid Fund - Growth Option,2739.9093
 2026-12-02,115399,Union Liquid Fund - Fortnightly IDCW Option,1002.2375
 2026-12-02,115400,Union Liquid Fund - Monthly IDCW Option,1001.7225
@@ -1197,8 +1197,8 @@ date,scheme_code,scheme_name,nav
 2026-12-02,116548,Groww Largecap Fund (formerly known as Indiabulls Bluechip Fund)- Regular Plan- - Income Distribution cum capital withdrawal Option (Payout & Reinvestment),25.56
 2026-12-02,116555,Union Dynamic Term Fund - Growth Option,23.3760
 2026-12-02,116556,Union Dynamic Term Fund - IDCW Option,15.5848
-2026-12-02,116632,Franklin U. S. Opportunities Equity Active Fund of Funds,81.1711
-2026-12-02,116633,Franklin U. S. Opportunities Equity Active Fund of Funds,83.4643
+2026-12-02,116632,Franklin U.S. Opportunities Equity Active Fund of Funds - IDCW,81.1711
+2026-12-02,116633,Franklin U.S. Opportunities Equity Active Fund of Funds - Growth,83.4643
 2026-12-02,116653,Invesco India Money Market Fund - Discretionary IDCW (Payout / Reinvestment),3322.7022
 2026-12-02,116795,Aditya Birla Sun Life Gold Fund-REGULAR - IDCW,35.7315
 2026-12-02,116796,Aditya Birla Sun Life Gold Fund-Growth,35.7333
@@ -1218,11 +1218,11 @@ date,scheme_code,scheme_name,nav
 2026-12-02,117549,Baroda BNP Paribas Banking and Financial Services Fund - Regular - Growth Option,51.8057
 2026-12-02,117559,Axis Focused Fund - Regular Plan - IDCW,19.30
 2026-12-02,117560,Axis Focused Fund - Regular Plan - Growth Option,58.53
-2026-12-02,117608,Quantum Multi Asset Active FOF,37.0251
-2026-12-02,117619,ICICI Prudential US Bluechip Equity Fund,81.8
-2026-12-02,117620,ICICI Prudential US Bluechip Equity Fund,81.8
-2026-12-02,117691,DSP US Specific Equity Omni FoF,87.2497
-2026-12-02,117692,DSP US Specific Equity Omni FoF,39.4532
+2026-12-02,117608,Quantum Multi Asset Active FOF - Direct Plan Growth Option,37.0251
+2026-12-02,117619,ICICI Prudential US Bluechip Equity Fund - IDCW,81.8
+2026-12-02,117620,ICICI Prudential US Bluechip Equity Fund - Growth,81.8
+2026-12-02,117691,DSP US Specific Equity Omni FoF - Regular Plan - Growth Option,87.2497
+2026-12-02,117692,DSP US Specific Equity Omni FoF - Regular Plan - IDCW,39.4532
 2026-12-02,117715,Kotak Credit Risk Fund - Regular Plan - Standard Income Distribution cum capital withdrawal option,13.9832
 2026-12-02,117716,Kotak Credit Risk Fund - Growth,32.1535
 2026-12-02,117867,Bandhan Income Plus Arbitrage Active FOF - Regular Plan - Weekly IDCW,12.3745
@@ -1368,31 +1368,31 @@ date,scheme_code,scheme_name,nav
 2026-12-02,118510,Franklin India Large & Mid Cap Fund - Direct - Growth,215.5791
 2026-12-02,118524,Franklin India Small Cap Fund - Direct - IDCW,51.9125
 2026-12-02,118525,Franklin India Small Cap Fund - Direct - Growth,199.7446
-2026-12-02,118526,Franklin India Dividend Yield Fund,25.4727
-2026-12-02,118527,Franklin India Dividend Yield Fund,149.7297
+2026-12-02,118526,Franklin India Dividend Yield Fund - Direct - IDCW,25.4727
+2026-12-02,118527,Franklin India Dividend Yield Fund - Direct - Growth,149.7297
 2026-12-02,118531,Franklin India Large Cap Fund- Direct - Growth,1218.2995
 2026-12-02,118532,Franklin India Mid Cap Fund - Direct - IDCW,104.0173
 2026-12-02,118533,Franklin India Mid Cap Fund - Direct - Growth,3162.9094
 2026-12-02,118534,Franklin India Flexi Cap Fund - Direct - IDCW,72.9965
 2026-12-02,118535,Franklin India Flexi Cap Fund - Direct - Growth,1887.8660
-2026-12-02,118536,Franklin India Technology Fund,43.8147
-2026-12-02,118537,Franklin India Technology Fund,543.7826
-2026-12-02,118538,Franklin India Opportunities Fund,39.4839
-2026-12-02,118539,Franklin India Opportunities Fund,292.2879
+2026-12-02,118536,Franklin India Technology Fund - Direct - IDCW,43.8147
+2026-12-02,118537,Franklin India Technology Fund - Direct - Growth,543.7826
+2026-12-02,118538,Franklin INDIA OPPORTUNITIES FUND - Direct - IDCW,39.4839
+2026-12-02,118539,Franklin India Opportunities Fund - Direct - Growth,292.2879
 2026-12-02,118540,Franklin India ELSS Tax Saver Fund - Direct - Growth,1688.8538
 2026-12-02,118541,Franklin India ELSS Tax Saver Fund - Direct - IDCW,73.9515
-2026-12-02,118542,Franklin India Dynamic Asset Allocation Active Fund of Funds,48.6218
-2026-12-02,118543,Franklin India Dynamic Asset Allocation Active Fund of Funds,197.5532
+2026-12-02,118542,Franklin India Dynamic Asset Allocation Active Fund of funds - Direct - IDCW,48.6218
+2026-12-02,118543,Franklin India Dynamic Asset Allocation Active Fund Of Funds - Direct - Growth,197.5532
 2026-12-02,118546,Franklin India Aggressive Hybrid Fund - Direct - Growth,316.0221
 2026-12-02,118547,Franklin India Aggressive Hybrid Fund - Direct - IDCW,33.6066
 2026-12-02,118548,Franklin India Retirement Fund - Direct - Growth,245.0060
 2026-12-02,118549,Franklin India Retirement Fund - Direct - IDCW,18.6363
-2026-12-02,118550,Franklin U. S. Opportunities Equity Active Fund of Funds,91.8394
-2026-12-02,118551,Franklin U. S. Opportunities Equity Active Fund of Funds,95.5224
+2026-12-02,118550,Franklin U.S. Opportunities Equity Active Fund of Funds - Direct - IDCW,91.8394
+2026-12-02,118551,Franklin U.S. Opportunities Equity Active Fund of Funds - Direct - Growth,95.5224
 2026-12-02,118556,Franklin Build India Fund - Direct - IDCW,49.1178
 2026-12-02,118557,Franklin Build India Fund - Direct - Growth,164.3129
-2026-12-02,118558,Franklin Asian Equity Fund,21.3498
-2026-12-02,118559,Franklin Asian Equity Fund,46.6269
+2026-12-02,118558,Franklin Asian Equity Fund - Direct - IDCW,21.3498
+2026-12-02,118559,Franklin Asian Equity Fund - Direct - Growth,46.6269
 2026-12-02,118563,Franklin India Focused Equity Fund - Direct - IDCW,38.3886
 2026-12-02,118564,Franklin India Focused Equity Fund - Direct - Growth,119.3454
 2026-12-02,118569,Franklin India Corporate Debt Fund - Direct - GROWTH,116.9541
@@ -1596,8 +1596,8 @@ date,scheme_code,scheme_name,nav
 2026-12-02,119018,HDFC Large Cap Fund - Growth Option - Direct Plan,1287.568
 2026-12-02,119019,DSP Aggressive Hybrid Fund - Direct Plan - Growth,418.3690
 2026-12-02,119020,DSP Aggressive Hybrid Fund - Direct Plan - IDCW,73.2400
-2026-12-02,119028,DSP Natural Resources And New Energy Fund,118.4520
-2026-12-02,119029,DSP Natural Resources And New Energy Fund,37.4630
+2026-12-02,119028,DSP Natural Resources and New Energy Fund - Direct Plan - Growth,118.4520
+2026-12-02,119029,DSP Natural Resources and New Energy Fund - Direct Plan - IDCW,37.4630
 2026-12-02,119053,Tata Aggressive Hybrid Fund -Direct Plan- Growth Option,507.8432
 2026-12-02,119057,Tata Aggressive Hybrid Fund- Direct Plan - Monthly Payout of IDCW Option,97.7452
 2026-12-02,119058,Tata Aggressive Hybrid Fund- Direct Plan - Periodic Payout of IDCW Option,99.7046
@@ -1703,16 +1703,16 @@ date,scheme_code,scheme_name,nav
 2026-12-02,119249,DSP Large Cap Fund - Direct Plan - IDCW,28.9000
 2026-12-02,119250,DSP Large Cap Fund - Direct Plan - Growth,540.8120
 2026-12-02,119251,Tata Retirement Savings Fund- Progressive Plan -Direct Plan-Growth Option,85.9839
-2026-12-02,119252,DSP US Specific Equity Omni FoF,96.7605
-2026-12-02,119253,DSP US Specific Equity Omni FoF,76.9931
+2026-12-02,119252,DSP US Specific Equity Omni FoF - Direct Plan - Growth,96.7605
+2026-12-02,119253,DSP US Specific Equity Omni FoF - Direct Plan - IDCW,76.9931
 2026-12-02,119255,Tata Retirement Savings Fund- Moderate Plan -Direct Plan-Growth Option,82.9529
 2026-12-02,119256,Tata Retirement Savings Fund- Conservative Plan-Direct Plan-Growth Option,39.1712
-2026-12-02,119275,DSP Global Clean Energy Overseas Equity Omni FoF,27.2058
-2026-12-02,119276,DSP Global Clean Energy Overseas Equity Omni FoF,18.9789
-2026-12-02,119277,DSP World Gold Mining Overseas Equity Omni FoF,55.5913
-2026-12-02,119278,DSP World Gold Mining Overseas Equity Omni FoF,33.2757
-2026-12-02,119279,DSP World Mining Overseas Equity Omni FoF,29.7441
-2026-12-02,119280,DSP World Mining Overseas Equity Omni FoF,26.8647
+2026-12-02,119275,DSP Global Clean Energy Overseas Equity Omni FoF Direct Plan - Growth,27.2058
+2026-12-02,119276,DSP Global Clean Energy Overseas Equity Omni FoF - Direct Plan - IDCW,18.9789
+2026-12-02,119277,DSP World Gold Mining Overseas Equity Omni FoF - Direct Plan - Growth,55.5913
+2026-12-02,119278,DSP World Gold Mining Overseas Equity Omni FoF - Direct Plan - IDCW,33.2757
+2026-12-02,119279,DSP World Mining Overseas Equity Omni FoF - Direct Plan - Growth,29.7441
+2026-12-02,119280,DSP World Mining Overseas Equity Omni FoF - Direct Plan - IDCW,26.8647
 2026-12-02,119281,Tata ELSS Fund- Direct Plan - Payout of IDCW Option,240.4440
 2026-12-02,119287,Tata S&P BSE Sensex Index Fund - Direct Plan,224.1090
 2026-12-02,119288,Tata Nifty 50 Index Fund -Direct Plan,174.8027
@@ -1774,15 +1774,15 @@ date,scheme_code,scheme_name,nav
 2026-12-02,119502,Aditya Birla Sun Life Dynamic Term Fund -Direct - Quarterly IDCW,11.0632
 2026-12-02,119503,Aditya Birla Sun Life Dynamic Term Fund -DIRECT - MONTHLY IDCW,11.1303
 2026-12-02,119505,Aditya Birla Sun Life Dynamic Term Fund - Growth - Direct Plan,53.3167
-2026-12-02,119506,Aditya Birla Sun Life Dividend Yield Fund,45.06
-2026-12-02,119507,Aditya Birla Sun Life Dividend Yield Fund,497.01
+2026-12-02,119506,Aditya Birla Sun Life Dividend Yield Fund -DIRECT - IDCW,45.06
+2026-12-02,119507,Aditya Birla Sun Life Dividend Yield Fund - Growth - Direct Plan,497.01
 2026-12-02,119511,Aditya Birla Sun Life Money Market Fund - Growth - Direct Plan,410.4919
 2026-12-02,119512,Aditya Birla Sun Life Money Market Fund - Direct - weekly IDCW,100.1581
 2026-12-02,119513,Aditya Birla Sun Life Money Market Fund - Direct - daily IDCW,100.0200
 2026-12-02,119514,Aditya Birla Sun Life Infrastructure Fund - Growth - Direct Plan,123.84
 2026-12-02,119515,Aditya Birla Sun Life Infrastructure Fund -  Direct - IDCW,48.21
-2026-12-02,119516,Aditya Birla Sun Life International Equity Fund,49.4914
-2026-12-02,119517,Aditya Birla Sun Life International Equity Fund,53.1279
+2026-12-02,119516,Aditya Birla Sun Life International Equity Fund - Direct - IDCW,49.4914
+2026-12-02,119517,Aditya Birla Sun Life International Equity Fund - Growth - Direct Plan,53.1279
 2026-12-02,119522,Aditya Birla Sun Life Ultra Short to Short Term Fund -Direct - weekly IDCW,100.5048
 2026-12-02,119523,Aditya Birla Sun Life Ultra Short to Short Term Fund - Growth - Direct Plan,790.8374
 2026-12-02,119524,Aditya Birla Sun Life Ultra Short to Short Term Fund -Direct - daily IDCW,99.9847
@@ -1828,8 +1828,8 @@ date,scheme_code,scheme_name,nav
 2026-12-02,119596,Sundaram Financial Services Opportunities Fund Direct Plan - Income Distribution cum Capital Withdrawal (IDCW),35.1207
 2026-12-02,119597,Sundaram Financial Services Opportunities Fund Direct Plan - Growth,128.7891
 2026-12-02,119598,SBI Large Cap FUND-DIRECT PLAN -GROWTH,109.8236
-2026-12-02,119601,Sundaram Global Brand Theme-Equity Active FOF,35.7120
-2026-12-02,119602,Sundaram Global Brand Theme-Equity Active FOF,45.7716
+2026-12-02,119601,Sundaram Global Brand Theme-Equity Active FOF - Direct IDCW,35.7120
+2026-12-02,119602,Sundaram Global Brand Theme-Equity Active FOF - Direct Growth,45.7716
 2026-12-02,119604,SBI Aggresive Hybrid Fund - Direct Plan - Income Distribution cum Capital Withdrawal Option (IDCW),106.1891
 2026-12-02,119605,Aditya Birla Sun Life Gilt Fund - Growth - Direct Plan,88.3344
 2026-12-02,119606,Aditya Birla Sun Life Gilt Fund -DIRECT - Quarterly IDCW,11.4298
@@ -1843,8 +1843,8 @@ date,scheme_code,scheme_name,nav
 2026-12-02,119630,Sundaram Corporate Bond Fund Direct Plan-Income Distribution cum Capital Withdrawal(IDCW),18.7958
 2026-12-02,119635,Sundaram Conservative Hybrid Fund (Formerly Known as Sundaram Debt Oriented Hybrid Fund) Direct Plan - Growth,33.0888
 2026-12-02,119637,Sundaram Conservative Hybrid Fund (Formerly Known as Sundaram Debt Oriented Hybrid Fund) Direct Plan -Income Distribution cum Capital Withdrawal (IDCW),20.7885
-2026-12-02,119646,Aditya Birla Sun Life MNC Fund,1422.28
-2026-12-02,119647,Aditya Birla Sun Life MNC Fund,423.49
+2026-12-02,119646,Aditya Birla Sun Life MNC Fund - Growth - Direct Plan,1422.28
+2026-12-02,119647,Aditya Birla Sun Life MNC Fund - DIRECT - IDCW,423.49
 2026-12-02,119648,Aditya Birla Sun Life Nifty 50 Index Fund - Growth - Direct Plan,268.3672
 2026-12-02,119649,Aditya Birla Sun Life Nifty 50 Index Fund -DIRECT - IDCW,27.1864
 2026-12-02,119655,Aditya Birla Sun Life Medium to Long Term Fund - Direct - Quarterly IDCW,13.8740
@@ -1872,14 +1872,14 @@ date,scheme_code,scheme_name,nav
 2026-12-02,119717,SBI Flexicap Fund - Direct Plan - Income Distribution cum Capital Withdrawal Option (IDCW),64.0302
 2026-12-02,119718,SBI Flexicap Fund - DIRECT PLAN - Growth Option,128.1043
 2026-12-02,119719,SBI Children's Fund - Savings Plan - DIRECT PLAN - GROWTH,131.1817
-2026-12-02,119720,SBI LARGE & MIDCAP FUND,370.4665
-2026-12-02,119721,SBI LARGE & MIDCAP FUND,710.7687
+2026-12-02,119720,SBI Large & Midcap Fund - Direct Plan - Income Distribution cum Capital Withdrawal Option (IDCW),370.4665
+2026-12-02,119721,SBI LARGE & MIDCAP FUND -DIRECT PLAN -Growth,710.7687
 2026-12-02,119722,SBI ELSS Tax Saver Fund - Direct Plan - Income Distribution cum Capital Withdrawal Option (IDCW),119.5712
 2026-12-02,119723,SBI ELSS Tax Saver FUND - DIRECT PLAN -GROWTH,482.7479
-2026-12-02,119724,SBI CONTRA FUND,89.8371
-2026-12-02,119727,SBI FOCUSED FUND,468.4319
+2026-12-02,119724,SBI Contra Fund - Direct Plan - Income Distribution cum Capital Withdrawal Option (IDCW),89.8371
+2026-12-02,119727,SBI FOCUSED FUND - DIRECT PLAN -GROWTH,468.4319
 2026-12-02,119730,SBI Consumption Opportunities Fund - Direct Plan - Income Distribution cum Capital Withdrawal Option (IDCW),226.0969
-2026-12-02,119731,SBI TECHNOLOGY OPPORTUNITIES FUND,169.7808
+2026-12-02,119731,SBI Technology Opportunities Fund - Direct Plan - Income Distribution cum Capital Withdrawal Option (IDCW),169.7808
 2026-12-02,119732,SBI PSU Fund - DIRECT PLAN - GROWTH,38.9691
 2026-12-02,119733,SBI PSU Fund - Direct Plan - Income Distribution cum Capital Withdrawal Option (IDCW),38.9121
 2026-12-02,119734,Kotak Medium to Long Term Fund - Direct Plan - Standard IDCW option,30.2791
@@ -1907,10 +1907,10 @@ date,scheme_code,scheme_name,nav
 2026-12-02,119773,Kotak ELSS Tax Saver Fund-Growth - Direct,146.845
 2026-12-02,119774,Kotak Mid Cap Fund  - Direct Plan - IDCW - Payout & Re-investment of Income Distribution cum capital withdrawal option,98.883
 2026-12-02,119775,Kotak Mid Cap Fund - Direct Plan - Growth,165.97
-2026-12-02,119776,Kotak Multi Asset Omni FOF,265.681
-2026-12-02,119777,Kotak Multi Asset Omni FOF,270.549
-2026-12-02,119778,Kotak Global Emerging Market Overseas Equity Active FOF,36.719
-2026-12-02,119779,Kotak Global Emerging Market Overseas Equity Active FOF,36.565
+2026-12-02,119776,Kotak Multi Asset Omni FOF - Direct Payout of Income Distribution cum capital withdrawal option,265.681
+2026-12-02,119777,Kotak Multi Asset Omni FOF - Direct Growth - Direct,270.549
+2026-12-02,119778,Kotak Global Emerging Market Overseas Equity Active FOF - Payout of Income Distribution cum capital withdrawal option - Direct,36.719
+2026-12-02,119779,Kotak Global Emerging Market Overseas Equity Active FOF - Growth - Direct,36.565
 2026-12-02,119780,Kotak Gold Fund Payout of Income Distribution cum capital withdrawal option- Direct,49.9541
 2026-12-02,119781,Kotak Gold Fund Growth - Direct,49.9545
 2026-12-02,119782,SBI Healthcare Opportunities Fund - Direct Plan - Income Distribution cum Capital Withdrawal Option (IDCW),451.9682
@@ -1947,8 +1947,8 @@ date,scheme_code,scheme_name,nav
 2026-12-02,119831,SBI Overnight Fund - Direct Plan - Daily Income Distribution cum Capital Withdrawal Option (IDCW),1407.3654
 2026-12-02,119832,SBI Overnight Fund - Direct Plan - Weekly Income Distribution cum Capital Withdrawal Option (IDCW),1437.1219
 2026-12-02,119833,SBI OVERNIGHT FUND - DIRECT PLAN - GROWTH,4534.2191
-2026-12-02,119834,SBI FOCUSED FUND,114.1523
-2026-12-02,119835,SBI CONTRA FUND,425.6804
+2026-12-02,119834,SBI Focused Fund - Direct Plan - Income Distribution cum Capital Withdrawal Option (IDCW),114.1523
+2026-12-02,119835,SBI CONTRA FUND - DIRECT PLAN - GROWTH,425.6804
 2026-12-02,119836,SBI Conservative Hybrid Fund  - Direct Plan - Quarterly Income Distribution cum Capital Withdrawal Option (IDCW),25.8453
 2026-12-02,119837,SBI Conservative Hybrid Fund - Direct Plan - Annual Income Distribution cum Capital Withdrawal Option (IDCW),33.7331
 2026-12-02,119838,SBI Conservative Hybrid Fund - Direct Plan - Monthly Income Distribution cum Capital Withdrawal Option (IDCW),27.4278
@@ -1969,14 +1969,14 @@ date,scheme_code,scheme_name,nav
 2026-12-02,119957,Tata Treasury Advantage Fund Direct Plan - Periodic Payout of IDCW Option,2795.5684
 2026-12-02,120029,HSBC Large Cap Fund - Direct IDCW,42.386
 2026-12-02,120030,HSBC Large Cap Fund - Direct Growth,566.4929
-2026-12-02,120035,HSBC Brazil Fund,9.95
-2026-12-02,120036,HSBC Brazil Fund,9.9415
+2026-12-02,120035,HSBC Brazil Fund - Growth Direct,9.95
+2026-12-02,120036,HSBC Brazil Fund - IDCW Direct Plan,9.9415
 2026-12-02,120037,HSBC Liquid Fund - Direct Daily IDCW,1001.576
 2026-12-02,120038,HSBC Liquid Fund -  Growth Direct,2868.039
 2026-12-02,120039,HSBC Liquid Fund - Direct Monthly IDCW,1039.0115
 2026-12-02,120040,HSBC Liquid Fund - Direct Weekly IDCW,1195.3618
-2026-12-02,120043,HSBC Global Emerging Markets Fund,31.5843
-2026-12-02,120044,HSBC Global Emerging Markets Fund,24.9015
+2026-12-02,120043,HSBC Global Emerging Market Fund - Growth Direct,31.5843
+2026-12-02,120044,HSBC Global Emerging Markets Fund - IDCW Direct Plan,24.9015
 2026-12-02,120045,HSBC Flexi Cap Fund - Direct IDCW,49.2866
 2026-12-02,120046,HSBC Flexi Cap Fund - Direct Growth,270.5861
 2026-12-02,120059,HSBC Medium to Long Term Fund - Direct Growth,48.9659
@@ -1998,8 +1998,8 @@ date,scheme_code,scheme_name,nav
 2026-12-02,120164,Kotak-Small Cap Fund - Growth - Direct,323.67
 2026-12-02,120165,Kotak Flexi Cap Fund - Payout of Income Distribution cum capital withdrawal option- Direct,61.725
 2026-12-02,120166,Kotak Flexi Cap Fund - Growth - Direct,101.072
-2026-12-02,120185,ICICI Prudential US Bluechip Equity Fund,92.35
-2026-12-02,120186,ICICI Prudential US Bluechip Equity Fund,92.36
+2026-12-02,120185,ICICI Prudential US Bluechip Equity Fund - Direct Plan -  IDCW,92.35
+2026-12-02,120186,ICICI Prudential US Bluechip Equity Fund - Direct Plan -  Growth,92.36
 2026-12-02,120188,ICICI Prudential Liquid Fund - Direct Plan - Daily IDCW,100.1082
 2026-12-02,120190,ICICI Prudential Liquid Fund - Direct Plan - Weekly IDCW,100.2174
 2026-12-02,120191,ICICI Prudential Liquid Fund - Direct Plan -  IDCW Others,197.5583
@@ -2052,8 +2052,8 @@ date,scheme_code,scheme_name,nav
 2026-12-02,120323,ICICI Prudential Value Fund (erstwhile Value Discovery Fund) - Direct Plan - Growth,536.29
 2026-12-02,120332,Invesco India Balanced Advantage Fund - Direct Plan - IDCW (Payout / Reinvestment),22.64
 2026-12-02,120333,Invesco India Balanced Advantage Fund - Direct Plan - Growth,66.88
-2026-12-02,120334,ICICI Prudential Multi Asset Allocation Fund,898.3469
-2026-12-02,120335,ICICI Prudential Multi Asset Allocation Fund,58.8731
+2026-12-02,120334,ICICI Prudential Multi Asset Allocation Fund - Direct Plan - Growth,898.3469
+2026-12-02,120335,ICICI Prudential Multi Asset Allocation Fund - Direct Plan - IDCW,58.8731
 2026-12-02,120336,LIC MF Banking & PSU Debt Fund-Direct Plan-Weekly IDCW,10.0546
 2026-12-02,120337,LIC MF Banking & PSU Debt Fund-Direct Plan-Daily IDCW,14.3075
 2026-12-02,120338,LIC MF Banking & PSU Debt Fund-Direct Plan-Growth,40.2694
@@ -2182,8 +2182,8 @@ date,scheme_code,scheme_name,nav
 2026-12-02,120535,Invesco India Liquid Fund - Direct Plan - Weekly IDCW (Reinvestment),1072.7368
 2026-12-02,120536,Invesco India Liquid Fund - Direct Plan - Monthly IDCW (Payout / Reinvestment),1083.0386
 2026-12-02,120537,Invesco India Liquid Fund - Direct Plan - Growth,3951.6873
-2026-12-02,120538,Aditya Birla Sun Life Digital India Fund,51.28
-2026-12-02,120539,Aditya Birla Sun Life Digital India Fund,183.87
+2026-12-02,120538,Aditya Birla Sun Life Digital India Fund -DIRECT - IDCW,51.28
+2026-12-02,120539,Aditya Birla Sun Life Digital India Fund - Growth - Direct Plan,183.87
 2026-12-02,120541,Invesco India Ultra Short Term Fund - Direct Plan - Growth,3152.8452
 2026-12-02,120542,Invesco India Ultra Short Term Fund - Direct Plan - Monthly IDCW (Payout / Reinvestment),1371.6272
 2026-12-02,120543,Invesco India Ultra Short Term Fund - Direct Plan - Annual IDCW (Payout / Reinvestment),2245.0428
@@ -2206,8 +2206,8 @@ date,scheme_code,scheme_name,nav
 2026-12-02,120571,Invesco India Ultra Short to Short Term Fund - Direct Plan - Monthly IDCW (Payout / Reinvestment),1085.4169
 2026-12-02,120575,SBI CONSUMPTION OPPORTUNITIES FUND - DIRECT PLAN - GROWTH,321.1651
 2026-12-02,120576,SBI CONSUMPTION OPPORTUNITIES FUND - REGULAR - GROWTH,277.5513
-2026-12-02,120577,SBI TECHNOLOGY OPPORTUNITIES FUND,207.0746
-2026-12-02,120578,SBI TECHNOLOGY OPPORTUNITIES FUND,239.0378
+2026-12-02,120577,SBI TECHNOLOGY OPPORTUNITIES FUND - REGULAR PLAN - GROWTH,207.0746
+2026-12-02,120578,SBI TECHNOLOGY OPPORTUNITIES FUND - DIRECT PLAN - GROWTH,239.0378
 2026-12-02,120579,ICICI Prudential Children's Fund - Direct Plan,361.72
 2026-12-02,120585,ICICI Prudential Large Cap Fund (erstwhile Bluechip Fund)  - Direct Plan - IDCW,63.79
 2026-12-02,120586,ICICI Prudential Large Cap Fund (erstwhile Bluechip Fund) - Direct Plan - Growth,126.08
@@ -2218,8 +2218,8 @@ date,scheme_code,scheme_name,nav
 2026-12-02,120591,ICICI Prudential Small Cap Fund - Direct Plan - Growth,101.64
 2026-12-02,120592,ICICI Prudential ELSS - Tax Saver Fund - Direct Plan - Growth,1090.88
 2026-12-02,120593,ICICI Prudential ELSS - Tax Saver Fund - Direct Plan - IDCW,46.10
-2026-12-02,120594,ICICI Prudential Technology Fund,209.96
-2026-12-02,120595,ICICI Prudential Technology Fund,121.99
+2026-12-02,120594,ICICI Prudential Technology Fund - Direct Plan -  Growth,209.96
+2026-12-02,120595,ICICI Prudential Technology Fund - Direct Plan -  IDCW,121.99
 2026-12-02,120596,ICICI Prudential Large & Mid Cap Fund - Direct Plan - Growth,1140.09
 2026-12-02,120597,ICICI Prudential Large & Mid Cap Fund - Direct Plan - IDCW,50.45
 2026-12-02,120598,ICICI Prudential Multi Cap Fund - Direct Plan -  IDCW,62.89
@@ -2252,8 +2252,8 @@ date,scheme_code,scheme_name,nav
 2026-12-02,120675,ICICI Prudential Ultra Short Term Fund - Direct Plan -  Quarterly IDCW,11.2868
 2026-12-02,120676,ICICI Prudential Ultra Short Term Fund - Direct Plan -  Growth,32.7852
 2026-12-02,120677,ICICI Prudential Ultra Short Term Fund - Direct Plan -  Monthly IDCW,10.7803
-2026-12-02,120679,ICICI Prudential Dynamic Asset Allocation Active FOF,142.5497
-2026-12-02,120680,ICICI Prudential Dynamic Asset Allocation Active FOF,111.7870
+2026-12-02,120679,ICICI Prudential Dynamic Asset Allocation Active FOF - Direct Plan - Growth,142.5497
+2026-12-02,120680,ICICI Prudential Dynamic Asset Allocation Active FOF - Direct Plan - IDCW,111.7870
 2026-12-02,120681,UTI MNC Fund - Direct Plan - IDCW,235.3036
 2026-12-02,120682,UTI - MNC Fund - Growth Option - Direct,453.6124
 2026-12-02,120683,ICICI Prudential Nifty Next 50 Index Fund - Direct Plan -  IDCW,68.3351
@@ -2267,7 +2267,7 @@ date,scheme_code,scheme_name,nav
 2026-12-02,120692,ICICI Prudential Corporate Bond Fund - Direct Plan - Growth,33.6397
 2026-12-02,120694,ICICI Prudential Corporate Bond Fund - Direct Plan - Quarterly IDCW,15.5829
 2026-12-02,120697,ICICI Prudential Corporate Bond Fund - Direct Plan - Monthly IDCW,10.2202
-2026-12-02,120700,ICICI Prudential Aggressive Hybrid Active FOF,254.9580
+2026-12-02,120700,ICICI Prudential Aggressive Hybrid Active FOF - Direct Plan - Growth,254.9580
 2026-12-02,120702,ICICI Prudential Diversified Debt Strategy Active FOF  - Direct Plan - Growth,50.0066
 2026-12-02,120703,ICICI Prudential Diversified Debt Strategy Active FOF - Direct Plan -  IDCW,44.0255
 2026-12-02,120705,Aditya Birla Sun Life Conservative Hybrid Fund - Growth / Payment - Direct Plan,79.9911
@@ -2335,8 +2335,8 @@ date,scheme_code,scheme_name,nav
 2026-12-02,120796,UTI Arbitrage Fund - Direct Plan - IDCW,23.4579
 2026-12-02,120818,quant Aggressive Hybrid Fund-IDCW Option-Direct Plan,71.0134
 2026-12-02,120819,quant Aggressive Hybrid Fund-Growth Option-Direct Plan,512.7264
-2026-12-02,120820,Quant Multi Asset Allocation Fund,160.0362
-2026-12-02,120821,Quant Multi Asset Allocation Fund,173.6521
+2026-12-02,120820,quant Multi Asset Allocation Fund - IDCW Option - Direct Plan,160.0362
+2026-12-02,120821,quant Multi Asset Allocation Fund-GROWTH OPTION-Direct Plan,173.6521
 2026-12-02,120822,quant Multi Cap Fund-IDCW Option - Direct Plan,83.5227
 2026-12-02,120823,quant Multi Cap Fund-GROWTH OPTION-Direct Plan,721.2167
 2026-12-02,120825,quant Large & Mid Cap Fund - IDCW Option - Direct Plan,64.4231
@@ -2388,8 +2388,8 @@ date,scheme_code,scheme_name,nav
 2026-12-02,122531,ICICI Prudential Ultra Short to Short Term Fund - Monthly IDCW,101.6249
 2026-12-02,122612,360 ONE Dynamic Term Fund - Regular Plan - Growth Option,24.2037
 2026-12-02,122618,BANDHAN Dynamic Term Fund-Direct Plan-Half Yearly IDCW,11.0291
-2026-12-02,122639,Parag Parikh Flexi Cap Fund,96.5098
-2026-12-02,122640,Parag Parikh Flexi Cap Fund,87.8024
+2026-12-02,122639,Parag Parikh Flexi Cap Fund - Direct Plan - Growth,96.5098
+2026-12-02,122640,Parag Parikh Flexi Cap Fund - Regular Plan - Growth,87.8024
 2026-12-02,122643,Aditya Birla Sun Life Floating Interest Rate Fund-Regular - DAILY IDCW,99.9932
 2026-12-02,122644,Aditya Birla Sun Life Floating Interest Rate Fund-Regular Plan-Growth,377.2945
 2026-12-02,122645,Aditya Birla Sun Life Floating Interest Rate Fund-Direct - daily IDCW,100.0000
@@ -2415,10 +2415,10 @@ date,scheme_code,scheme_name,nav
 2026-12-02,123287,DSP Money Market Fund - Regular Plan - IDCW - Daily,10.1021
 2026-12-02,123288,DSP Money Market Fund - Direct Plan -  IDCW - Daily,10.1527
 2026-12-02,123646,UTI Annual Interval Fund - I - Direct Plan - Growth Option,37.4123
-2026-12-02,123651,ICICI Prudential Global Stable Equity Fund (FOF),33.95
-2026-12-02,123652,ICICI Prudential Global Stable Equity Fund (FOF),36.99
-2026-12-02,123653,ICICI Prudential Global Stable Equity Fund (FOF),33.95
-2026-12-02,123654,ICICI Prudential Global Stable Equity Fund (FOF),36.99
+2026-12-02,123651,ICICI Prudential Global Stable Equity Fund (FOF) - Growth,33.95
+2026-12-02,123652,ICICI Prudential Global Stable Equity Fund (FOF) - Direct - IDCW,36.99
+2026-12-02,123653,ICICI Prudential Global Stable Equity Fund (FOF) - IDCW,33.95
+2026-12-02,123654,ICICI Prudential Global Stable Equity Fund (FOF) - Direct - Growth,36.99
 2026-12-02,123663,UTI Annual Interval Fund - I - Direct Plan - Dividend Option,11.4732
 2026-12-02,123690,Kotak Banking and PSU Debt - Growth,69.8056
 2026-12-02,123691,Kotak Banking and PSU Debt - Monthly Payout of Income Distribution cum capital withdrawal option,13.1151
@@ -2504,10 +2504,10 @@ date,scheme_code,scheme_name,nav
 2026-12-02,125712,Shriram Aggressive Hybrid Fund- Direct- IDCW,30.3853
 2026-12-02,125713,Shriram Aggressive Hybrid Fund- Regular Growth,32.944
 2026-12-02,125714,Shriram Aggressive Hybrid Fund- Regular-IDCW,26.3407
-2026-12-02,126350,Invesco India - Invesco Pan European Equity Fund of Fund,24.7998
-2026-12-02,126351,Invesco India - Invesco Pan European Equity Fund of Fund,24.8061
-2026-12-02,126352,Invesco India - Invesco Pan European Equity Fund of Fund,27.0781
-2026-12-02,126353,Invesco India - Invesco Pan European Equity Fund of Fund,27.136
+2026-12-02,126350,Invesco India - Invesco Pan European Equity Fund of Fund - Regular Plan - IDCW (Payout / Reinvestment),24.7998
+2026-12-02,126351,Invesco India - Invesco Pan European Equity Fund of Fund - Regular Plan - Growth Option,24.8061
+2026-12-02,126352,Invesco India - Invesco Pan European Equity Fund of Fund - Direct Plan - IDCW (Payout / Reinvestment),27.0781
+2026-12-02,126353,Invesco India - Invesco Pan European Equity Fund of Fund - Direct Plan - Growth Option,27.136
 2026-12-02,126389,BANK OF INDIA Ultra Short Term Fund- Direct Plan-Bonus,3553.9666
 2026-12-02,126391,DSP Dynamic Asset Allocation Fund - Direct Plan - IDCW - Monthly,17.3790
 2026-12-02,126392,DSP Dynamic Asset Allocation Fund - Regular Plan - IDCW - Monthly,14.4300
@@ -2525,10 +2525,10 @@ date,scheme_code,scheme_name,nav
 2026-12-02,127040,Motilal Oswal Midcap Fund-Regular - IDCW Payout/Reinvestment,47.8063
 2026-12-02,127042,Motilal Oswal Midcap Fund-Direct Plan-Growth Option,122.4803
 2026-12-02,127044,Motilal Oswal Midcap Fund-Direct - IDCW Payout/Reinvestment,49.9569
-2026-12-02,127070,HSBC Asia Pacific (Ex Japan) Dividend Yield Fund,22.5442
-2026-12-02,127071,HSBC Asia Pacific (Ex Japan) Dividend Yield Fund,34.8245
-2026-12-02,127072,HSBC Asia Pacific (Ex Japan) Dividend Yield Fund,22.5844
-2026-12-02,127073,HSBC Asia Pacific (Ex Japan) Dividend Yield Fund,32.0358
+2026-12-02,127070,HSBC Asia Pacific IDCW Yield Fund IDCW,22.5442
+2026-12-02,127071,HSBC Asia Pacific (Ex Japan) Dividend Yield Fund - Growth Direct,34.8245
+2026-12-02,127072,HSBC Asia Pacific IDCW Yield Fund Direct Plan IDCW,22.5844
+2026-12-02,127073,HSBC Asia Pacific (Ex Japan) Dividend Yield Fund - Growth,32.0358
 2026-12-02,127470,Bandhan Banking and PSU Debt Fund - Regular Daily IDCW,10.8764
 2026-12-02,127471,Bandhan Banking and PSU Debt Fund - Direct Daily IDCW,10.4750
 2026-12-02,127849,BANK OF INDIA BALANCED ADVANTAGE FUND REGULAR PLAN  GROWTH,26.5335
@@ -2562,22 +2562,22 @@ date,scheme_code,scheme_name,nav
 2026-12-02,129051,HDFC ARBITRAGE FUND - Regular Plan - Monthly IDCW Option,11.443
 2026-12-02,129052,HDFC ARBITRAGE FUND -Direct Plan - Growth Option,22.065
 2026-12-02,129054,HDFC ARBITRAGE FUND - Monthly IDCW - Direct Plan,11.361
-2026-12-02,129065,HSBC Aggressive Hybrid Active FOF (erstwhile HSBC Managed Solutions India - Growth fund),43.9204
-2026-12-02,129187,Invesco India - Invesco Global Equity Income Fund of Fund,37.6837
-2026-12-02,129188,Invesco India - Invesco Global Equity Income Fund of Fund,41.9191
-2026-12-02,129189,Invesco India - Invesco Global Equity Income Fund of Fund,37.6259
-2026-12-02,129190,Invesco India - Invesco Global Equity Income Fund of Fund,41.4858
-2026-12-02,129191,HSBC Multi Asset Active FOF (erstwhile HSBC Managed Solutions India - Moderate Fund),41.5439
-2026-12-02,129192,HSBC Multi Asset Active FOF (erstwhile HSBC Managed Solutions India - Moderate Fund),30.3161
-2026-12-02,129193,HSBC Multi Asset Active FOF (erstwhile HSBC Managed Solutions India - Moderate Fund),44.4518
-2026-12-02,129194,HSBC Multi Asset Active FOF (erstwhile HSBC Managed Solutions India - Moderate Fund),21.3515
-2026-12-02,129195,HSBC Income Plus Arbitrage Active FOF (erstwhile HSBC Managed Solution India - Conservative Plan),22.8732
-2026-12-02,129196,HSBC Income Plus Arbitrage Active FOF (erstwhile HSBC Managed Solution India - Conservative Plan),16.4849
-2026-12-02,129197,HSBC Income Plus Arbitrage Active FOF (erstwhile HSBC Managed Solution India - Conservative Plan),24.3637
-2026-12-02,129198,HSBC Income Plus Arbitrage Active FOF (erstwhile HSBC Managed Solution India - Conservative Plan),19.4877
-2026-12-02,129199,HSBC Aggressive Hybrid Active FOF (erstwhile HSBC Managed Solutions India - Growth fund),30.99
-2026-12-02,129200,HSBC Aggressive Hybrid Active FOF (erstwhile HSBC Managed Solutions India - Growth fund),46.969
-2026-12-02,129201,HSBC Aggressive Hybrid Active FOF (erstwhile HSBC Managed Solutions India - Growth fund),33.6582
+2026-12-02,129065,HSBC Aggressive Hybrid Active FOF - Growth,43.9204
+2026-12-02,129187,Invesco India - Invesco Global Equity Income Fund of Fund - Regular Plan - Growth,37.6837
+2026-12-02,129188,Invesco India - Invesco Global Equity Income Fund of Fund - Direct Plan - Growth,41.9191
+2026-12-02,129189,Invesco India - Invesco Global Equity Income Fund of Fund - Regular Plan - IDCW (Payout / Reinvestment),37.6259
+2026-12-02,129190,Invesco India - Invesco Global Equity Income Fund of Fund - Direct Plan - IDCW (Payout / Reinvestment),41.4858
+2026-12-02,129191,HSBC Multi Asset Active FOF - Growth,41.5439
+2026-12-02,129192,HSBC Multi Asset Active FOF IDCW,30.3161
+2026-12-02,129193,HSBC Multi Asset Active FOF - Growth Direct,44.4518
+2026-12-02,129194,HSBC Multi Asset Active FOF Direct Plan IDCW,21.3515
+2026-12-02,129195,HSBC Income Plus Arbitrage Active FOF - Growth,22.8732
+2026-12-02,129196,HSBC Income Plus Arbitrage Active FOF IDCW,16.4849
+2026-12-02,129197,HSBC Income Plus Arbitrage Active FOF - Growth Direct,24.3637
+2026-12-02,129198,HSBC Income Plus Arbitrage Active FOF Direct Plan IDCW,19.4877
+2026-12-02,129199,HSBC Aggressive Hybrid Active FOF - Dividend,30.99
+2026-12-02,129200,HSBC Aggressive Hybrid Active FOF - Growth Direct,46.969
+2026-12-02,129201,HSBC Aggressive Hybrid Active FOF - Dividend Direct,33.6582
 2026-12-02,129210,Sundaram Infrastructure Advantage Fund Regular Plan - Income Distribution cum Capital Withdrawal (IDCW),53.1835
 2026-12-02,129211,Sundaram Infrastructure Advantage Fund Direct Plan - Income Distribution cum Capital Withdrawal (IDCW),57.5929
 2026-12-02,129212,Sundaram Infrastructure Advantage Fund Direct Plan - Growth,107.4522
@@ -2610,10 +2610,10 @@ date,scheme_code,scheme_name,nav
 2026-12-02,130312,Axis Credit Risk Fund - Direct Plan - Monthly IDCW,10.1327
 2026-12-02,130313,Axis Credit Risk Fund - Regular Plan - Monthly IDCW,10.0810
 2026-12-02,130314,Axis Credit Risk Fund - Direct Plan - Growth,26.7160
-2026-12-02,130490,DSP Income Plus Arbitrage Omni FoF,16.6846
-2026-12-02,130491,DSP Income Plus Arbitrage Omni FoF,18.6429
-2026-12-02,130492,DSP Income Plus Arbitrage Omni FoF,22.5842
-2026-12-02,130493,DSP Income Plus Arbitrage Omni FoF,24.0385
+2026-12-02,130490,DSP Income Plus Arbitrage Omni FoF - Regular Plan - IDCW,16.6846
+2026-12-02,130491,DSP Income Plus Arbitrage Omni FoF - Direct Plan - IDCW,18.6429
+2026-12-02,130492,DSP Income Plus Arbitrage Omni FoF - Regular Plan - Growth,22.5842
+2026-12-02,130493,DSP Income Plus Arbitrage Omni FoF - Direct Plan - Growth,24.0385
 2026-12-02,130496,HDFC Large & Mid Cap Fund - Growth Option,354.705
 2026-12-02,130497,HDFC Large & Mid Cap Fund - IDCW Option,36.456
 2026-12-02,130498,HDFC Large & Mid Cap Fund - Growth Option - Direct Plan,376.862
@@ -2707,34 +2707,34 @@ date,scheme_code,scheme_name,nav
 2026-12-02,131666,Aditya Birla Sun Life Balanced Advantage Fund - Regular Plan - Growth Option,117.54
 2026-12-02,131670,Aditya Birla Sun Life Balanced Advantage Fund - Direct Plan - Growth Option,135.43
 2026-12-02,131671,Aditya Birla Sun Life Balanced Advantage Fund -DIRECT - IDCW,30.82
-2026-12-02,131863,Aditya Birla Sun Life Multi Asset Omni FoF,65.6026
-2026-12-02,131864,Aditya Birla Sun Life Multi Asset Omni FoF,76.5713
-2026-12-02,131865,Aditya Birla Sun Life Multi Asset Omni FoF,40.9460
-2026-12-02,131866,Aditya Birla Sun Life Multi Asset Omni FoF,36.3018
-2026-12-02,131895,Aditya Birla Sun Life Income Plus Arbitrage Active FOF,25.1651
-2026-12-02,131896,Aditya Birla Sun Life Income Plus Arbitrage Active FOF,40.1272
-2026-12-02,131897,Aditya Birla Sun Life Income Plus Arbitrage Active FOF,26.6668
-2026-12-02,131898,Aditya Birla Sun Life Income Plus Arbitrage Active FOF,42.5876
-2026-12-02,132003,Aditya Birla Sun Life Global Excellence Equity Fund Of Fund,40.9908
-2026-12-02,132005,Aditya Birla Sun Life Global Excellence Equity Fund Of Fund,40.9654
-2026-12-02,132009,Aditya Birla Sun Life Global Excellence Equity Fund Of Fund,43.9294
-2026-12-02,132010,Aditya Birla Sun Life Global Excellence Equity Fund Of Fund,43.9518
-2026-12-02,132138,Aditya Birla Sun Life Global Emerging Opportunities Fund,28.8015
-2026-12-02,132139,Aditya Birla Sun Life Global Emerging Opportunities Fund,28.8064
-2026-12-02,132140,Aditya Birla Sun Life Global Emerging Opportunities Fund,30.3745
-2026-12-02,132141,Aditya Birla Sun Life Global Emerging Opportunities Fund,26.8646
-2026-12-02,132174,Aditya Birla Sun Life Aggressive Hybrid Omni FOF,44.7848
-2026-12-02,132175,Aditya Birla Sun Life Aggressive Hybrid Omni FOF,40.1688
-2026-12-02,132178,Aditya Birla Sun Life Conservative Hybrid Active FOF,35.8583
-2026-12-02,132179,Aditya Birla Sun Life Conservative Hybrid Active FOF,32.6236
-2026-12-02,132180,Aditya Birla Sun Life Dynamic Asset Allocation Omni FOF,57.5530
-2026-12-02,132181,Aditya Birla Sun Life Dynamic Asset Allocation Omni FOF,52.6813
-2026-12-02,132183,Aditya Birla Sun Life Conservative Hybrid Active FOF,38.3354
-2026-12-02,132184,Aditya Birla Sun Life Conservative Hybrid Active FOF,26.0290
-2026-12-02,132185,Aditya Birla Sun Life Aggressive Hybrid Omni FOF,48.2482
-2026-12-02,132186,Aditya Birla Sun Life Dynamic Asset Allocation Omni FOF,63.9096
-2026-12-02,132187,Aditya Birla Sun Life Dynamic Asset Allocation Omni FOF,58.5294
-2026-12-02,132189,Aditya Birla Sun Life Aggressive Hybrid Omni FOF,43.8214
+2026-12-02,131863,Aditya Birla Sun Life Multi Asset Omni FoF-REGULAR - IDCW,65.6026
+2026-12-02,131864,Aditya Birla Sun Life Multi Asset Omni FoF- Regular Plan - Growth Option,76.5713
+2026-12-02,131865,Aditya Birla Sun Life Multi Asset Omni FoF- Direct Plan - Growth Option,40.9460
+2026-12-02,131866,Aditya Birla Sun Life Multi Asset Omni FOF-DIRECT - IDCW,36.3018
+2026-12-02,131895,Aditya Birla Sun Life Income Plus Arbitrage Active FOF- REGULAR - IDCW,25.1651
+2026-12-02,131896,Aditya Birla Sun Life Income Plus Arbitrage Active FOF- Regular Plan - Growth Option,40.1272
+2026-12-02,131897,Aditya Birla Sun Life Income Plus Arbitrage Active FOF- DIRECT - IDCW,26.6668
+2026-12-02,131898,Aditya Birla Sun Life Income Plus Arbitrage Active FOF- Direct Plan - Growth Option,42.5876
+2026-12-02,132003,Aditya Birla Sun Life Global Excellence Equity Fund Of Fund-REGULAR - RETAIL - IDCW,40.9908
+2026-12-02,132005,Aditya Birla Sun Life Global Excellence Equity Fund Of Fund- Retail Plan - Regular Plan - Growth Option,40.9654
+2026-12-02,132009,Aditya Birla Sun Life Global Excellence Equity Fund Of Fund - Retail Plan - Direct Plan - Growth Option,43.9294
+2026-12-02,132010,Aditya Birla Sun Life Global Excellence Equity Fund Of Fund-DIRECT - RETAIL - IDCW,43.9518
+2026-12-02,132138,Aditya Birla SUn Life Global Emerging Opportunities Fund - Regular Plan - Growth Option,28.8015
+2026-12-02,132139,Aditya Birla Sun Life Global Emerging Opportunities Fund - Regular - IDCW,28.8064
+2026-12-02,132140,Aditya Birla Sun Life Global Emerging Opportunities Fund - Direct plan - Growth Option,30.3745
+2026-12-02,132141,Aditya Birla Sun Life Global Emerging Opportunities Fund - Direct - IDCW,26.8646
+2026-12-02,132174,Aditya Birla Sun Life Aggressive Hybrid Omni FOF- Regular Plan - Growth Option,44.7848
+2026-12-02,132175,Aditya Birla Sun Life Aggressive Hybrid Omni FOF-  Regular -  IDCW,40.1688
+2026-12-02,132178,Aditya Birla Sun Life Conservative Hybrid Active FOF- Regular Plan - Growth Option,35.8583
+2026-12-02,132179,Aditya Birla Sun Life Conservative Hybrid Active FOF -Regular - IDCW,32.6236
+2026-12-02,132180,Aditya Birla Sun Life Dynamic Asset Allocation Omni FOF- Regular Plan - Growth Option,57.5530
+2026-12-02,132181,Aditya Birla Sun Life Dynamic Asset Allocation Omni FOF-Regular - IDCW,52.6813
+2026-12-02,132183,Aditya Birla Sun Life Conservative Hybrid Active FOF- Direct Plan - Growth Option,38.3354
+2026-12-02,132184,Aditya Birla Sun Life Conservative Hybrid Active FOF-Direct - IDCW,26.0290
+2026-12-02,132185,Aditya Birla Sun Life Aggressive Hybrid Omni FOF- Direct Plan - Growth Option,48.2482
+2026-12-02,132186,Aditya Birla Sun Life Dynamic Asset Allocation Omni FOF- Direct Plan - Growth Option,63.9096
+2026-12-02,132187,Aditya Birla Sun Life Dynamic Asset Allocation Omni FOF- Direct - IDCW,58.5294
+2026-12-02,132189,Aditya Birla Sun Life Aggressive Hybrid Omni FOF- Direct - IDCW,43.8214
 2026-12-02,132756,Tata ELSS Fund-Growth-Direct Plan,55.5775
 2026-12-02,132757,Tata ELSS Fund-Growth-Regular Plan,47.8302
 2026-12-02,132848,HDFC Corporate Bond Fund - IDCW Option,20.8133
@@ -2745,10 +2745,10 @@ date,scheme_code,scheme_name,nav
 2026-12-02,132873,NIPPON INDIA CREDIT RISK FUND - DIRECT Plan - IDCW Option,23.1732
 2026-12-02,132917,Aditya Birla Sun Life Dynamic Term Fund -Regular - IDCW,12.2592
 2026-12-02,132918,Aditya Birla Sun Life Dynamic Term Fund -Direct - IDCW,13.3811
-2026-12-02,132987,Franklin India Income Plus Arbitrage Active Fund of Funds,22.6437
-2026-12-02,132988,Franklin India Income Plus Arbitrage Active Fund of Funds,20.9136
-2026-12-02,132989,Franklin India Income Plus Arbitrage Active Fund of Funds,25.6525
-2026-12-02,132990,Franklin India Income Plus Arbitrage Active Fund of Funds,23.5125
+2026-12-02,132987,Franklin India Income Plus Arbitrage Active Fund of Funds- Growth Plan,22.6437
+2026-12-02,132988,Franklin India Income Plus Arbitrage Active Fund of Funds- IDCW,20.9136
+2026-12-02,132989,Franklin India Income Plus Arbitrage Active Fund of Funds- Growth Plan - Direct,25.6525
+2026-12-02,132990,Franklin India Income Plus Arbitrage Active Fund of Funds - Direct - IDCW,23.5125
 2026-12-02,132995,Aditya Birla Sun Life Equity Savings Fund - Direct Plan - Growth,26.60
 2026-12-02,132996,Aditya Birla Sun Life Equity Savings Fund - Direct - IDCW,15.61
 2026-12-02,132997,Aditya Birla Sun Life Equity Savings Fund - Regular - IDCW,13.18
@@ -2953,10 +2953,10 @@ date,scheme_code,scheme_name,nav
 2026-12-02,134885,LIC MF ULIS (15 Yrs. Regular Premium Uniform Cover Half-Yearly)-Direct Plan-IDCW Reinvestment,41.727
 2026-12-02,134886,LIC MF ULIS (15 Yrs. Regular Premium Uniform Cover Yearly)-Direct Plan-IDCW Reinvestment,41.727
 2026-12-02,134887,LIC MF ULIS (15 Yrs. Regular Premium Uniform Cover Monthly)-Direct Plan-IDCW Reinvestment,41.727
-2026-12-02,134922,Nippon India US Equity Opportunities Fund,40.3562
-2026-12-02,134923,Nippon India US Equity Opportunities Fund,45.7181
-2026-12-02,134924,Nippon India US Equity Opportunities Fund,40.3562
-2026-12-02,134925,Nippon India US Equity Opportunities Fund,45.7181
+2026-12-02,134922,Nippon India US Equity Opportunities Fund- Growth Plan- Growth Option,40.3562
+2026-12-02,134923,Nippon India US Equity Opportunities Fund- Direct Plan- Growth Plan- Growth Option,45.7181
+2026-12-02,134924,NIPPON INDIA - US EQUITY OPPORTUNITIES FUND - IDCW Option,40.3562
+2026-12-02,134925,NIPPON INDIA - US EQUITY OPPORTUNITIES FUND - Direct Plan - IDCW Option,45.7181
 2026-12-02,134954,JM Large Cap Fund (Regular) - Quarterly IDCW,36.2458
 2026-12-02,134955,JM Large Cap Fund (Regular) - Half Yearly IDCW,26.3294
 2026-12-02,134956,JM Large Cap Fund (Direct) - Monthly IDCW,76.5971
@@ -3132,14 +3132,14 @@ date,scheme_code,scheme_name,nav
 2026-12-02,138382,PGIM India Aggressive Hybrid Equity Fund - Growth Option,134.35
 2026-12-02,138386,PGIM India Aggressive Hybrid Equity Fund - Direct Plan - Growth,163.85
 2026-12-02,138387,PGIM India Aggressive Hybrid Equity Fund - Direct Plan - Dividend,26.01
-2026-12-02,138453,PGIM India Emerging Markets Equity Fund of Fund,18.16
-2026-12-02,138456,PGIM India Emerging Markets Equity Fund of Fund,20.98
+2026-12-02,138453,PGIM India Emerging Markets Equity Fund of Fund- Growth,18.16
+2026-12-02,138456,PGIM India Emerging Markets Equity Fund of Fund - Direct Plan - Growth,20.98
 2026-12-02,138467,PGIM India Gilt Fund - Quarterly Dividend,12.8058
 2026-12-02,138470,PGIM India Gilt Fund - Growth,30.6427
 2026-12-02,138472,PGIM India Gilt Fund - Direct Plan - Growth,33.5591
 2026-12-02,138474,PGIM India Gilt Fund - Direct Plan - Quarterly Dividend,13.6974
-2026-12-02,138523,PGIM India Global Equity Opportunities Fund of Fund,42.59
-2026-12-02,138528,PGIM India Global Equity Opportunities Fund of Fund,48.83
+2026-12-02,138523,PGIM India Global Equity Opportunities Fund of Fund- Growth,42.59
+2026-12-02,138528,PGIM India Global Equity Opportunities Fund of Fund- Direct Plan - Growth,48.83
 2026-12-02,138875,PGIM India Arbitrage Fund - Direct Plan - Growth,21.4276
 2026-12-02,138876,PGIM India Arbitrage Fund - Regular Plan - Growth,19.8568
 2026-12-02,138877,PGIM India Arbitrage Fund - Direct Plan - Regular Dividend,12.748
@@ -3261,12 +3261,12 @@ date,scheme_code,scheme_name,nav
 2026-12-02,140235,Edelweiss Money Market Fund - Direct Plan - IDCW Option,30.1663
 2026-12-02,140236,Edelweiss Money Market Fund - Direct Plan - Annual - IDCW Option,32.2665
 2026-12-02,140237,Edelweiss Money Market Fund - Direct Plan - Growth Option,34.3177
-2026-12-02,140242,Edelweiss Greater China Equity Off-shore Fund,50.884
-2026-12-02,140243,Edelweiss Greater China Equity Off-shore Fund,57.867
-2026-12-02,140255,Edelweiss ASEAN Equity Off-shore Fund,31.576
-2026-12-02,140256,Edelweiss ASEAN Equity Off-shore Fund,35.59
-2026-12-02,140273,Edelweiss US Value Equity Offshore Fund,43.3937
-2026-12-02,140274,Edelweiss US Value Equity Offshore Fund,48.5573
+2026-12-02,140242,Edelweiss Greater China Equity Off-shore Fund - Regular Plan - Growth Option,50.884
+2026-12-02,140243,Edelweiss Greater China Equity Off-shore Fund - Direct Plan - Growth Option,57.867
+2026-12-02,140255,Edelweiss ASEAN Equity Off-shore Fund - Regular Plan - Growth Option,31.576
+2026-12-02,140256,Edelweiss ASEAN Equity Off-shore Fund - Direct Plan - Growth Option,35.59
+2026-12-02,140273,Edelweiss US Value Equity Offshore Fund - Regular Plan - Growth Option,43.3937
+2026-12-02,140274,Edelweiss US Value Equity Offshore Fund - Direct Plan - Growth Option,48.5573
 2026-12-02,140283,Edelweiss Banking and PSU Debt Fund - Regular Plan - Growth Option,26.1878
 2026-12-02,140284,Edelweiss Banking and PSU Debt Fund - Regular Plan - IDCW Option,17.3001
 2026-12-02,140286,Edelweiss Banking and PSU Debt Fund - Direct Plan - Growth Option,27.2545
@@ -3277,8 +3277,8 @@ date,scheme_code,scheme_name,nav
 2026-12-02,140292,Edelweiss Banking and PSU Debt Fund - Regular Plan Monthly - IDCW Option,11.1508
 2026-12-02,140293,Edelweiss Banking and PSU Debt Fund - Direct Plan Monthly - IDCW Option,10.9044
 2026-12-02,140294,Edelweiss Banking and PSU Debt Fund - Regular Plan Fortnightly - IDCW Option,13.8509
-2026-12-02,140295,Edelweiss Europe Dynamic Equity Offshore Fund,29.1066
-2026-12-02,140296,Edelweiss Europe Dynamic Equity Offshore Fund,32.4708
+2026-12-02,140295,Edelweiss Europe Dynamic Equity Offshore Fund - Growth Option - Regular Plan,29.1066
+2026-12-02,140296,Edelweiss Europe Dynamic Equity Offshore Fund - Growth Option - Direct Plan,32.4708
 2026-12-02,140297,Edelweiss Gilt Fund - Regular Plan - Growth Option,24.7132
 2026-12-02,140298,Edelweiss Gilt Fund - Direct Plan - Growth Option,26.5355
 2026-12-02,140301,Edelweiss Gilt Fund - Regular Plan - IDCW Option,23.0503
@@ -3291,8 +3291,8 @@ date,scheme_code,scheme_name,nav
 2026-12-02,140308,Edelweiss Gilt Fund - Direct Plan Monthly - IDCW Option,16.4216
 2026-12-02,140309,Edelweiss Gilt Fund - Direct Plan - Annual Dividend Option,24.8654
 2026-12-02,140310,Edelweiss Gilt Fund - Regular Plan - Annual - IDCW Option,23.0448
-2026-12-02,140327,Edelweiss Emerging Markets Opportunities Equity Offshore Fund,26.9646
-2026-12-02,140328,Edelweiss Emerging Markets Opportunities Equity Offshore Fund,24.532
+2026-12-02,140327,Edelweiss Emerging Markets Opportunities Equity Offshore Fund - Direct Plan - Growth Option,26.9646
+2026-12-02,140328,Edelweiss Emerging Markets Opportunities Equity Offshore Fund - Regular Plan - Growth Option,24.532
 2026-12-02,140347,Edelweiss Equity Savings Fund - Direct Plan - Growth Option,31.2471
 2026-12-02,140348,Edelweiss Equity Savings Fund - Direct Plan - IDCW Option,22.0917
 2026-12-02,140349,Edelweiss Equity Savings Fund - Regular Plan - IDCW Option,18.6824
@@ -3356,8 +3356,8 @@ date,scheme_code,scheme_name,nav
 2026-12-02,140913,UTI Liquid Fund - Direct Plan - Fortnightly IDCW,115.8552
 2026-12-02,141060,Quantum Dynamic Term Fund - Regular Plan Monthly IDCW,10.3586
 2026-12-02,141061,Quantum Dynamic Term Fund - Regular Plan Growth Option,22.2108
-2026-12-02,141062,Quantum Diversified Equity All Cap Active FOF,87.011
-2026-12-02,141063,Quantum Diversified Equity All Cap Active FOF,88.291
+2026-12-02,141062,Quantum Diversified Equity All Cap Active FOF - Regular Plan IDCW,87.011
+2026-12-02,141063,Quantum Diversified Equity All Cap Active FOF - Regular Plan Growth Option,88.291
 2026-12-02,141064,Quantum Gold ETF FOF - Regular Plan Growth Option,46.6631
 2026-12-02,141065,Quantum Liquid Fund - Regular Plan Daily IDCW,10.0002
 2026-12-02,141066,Quantum Liquid Fund - Regular Plan Growth Option,37.8774
@@ -3366,7 +3366,7 @@ date,scheme_code,scheme_name,nav
 2026-12-02,141069,Quantum Value Fund - Regular Plan IDCW,123.11
 2026-12-02,141070,Quantum ELSS Tax Saver Fund - Regular Plan Growth Option,123.13
 2026-12-02,141071,Quantum ELSS Tax Saver Fund - Regular Plan IDCW,121.80
-2026-12-02,141072,Quantum Multi Asset Active FOF,35.9976
+2026-12-02,141072,Quantum Multi Asset Active FOF - Regular Plan Growth Option,35.9976
 2026-12-02,141139,Sundaram Long Term Micro Cap Tax Advantage Fund Series V Regular Plan - Growth,29.1045
 2026-12-02,141140,Sundaram Long Term Micro Cap Tax Advantage Fund Series V Regular Plan - Payout of Income Distribution cum Capital Withdrawal (IDCW),27.6744
 2026-12-02,141141,Sundaram Long Term Micro Cap Tax Advantage Fund Series V Direct Plan - Growth,30.0258
@@ -3678,12 +3678,12 @@ date,scheme_code,scheme_name,nav
 2026-12-02,144760,Axis Ultra Short Duration Fund - Regular Plan - Monthly IDCW,10.0316
 2026-12-02,144761,Axis Ultra Short Duration Fund - Regular Plan - Regular IDCW,15.9556
 2026-12-02,144762,Axis Ultra Short Duration Fund - Regular Plan - Weekly IDCW,10.0690
-2026-12-02,144834,Sundaram Services Fund,21.9859
-2026-12-02,144835,Sundaram Services Fund,40.6622
-2026-12-02,144836,Sundaram Services Fund,24.2175
-2026-12-02,144837,Sundaram Services Fund,24.2175
-2026-12-02,144838,Sundaram Services Fund,36.9853
-2026-12-02,144839,Sundaram Services Fund,21.9859
+2026-12-02,144834,Sundaram Services Fund Regular Plan - Reinvestment of Income Distribution cum Capital Withdrawal (IDCW),21.9859
+2026-12-02,144835,Sundaram Services Fund Direct Plan - Growth,40.6622
+2026-12-02,144836,Sundaram Services Fund Direct Plan - Payout of Income Distribution cum Capital Withdrawal (IDCW),24.2175
+2026-12-02,144837,Sundaram Services Fund Direct Plan - Reinvestment of Income Distribution cum Capital Withdrawal (IDCW),24.2175
+2026-12-02,144838,Sundaram Services Fund Regular Plan - Growth,36.9853
+2026-12-02,144839,Sundaram Services Fund Regular Plan - Payout of Income Distribution cum Capital Withdrawal (IDCW),21.9859
 2026-12-02,144902,Shriram Flexi Cap Fund - Regular Growth,20.4739
 2026-12-02,144903,Shriram Flexi Cap Fund - Regular-IDCW,20.4666
 2026-12-02,144905,Shriram Flexi Cap Fund - Direct Growth,23.6199
@@ -3708,10 +3708,10 @@ date,scheme_code,scheme_name,nav
 2026-12-02,145076,ICICI Prudential Manufacturing Fund - Direct Plan - IDCW Option,25.12
 2026-12-02,145077,ICICI Prudential Manufacturing Fund - Cumulative Option,38.67
 2026-12-02,145078,ICICI Prudential Manufacturing Fund - IDCW Option,22.14
-2026-12-02,145109,Axis Large & Mid Cap Fund,27.18
-2026-12-02,145110,Axis Large & Mid Cap Fund,40.51
-2026-12-02,145111,Axis Large & Mid Cap Fund,21.14
-2026-12-02,145112,Axis Large & Mid Cap Fund,36.24
+2026-12-02,145109,Axis Large & Mid Cap Fund - Direct Plan - IDCW,27.18
+2026-12-02,145110,Axis Large & Mid Cap Fund - Direct Plan - Growth,40.51
+2026-12-02,145111,Axis Large & Mid Cap Fund - Regular Plan - IDCW,21.14
+2026-12-02,145112,Axis Large & Mid Cap Fund - Regular Plan - Growth,36.24
 2026-12-02,145137,Invesco India Small Cap Fund - Direct Plan - Growth,57.77
 2026-12-02,145138,Invesco India Small Cap Fund - Direct Plan - IDCW (Payout / Reinvestment),42.91
 2026-12-02,145139,Invesco India Small Cap Fund - Regular Plan - Growth,51.24
@@ -3744,10 +3744,10 @@ date,scheme_code,scheme_name,nav
 2026-12-02,145400,ICICI Prudential Ultra Short Term Fund - Direct Plan - Weekly IDCW,10.0852
 2026-12-02,145402,ICICI Prudential Ultra Short Term Fund - Weekly IDCW,10.0691
 2026-12-02,145404,ICICI Prudential Ultra Short Term Fund - Direct Plan - Daily IDCW,10.0007
-2026-12-02,145453,DSP Healthcare Fund,27.5160
-2026-12-02,145454,DSP Healthcare Fund,53.3820
-2026-12-02,145455,DSP Healthcare Fund,30.8700
-2026-12-02,145456,DSP Healthcare Fund,47.5000
+2026-12-02,145453,DSP Healthcare Fund - Regular Plan - IDCW,27.5160
+2026-12-02,145454,DSP Healthcare Fund - Direct Plan - Growth,53.3820
+2026-12-02,145455,DSP Healthcare Fund - Direct Plan - IDCW,30.8700
+2026-12-02,145456,DSP Healthcare Fund - Regular Plan - Growth,47.5000
 2026-12-02,145471,Union Value Fund - Regular Plan - Growth Option,29.16
 2026-12-02,145472,Union Value Fund - Regular Plan - IDCW Option,29.16
 2026-12-02,145473,Union Value Fund - Direct Plan - Growth Option,31.46
@@ -4080,10 +4080,10 @@ date,scheme_code,scheme_name,nav
 2026-12-02,147314,WhiteOak Capital Ultra Short Term Fund- Regular plan-Monthly Payout/ Reinvestment of Income Distribution cum capital withdrawal option (IDCW),1006.0502
 2026-12-02,147315,WhiteOak Capital Ultra Short Term Fund- Direct plan-Fortnightly Payout/ Reinvestment of Income Distribution cum capital withdrawal option (IDCW),1004.8956
 2026-12-02,147316,WhiteOak Capital Ultra Short Term Fund- Direct plan-Daily Reinvestment of Income Distribution cum capital withdrawal option (IDCW),1004.9899
-2026-12-02,147345,ICICI Prudential MNC Fund,30.18
-2026-12-02,147346,ICICI Prudential MNC Fund,33.12
-2026-12-02,147347,ICICI Prudential MNC Fund,19.86
-2026-12-02,147348,ICICI Prudential MNC Fund,17.42
+2026-12-02,147345,ICICI Prudential MNC Fund - Growth Option,30.18
+2026-12-02,147346,ICICI Prudential MNC Fund - Direct Plan - Growth Option,33.12
+2026-12-02,147347,ICICI Prudential MNC Fund - Direct Plan - IDCW Option,19.86
+2026-12-02,147348,ICICI Prudential MNC Fund - IDCW Option,17.42
 2026-12-02,147371,QUANTUM ESG BEST IN CLASS STRATEGY FUND - REGULAR PLAN - GROWTH OPTION,23.61
 2026-12-02,147372,QUANTUM ESG BEST IN CLASS STRATEGY FUND - DIRECT PLAN - GROWTH OPTION,25.40
 2026-12-02,147373,Baroda BNP Paribas Money Market Fund - Direct Plan - Monthly IDCW,1033.2933
@@ -4202,14 +4202,14 @@ date,scheme_code,scheme_name,nav
 2026-12-02,147624,Motilal Oswal Nifty Smallcap 250 Index - Regular Plan,38.4155
 2026-12-02,147625,Motilal Oswal Nifty 500 Index Fund - Direct Plan,28.1519
 2026-12-02,147626,Motilal Oswal Nifty 500 Index Fund - Regular Plan,26.7943
-2026-12-02,147645,ICICI Prudential Global Advantage Fund (FOF),22.7663
-2026-12-02,147646,ICICI Prudential Global Advantage Fund (FOF),21.6812
-2026-12-02,147647,ICICI Prudential Global Advantage Fund (FOF),21.6819
-2026-12-02,147648,ICICI Prudential Global Advantage Fund (FOF),22.7663
-2026-12-02,147661,ICICI Prudential Commodities Fund,44.40
-2026-12-02,147662,ICICI Prudential Commodities Fund,48.58
-2026-12-02,147663,ICICI Prudential Commodities Fund,28.54
-2026-12-02,147664,ICICI Prudential Commodities Fund,32.20
+2026-12-02,147645,ICICI Prudential Global Advantage Fund (FOF) - Direct Plan - IDCW,22.7663
+2026-12-02,147646,ICICI Prudential Global Advantage Fund (FOF) - IDCW,21.6812
+2026-12-02,147647,ICICI Prudential Global Advantage Fund (FOF) - Growth Option,21.6819
+2026-12-02,147648,ICICI Prudential Global Advantage Fund (FOF) - Direct Plan - Growth Option,22.7663
+2026-12-02,147661,ICICI Prudential Commodities Fund - Growth Option,44.40
+2026-12-02,147662,ICICI Prudential Commodities Fund - Direct Plan - Growth Option,48.58
+2026-12-02,147663,ICICI Prudential Commodities Fund - IDCW Option,28.54
+2026-12-02,147664,ICICI Prudential Commodities Fund - Direct Plan - IDCW Option,32.20
 2026-12-02,147665,Axis Nifty 100 Index Fund - Regular Plan - Growth Option,22.5876
 2026-12-02,147666,Axis Nifty 100 Index Fund - Direct Plan - Growth Option,23.8469
 2026-12-02,147667,Axis Nifty 100 Index Fund - Regular Plan - IDCW,21.4240
@@ -4227,10 +4227,10 @@ date,scheme_code,scheme_name,nav
 2026-12-02,147716,ITI Overnight Fund - Regular Plan - Fortnightly IDCW Option,1001.9152
 2026-12-02,147717,ITI Overnight Fund - Direct Plan - Monthly IDCW Option,1001.8925
 2026-12-02,147718,ITI Overnight Fund - Regular Plan - Monthly IDCW Option,1001.8791
-2026-12-02,147724,Kotak Pioneer Fund,35.551
-2026-12-02,147725,Kotak Pioneer Fund,39.634
-2026-12-02,147727,Kotak Pioneer Fund,39.639
-2026-12-02,147728,Kotak Pioneer Fund,35.567
+2026-12-02,147724,Kotak Pioneer Fund- Regular Plan- Growth Option,35.551
+2026-12-02,147725,Kotak Pioneer Fund-Direct Plan-Reinvestment of Income Distribution cum capital withdrawal option,39.634
+2026-12-02,147727,Kotak Pioneer Fund- Direct Plan- Growth Option,39.639
+2026-12-02,147728,Kotak Pioneer Fund- Regular Plan- Reinvestment of Income Distribution cum capital withdrawal option,35.567
 2026-12-02,147729,Mahindra Manulife Ultra Short Term Fund - Regular Plan - Daily IDCW,1119.3611
 2026-12-02,147730,Mahindra Manulife Ultra Short Term Fund - Regular Plan - Weekly IDCW,1000.7152
 2026-12-02,147731,Mahindra Manulife Ultra Short Term Fund - Direct Plan -Growth,1540.8104
@@ -4299,10 +4299,10 @@ date,scheme_code,scheme_name,nav
 2026-12-02,147846,Aditya Birla Sun Life PSU Equity Fund-Regular Plan-Growth,37.32
 2026-12-02,147847,Aditya Birla Sun Life PSU Equity Fund-Regular - Payout of IDCW,26.76
 2026-12-02,147849,Bharat Bond ETF - April 2030,1612.5762
-2026-12-02,147854,Bharat Bond FOF - April 2030,16.0395
-2026-12-02,147855,Bharat Bond FOF - April 2030,16.0395
-2026-12-02,147856,Bharat Bond FOF - April 2030,16.0395
-2026-12-02,147857,Bharat Bond FOF - April 2030,16.0395
+2026-12-02,147854,Bharat Bond FOF - April 2030 - Regular Plan - Growth Option,16.0395
+2026-12-02,147855,BHARAT Bond FOF - April 2030 - Direct Plan - IDCW Option,16.0395
+2026-12-02,147856,BHARAT Bond FOF - April 2030 - Regular Plan - IDCW Option,16.0395
+2026-12-02,147857,Bharat Bond FOF - April 2030 - Direct Plan - Growth Option,16.0395
 2026-12-02,147878,Invesco India Overnight Fund - Regular Plan - Growth,1403.8327
 2026-12-02,147879,Invesco India Overnight Fund - Regular Plan - Monthly IDCW (Payout / Reinvestment),1001.6454
 2026-12-02,147880,Invesco India Overnight Fund - Regular Plan - Daily IDCW (Reinvestment),1000.1395
@@ -4310,18 +4310,18 @@ date,scheme_code,scheme_name,nav
 2026-12-02,147883,Invesco India Overnight Fund - Direct Plan - Growth,1409.294
 2026-12-02,147884,Invesco India Overnight Fund - Direct Plan - Daily IDCW (Reinvestment),1000.5303
 2026-12-02,147886,Invesco India Overnight Fund - Direct Plan - Monthly IDCW (Payout / Reinvestment),1000.8439
-2026-12-02,147888,Axis Income Plus Arbitrage Omni FOF,15.5169
-2026-12-02,147889,Axis Income Plus Arbitrage Omni FOF,15.8723
-2026-12-02,147890,Axis Income Plus Arbitrage Omni FOF,15.5124
-2026-12-02,147891,Axis Income Plus Arbitrage Omni FOF,15.8856
-2026-12-02,147892,Axis Income Plus Arbitrage Omni FOF,15.8856
-2026-12-02,147893,Axis Income Plus Arbitrage Omni FOF,12.2532
-2026-12-02,147894,Axis Income Plus Arbitrage Omni FOF,11.5333
-2026-12-02,147895,Axis Income Plus Arbitrage Omni FOF,14.3756
-2026-12-02,147896,Axis Income Plus Arbitrage Omni FOF,15.5115
-2026-12-02,147897,Axis Income Plus Arbitrage Omni FOF,12.0603
-2026-12-02,147898,Axis Income Plus Arbitrage Omni FOF,14.0573
-2026-12-02,147905,Axis Income Plus Arbitrage Omni FOF,11.3764
+2026-12-02,147888,Axis Income Plus Arbitrage Omni FOF - Regular Plan - IDCW,15.5169
+2026-12-02,147889,Axis Income Plus Arbitrage Omni FOF - Direct Plan - Growth Option,15.8723
+2026-12-02,147890,Axis Income Plus Arbitrage Omni FOF - Regular Plan - Growth Option,15.5124
+2026-12-02,147891,Axis Income Plus Arbitrage Omni FOF - Direct Plan - IDCW,15.8856
+2026-12-02,147892,Axis Income Plus Arbitrage Omni FOF - Direct Plan - Monthly IDCW,15.8856
+2026-12-02,147893,Axis Income Plus Arbitrage Omni FOF - Direct Plan - Quarterly IDCW,12.2532
+2026-12-02,147894,Axis Income Plus Arbitrage Omni FOF - Direct Plan - Half Yearly Dividend Option,11.5333
+2026-12-02,147895,Axis Income Plus Arbitrage Omni FOF - Direct Plan - Annual IDCW,14.3756
+2026-12-02,147896,Axis Income Plus Arbitrage Omni FOF - Regular Plan - Monthly IDCW,15.5115
+2026-12-02,147897,Axis Income Plus Arbitrage Omni FOF - Regular Plan - Half Yearly IDCW,12.0603
+2026-12-02,147898,Axis Income Plus Arbitrage Omni FOF - Regular Plan - Annual IDCW,14.0573
+2026-12-02,147905,Axis Income Plus Arbitrage Omni FOF - Regular Plan - Quarterly IDCW,11.3764
 2026-12-02,147906,Mirae Asset Nifty Next 50 ETF,759.7041
 2026-12-02,147907,HSBC Ultra Short Term Fund - Regular Growth,1475.6493
 2026-12-02,147908,HSBC Ultra Short Term Fund - Direct Growth,1499.5235
@@ -4351,18 +4351,18 @@ date,scheme_code,scheme_name,nav
 2026-12-02,147951,BANK OF INDIA Overnight Fund Direct Plan Growth,1418.9813
 2026-12-02,147952,BANK OF INDIA Overnight Fund Direct Plan- Daily IDCW,1000.0000
 2026-12-02,147953,BANK OF INDIA Overnight Fund Regular Plan- Daily IDCW,1000.0000
-2026-12-02,148033,ICICI Prudential Diversified Equity All Cap Omni FOF,32.7326
-2026-12-02,148034,ICICI Prudential Diversified Equity All Cap Omni FOF,25.3080
-2026-12-02,148035,ICICI Prudential Diversified Equity All Cap Omni FOF,34.3394
-2026-12-02,148036,ICICI Prudential Diversified Equity All Cap Omni FOF,26.7435
-2026-12-02,148049,Tata Multi Asset Allocation Fund,27.9251
-2026-12-02,148050,Tata Multi Asset Allocation Fund,25.0261
-2026-12-02,148051,Tata Multi Asset Allocation Fund,25.0261
-2026-12-02,148052,Tata Multi Asset Allocation Fund,27.9251
-2026-12-02,148053,Tata Multi Asset Allocation Fund,27.9251
-2026-12-02,148054,Tata Multi Asset Allocation Fund,25.0261
-2026-12-02,148063,Edelweiss US Technology Equity Fund of Fund,34.4974
-2026-12-02,148064,Edelweiss US Technology Equity Fund of Fund,32.3723
+2026-12-02,148033,ICICI Prudential Diversified Equity All Cap Omni FOF - Growth,32.7326
+2026-12-02,148034,ICICI Prudential Diversified Equity All Cap Omni FOF - IDCW,25.3080
+2026-12-02,148035,ICICI Prudential Diversified Equity All Cap Omni FOF - Direct Plan - Growth,34.3394
+2026-12-02,148036,ICICI Prudential Diversified Equity All Cap Omni FOF - Direct Plan - IDCW,26.7435
+2026-12-02,148049,Tata Multi Asset Allocation Fund-Direct Plan-Dividend Payout,27.9251
+2026-12-02,148050,Tata Multi Asset Allocation Fund-Regular Plan-Growth,25.0261
+2026-12-02,148051,Tata Multi Asset Allocation Fund-Regular Plan-Dividend Reinvestment,25.0261
+2026-12-02,148052,Tata Multi Asset Allocation Fund-Direct Plan-Dividend Reinvestment,27.9251
+2026-12-02,148053,Tata Multi Asset Allocation Fund-Direct Plan-Growth,27.9251
+2026-12-02,148054,Tata Multi Asset Allocation Fund-Regular Plan-Dividend Payout,25.0261
+2026-12-02,148063,Edelweiss US Technology Equity Fund of Fund- Direct Plan- Growth,34.4974
+2026-12-02,148064,Edelweiss US Technology Equity Fund of Fund- Regular Plan- Growth,32.3723
 2026-12-02,148071,Union Midcap Fund - Regular Plan - Growth Option,52.27
 2026-12-02,148072,Union Midcap Fund - Regular Plan - IDCW Option,52.27
 2026-12-02,148073,Union Midcap Fund - Direct Plan - Growth Option,57.28
@@ -4380,8 +4380,8 @@ date,scheme_code,scheme_name,nav
 2026-12-02,148352,ITI Large Cap Fund - Direct Plan - IDCW Option,19.7403
 2026-12-02,148353,ITI Large Cap Fund - Direct Plan - Growth Option,20.7995
 2026-12-02,148354,ITI Large Cap Fund - Regular Plan - IDCW Option,17.4432
-2026-12-02,148381,Motilal Oswal S&P 500 Index Fund,31.7698
-2026-12-02,148382,Motilal Oswal S&P 500 Index Fund,30.6086
+2026-12-02,148381,Motilal Oswal S&P 500 Index Fund - Direct Plan Growth,31.7698
+2026-12-02,148382,Motilal Oswal S&P 500 Index Fund - Regular Plan Growth,30.6086
 2026-12-02,148387,SBI Fixed Maturity Plan (FMP) - Series 34 (3682 Days) - Direct Plan - Growth,14.9562
 2026-12-02,148388,SBI Fixed Maturity Plan (FMP) - Series 34 (3682 Days) - Direct Plan - Income Distribution cum Capital Withdrawal Option (IDCW),14.9563
 2026-12-02,148389,SBI Fixed Maturity Plan (FMP) - Series 34 (3682 Days) - Regular Plan - Growth,14.7382
@@ -4406,15 +4406,15 @@ date,scheme_code,scheme_name,nav
 2026-12-02,148418,Mirae Asset Banking and PSU Debt Fund - Regular Plan - IDCW,13.6961
 2026-12-02,148419,Mirae Asset Banking and PSU Debt Fund - Direct Plan - Growth,14.0917
 2026-12-02,148445,BHARAT Bond ETF- April 2031,1435.5269
-2026-12-02,148450,BHARAT Bond FOF- April 2031,14.2846
-2026-12-02,148451,BHARAT Bond FOF- April 2031,14.2846
-2026-12-02,148452,BHARAT Bond FOF- April 2031,14.2846
-2026-12-02,148453,BHARAT Bond FOF- April 2031,14.2846
+2026-12-02,148450,BHARAT Bond FOF- April 2031- Direct Plan- Growth Option,14.2846
+2026-12-02,148451,BHARAT Bond FOF - April 2031 - Regular Plan - IDCW Option,14.2846
+2026-12-02,148452,BHARAT Bond FOF- April 2031- Regular Plan- Growth Option,14.2846
+2026-12-02,148453,BHARAT Bond FOF - April 2031 - Direct Plan - IDCW Option,14.2846
 2026-12-02,148456,ICICI Prudential Nifty Alpha Low- Volatility 30 ETF,27.8813
-2026-12-02,148457,Nippon India Multi Asset Allocation Fund,26.7130
-2026-12-02,148458,Nippon India Multi Asset Allocation Fund,25.0435
-2026-12-02,148459,Nippon India Multi Asset Allocation Fund,24.6228
-2026-12-02,148460,Nippon India Multi Asset Allocation Fund,22.9597
+2026-12-02,148457,Nippon India Multi Asset Allocation Fund - Direct Plan - Growth Option,26.7130
+2026-12-02,148458,NIPPON INDIA MULTI ASSET ALLOCATION FUND - DIRECT Plan - IDCW Option,25.0435
+2026-12-02,148459,Nippon India Multi Asset Allocation Fund - Regular Plan - Growth Option,24.6228
+2026-12-02,148460,NIPPON INDIA MULTI ASSET ALLOCATION FUND - IDCW Option,22.9597
 2026-12-02,148461,HDFC NIFTY Bank ETF - GROWTH,65.7276
 2026-12-02,148466,ICICI Prudential Nifty IT ETF,36.3197
 2026-12-02,148467,Mahindra Manulife Arbitrage Fund - Regular Plan - Growth,13.2797
@@ -4429,12 +4429,12 @@ date,scheme_code,scheme_name,nav
 2026-12-02,148482,Invesco India Focused Fund - Direct Plan - IDCW (Payout / Reinvestment),26.14
 2026-12-02,148483,Invesco India Focused Fund - Regular Plan - Growth,32.46
 2026-12-02,148484,Invesco India Focused Fund - Regular Plan - IDCW (Payout / Reinvestment),23.36
-2026-12-02,148485,Axis Global Equity Alpha Fund of Fund,24.6563
-2026-12-02,148486,Axis Global Equity Alpha Fund of Fund,23.2148
-2026-12-02,148487,Axis Global Equity Alpha Fund of Fund,24.6488
-2026-12-02,148488,Axis Global Equity Alpha Fund of Fund,23.2149
-2026-12-02,148489,SBI Children's Fund - Investment Plan,50.2525
-2026-12-02,148490,SBI Children's Fund - Investment Plan,54.2118
+2026-12-02,148485,Axis Global Equity Alpha Fund of Fund - Direct Plan - Growth Option,24.6563
+2026-12-02,148486,Axis Global Equity Alpha Fund of Fund - Regular Plan - Growth Option,23.2148
+2026-12-02,148487,Axis Global Equity Alpha Fund of Fund - Direct Plan - IDCW,24.6488
+2026-12-02,148488,Axis Global Equity Alpha Fund of Fund - Regular Plan - IDCW,23.2149
+2026-12-02,148489,SBI Children's Fund - Investment Plan - Regular Plan - Growth,50.2525
+2026-12-02,148490,SBI Children's Fund - Investment Plan - Direct Plan - Growth,54.2118
 2026-12-02,148500,Mirae Asset Diversified Equity Allocator Passive FOF - Direct Plan - Growth,26.293
 2026-12-02,148501,Mirae Asset Diversified Equity Allocator Passive FOF - Direct Plan - IDCW,26.313
 2026-12-02,148502,Mirae Asset Diversified Equity Allocator Passive FOF - Regular Plan - Growth,26.173
@@ -4473,10 +4473,10 @@ date,scheme_code,scheme_name,nav
 2026-12-02,148549,SBI Floating Interest Rates Fund - Direct Plan - Quarterly Income Distribution cum Capital Withdrawal Option (IDCW),14.5963
 2026-12-02,148550,SBI Floating Interest Rates Fund - Direct Plan - Growth,14.5958
 2026-12-02,148551,SBI Floating Interest Rates Fund - Direct Plan - Monthly Income Distribution cum Capital Withdrawal Option (IDCW),14.5949
-2026-12-02,148555,Edelweiss MSCI India Domestic & World Healthcare 45 Index Fund,26.7146
-2026-12-02,148556,Edelweiss MSCI India Domestic & World Healthcare 45 Index Fund,23.5633
-2026-12-02,148557,Edelweiss MSCI India Domestic & World Healthcare 45 Index Fund,25.8085
-2026-12-02,148558,Edelweiss MSCI India Domestic & World Healthcare 45 Index Fund,22.6623
+2026-12-02,148555,Edelweiss MSCI India Domestic & World Healthcare 45 Index Fund Direct Plan - Growth,26.7146
+2026-12-02,148556,Edelweiss MSCI India Domestic & World Healthcare 45 Index Fund - Direct Plan - IDCW Option,23.5633
+2026-12-02,148557,Edelweiss MSCI India Domestic & World Healthcare 45 index Fund Regular Plan - Growth,25.8085
+2026-12-02,148558,Edelweiss MSCI India Domestic & World Healthcare 45 Index Fund - Regular Plan - IDCW Option,22.6623
 2026-12-02,148559,Axis NIFTY Bank ETF,658.2567
 2026-12-02,148560,quant ESG Integration Strategy Fund - Growth Option - Regular Plan,37.3137
 2026-12-02,148561,quant ESG Integration Strategy Fund - IDCW Option - Regular Plan,37.1325
@@ -4495,10 +4495,10 @@ date,scheme_code,scheme_name,nav
 2026-12-02,148591,Union Aggressive Hybrid Fund - Regular Plan - Growth Option,19.34
 2026-12-02,148592,Union Aggressive Hybrid Fund - Direct Plan - Growth Option,20.70
 2026-12-02,148593,Union Aggressive Hybrid Fund - Direct Plan - IDCW Option,18.69
-2026-12-02,148594,DSP Value Fund,24.6760
-2026-12-02,148595,DSP Value Fund,25.8560
-2026-12-02,148596,DSP Value Fund,19.5840
-2026-12-02,148597,DSP Value Fund,17.2460
+2026-12-02,148594,DSP Value Fund - Regular Plan - Growth,24.6760
+2026-12-02,148595,DSP Value Fund - Direct Plan - Growth,25.8560
+2026-12-02,148596,DSP Value Fund - Direct Plan - IDCW,19.5840
+2026-12-02,148597,DSP Value Fund - Regular Plan - IDCW,17.2460
 2026-12-02,148598,ICICI Prudential Quant Fund Growth,23.62
 2026-12-02,148599,ICICI Prudential Quant Fund IDCW,15.11
 2026-12-02,148600,ICICI Prudential Quant Fund Direct Plan Growth,24.57
@@ -4511,10 +4511,10 @@ date,scheme_code,scheme_name,nav
 2026-12-02,148609,HDFC Dividend Yield Fund - Growth Option Direct Plan,27.801
 2026-12-02,148610,HDFC Dividend Yield Fund - Growth Plan,25.661
 2026-12-02,148611,HDFC Dividend Yield Fund - IDCW Plan,20.449
-2026-12-02,148612,Invesco India - Invesco Global Consumer Trends Fund of Fund,10.0427
-2026-12-02,148613,Invesco India - Invesco Global Consumer Trends Fund of Fund,10.0429
-2026-12-02,148614,Invesco India - Invesco Global Consumer Trends Fund of Fund,10.6449
-2026-12-02,148615,Invesco India - Invesco Global Consumer Trends Fund of Fund,10.6442
+2026-12-02,148612,Invesco India - Invesco Global Consumer Trends Fund of Fund - Regular Plan - IDCW (Payout / Reinvestment),10.0427
+2026-12-02,148613,Invesco India - Invesco Global Consumer Trends Fund of Fund - Regular Plan - Growth,10.0429
+2026-12-02,148614,Invesco India - Invesco Global Consumer Trends Fund of Fund - Direct Plan - Growth,10.6449
+2026-12-02,148615,Invesco India - Invesco Global Consumer Trends Fund of Fund - Direct Plan - IDCW (Payout / Reinvestment),10.6442
 2026-12-02,148616,UTI Small Cap Fund - Regular Plan - IDCW (Payout),27.0337
 2026-12-02,148617,UTI Small Cap Fund - Regular Plan - Growth Option,27.034
 2026-12-02,148618,UTI Small Cap Fund - Direct Plan - Growth Option,29.5294
@@ -4524,10 +4524,10 @@ date,scheme_code,scheme_name,nav
 2026-12-02,148622,Mirae Asset Banking and Financial Services Fund - Regular Plan - IDCW,21.317
 2026-12-02,148623,Mirae Asset Banking and Financial Services Fund - Direct Plan - Growth,24.999
 2026-12-02,148624,Mirae Asset Banking and Financial Services Fund - Direct Plan - IDCW,23.225
-2026-12-02,148631,Axis Innovation Fund,22.38
-2026-12-02,148632,Axis Innovation Fund,20.15
-2026-12-02,148633,Axis Innovation Fund,18.73
-2026-12-02,148634,Axis Innovation Fund,24.07
+2026-12-02,148631,Axis Innovation Fund - Regular Plan - Growth Option,22.38
+2026-12-02,148632,Axis Innovation Fund - Direct Plan - IDCW,20.15
+2026-12-02,148633,Axis Innovation Fund - Regular Plan - IDCW,18.73
+2026-12-02,148634,Axis Innovation Fund - Direct Plan - Growth Option,24.07
 2026-12-02,148635,Aditya Birla Sun Life ESG Integration Strategy Fund-Regular Plan-Growth,18.83
 2026-12-02,148636,Aditya Birla Sun Life ESG Integration Strategy Fund-Regular - Payout of IDCW,15.29
 2026-12-02,148637,Aditya Birla Sun Life ESG Integration Strategy Fund-Direct Plan-Growth,20.41
@@ -4536,20 +4536,20 @@ date,scheme_code,scheme_name,nav
 2026-12-02,148642,Nippon India Diversified Equity Flexicap Passive FoF - Direct Plan - Growth Option,22.1126
 2026-12-02,148643,Nippon India Diversified Equity Flexicap Passive FoF - IDCW Option,21.5295
 2026-12-02,148644,Nippon India Diversified Equity Flexicap Passive FoF- DIRECT Plan - IDCW Option,22.1126
-2026-12-02,148645,Kotak International REIT Overseas Equity Active FOF,10.5751
-2026-12-02,148646,Kotak International REIT Overseas Equity Active FOF,11.1399
-2026-12-02,148647,Kotak International REIT Overseas Equity Active FOF,10.5752
-2026-12-02,148649,Kotak International REIT Overseas Equity Active FOF,11.1397
-2026-12-02,148651,ICICI Prudential Business Cycle Fund,27.63
-2026-12-02,148652,ICICI Prudential Business Cycle Fund,20.12
-2026-12-02,148653,ICICI Prudential Business Cycle Fund,25.84
-2026-12-02,148654,ICICI Prudential Business Cycle Fund,18.47
+2026-12-02,148645,Kotak International REIT Overseas Equity Active FOF - Regular Plan - Growth,10.5751
+2026-12-02,148646,Kotak International REIT Overseas Equity Active FOF - Direct Plan - Growth,11.1399
+2026-12-02,148647,Kotak International REIT Overseas Equity Active FOF - Regular Plan - Payout of Income Distribution cum capital withdrawal option,10.5752
+2026-12-02,148649,Kotak International REIT Overseas Equity Active FOF - Direct Plan - Payout of Income Distribution cum capital withdrawal option,11.1397
+2026-12-02,148651,ICICI Prudential Business Cycle Fund Direct Plan Growth,27.63
+2026-12-02,148652,ICICI Prudential Business Cycle Fund Direct Plan IDCW,20.12
+2026-12-02,148653,ICICI Prudential Business Cycle Fund Growth,25.84
+2026-12-02,148654,ICICI Prudential Business Cycle Fund IDCW,18.47
 2026-12-02,148657,PGIM India Balanced Advantage Fund - Regular Plan - Growth Option,15.59
 2026-12-02,148658,PGIM India Balanced Advantage Fund -  Direct Plan - Growth Option,17.25
 2026-12-02,148659,PGIM India Balanced Advantage Fund - Direct Plan - Dividend Option,11.36
 2026-12-02,148660,PGIM India Balanced Advantage Fund - Regular Plan - Dividend Option,11.1
-2026-12-02,148661,Kotak US Specific Equity Passive FOF,25.1967
-2026-12-02,148662,Kotak US Specific Equity Passive FOF,25.7703
+2026-12-02,148661,Kotak US Specific Equity Passive FOF - Regular Plan - Growth,25.1967
+2026-12-02,148662,Kotak US Specific Equity Passive FOF- Direct Plan - Growth,25.7703
 2026-12-02,148663,Nippon India Multi - Asset Omni FoF - Regular Plan - Growth Option,23.0755
 2026-12-02,148664,Nippon India Multi - Asset Omni FoF - DIRECT Plan - IDCW Option,24.4407
 2026-12-02,148665,Nippon India Multi - Asset Omni FoF - IDCW Option,23.0755
@@ -4570,10 +4570,10 @@ date,scheme_code,scheme_name,nav
 2026-12-02,148696,SBI Retirement Benefit Fund - Conservative Plan - Regular Plan - Growth,14.8420
 2026-12-02,148697,SBI Retirement Benefit Fund - Conservative Hybrid Plan - Regular Plan - Income Distribution cum Capital Withdrawal Option (IDCW),16.2516
 2026-12-02,148698,SBI Retirement Benefit Fund - Aggressive Plan - Regular Plan - Growth,21.4096
-2026-12-02,148699,Axis Greater China Equity Fund of Fund,10.60
-2026-12-02,148700,Axis Greater China Equity Fund of Fund,10.60
-2026-12-02,148701,Axis Greater China Equity Fund of Fund,9.95
-2026-12-02,148702,Axis Greater China Equity Fund of Fund,9.95
+2026-12-02,148699,Axis Greater China Equity Fund of Fund - Direct Plan - Growth Option,10.60
+2026-12-02,148700,Axis Greater China Equity Fund of Fund - Direct Plan - IDCW,10.60
+2026-12-02,148701,Axis Greater China Equity Fund of Fund - Regular Plan - Growth Option,9.95
+2026-12-02,148702,Axis Greater China Equity Fund of Fund - Regular Plan - IDCW,9.95
 2026-12-02,148703,UTI Nifty 200 Momentum 30 Index Fund - Direct Plan - Growth Option,21.1459
 2026-12-02,148704,UTI Nifty 200 Momentum 30 Index Fund - Regular Plan - Growth Option,20.5622
 2026-12-02,148705,BANDHAN FLOATING INTEREST RATES FUND  - REGULAR PLAN GROWTH,13.9110
@@ -4610,8 +4610,8 @@ date,scheme_code,scheme_name,nav
 2026-12-02,148744,Kotak Nifty Next 50 Index Fund - Regular Plan - Payout of Income Distribution cum capital withdrawal option,20.9708
 2026-12-02,148745,Kotak Nifty Next 50 Index Fund - Direct Plan - Growth Option,21.5672
 2026-12-02,148746,Kotak Nifty Next 50 Index Fund - Direct Plan -Payout of Income Distribution cum capital withdrawal option,21.5669
-2026-12-02,148747,Motilal Oswal Multi Asset Passive Fund of Fund,18.8778
-2026-12-02,148748,Motilal Oswal Multi Asset Passive Fund of Fund,18.3254
+2026-12-02,148747,Motilal Oswal Multi Asset Passive Fund of Fund - Direct Growth,18.8778
+2026-12-02,148748,Motilal Oswal Multi Asset Passive Fund of Fund - Regular Growth,18.3254
 2026-12-02,148751,Invesco India ESG Integration Strategy Fund - Direct Plan - Growth,19.72
 2026-12-02,148752,Invesco India ESG Integration Strategy Fund - Direct Plan - IDCW (Payout / Reinvestment),16.08
 2026-12-02,148753,Invesco India ESG Integration Strategy Fund - Regular Plan - Growth,18.07
@@ -4620,10 +4620,10 @@ date,scheme_code,scheme_name,nav
 2026-12-02,148756,Mirae Asset Corporate Bond Fund - Direct Plan - IDCW,13.9082
 2026-12-02,148757,Mirae Asset Corporate Bond Fund - Regular Plan - Growth,13.5704
 2026-12-02,148758,Mirae Asset Corporate Bond Fund - Regular Plan - IDCW,13.5703
-2026-12-02,148759,SBI US Specific Equity Active FoF,22.2450
-2026-12-02,148760,SBI US Specific Equity Active FoF,23.1809
-2026-12-02,148761,SBI US Specific Equity Active FoF,23.1809
-2026-12-02,148762,SBI US Specific Equity Active FoF,22.2457
+2026-12-02,148759,SBI US Specific Equity Active FoF- Regular Plan - Income Distribution cum Capital Withdrawal Option (IDCW),22.2450
+2026-12-02,148760,SBI US Specific Equity Active FoF - Direct Plan - Growth,23.1809
+2026-12-02,148761,SBI US Specific Equity Active FoF- Direct Plan - Income Distribution cum Capital Withdrawal Option (IDCW),23.1809
+2026-12-02,148762,SBI US Specific Equity Active FoF- Regular Plan - Growth,22.2457
 2026-12-02,148763,Kotak Nifty IT ETF,36.3
 2026-12-02,148768,DSP Floating Interest Rates Fund - Regular Plan - Growth,14.1754
 2026-12-02,148769,DSP Floating Interest Rates Fund - Direct Plan - IDCW,14.4008
@@ -4685,9 +4685,9 @@ date,scheme_code,scheme_name,nav
 2026-12-02,148923,quant Quantamental Fund - Growth Option - Regular Plan,24.1254
 2026-12-02,148924,quant Quantamental Fund - IDCW Option - Direct Plan,26.3846
 2026-12-02,148925,quant Quantamental Fund - Growth Option - Direct Plan,26.2408
-2026-12-02,148927,Mirae Asset NYSE FANG+ ETF,154.8497
-2026-12-02,148928,Mirae Asset NYSE FANG + ETF Fund of Fund,52.169
-2026-12-02,148929,Mirae Asset NYSE FANG + ETF Fund of Fund,51.054
+2026-12-02,148927,Mirae Asset NYSE FANG + ETF,154.8497
+2026-12-02,148928,Mirae Asset NYSE FANG + ETF Fund of Fund - Direct Plan - Growth,52.169
+2026-12-02,148929,Mirae Asset NYSE FANG + ETF Fund of Fund - Regular Plan - Growth,51.054
 2026-12-02,148934,Axis NIFTY Healthcare ETF,183.1834
 2026-12-02,148943,SBI Nifty Next 50 Index Fund - Regular Plan - Growth,19.8954
 2026-12-02,148944,SBI Nifty Next 50 Index Fund - Regular Plan - Income Distribution cum Capital Withdrawal Option (IDCW),19.8956
@@ -4699,10 +4699,10 @@ date,scheme_code,scheme_name,nav
 2026-12-02,148950,Tata Dividend Yield Fund-Regular Plan-IDCW Payout,20.0188
 2026-12-02,148951,Tata Dividend Yield Fund-Direct Plan-IDCW Reinvestment,22.0215
 2026-12-02,148952,Tata Dividend Yield Fund-Direct Plan-IDCW Payout,22.0215
-2026-12-02,148953,Axis Global Innovation Fund of Fund,16.68
-2026-12-02,148954,Axis Global Innovation Fund of Fund,17.61
-2026-12-02,148955,Axis Global Innovation Fund of Fund,17.60
-2026-12-02,148956,Axis Global Innovation Fund of Fund,16.68
+2026-12-02,148953,Axis Global Innovation Fund of Fund - Regular Plan - Growth,16.68
+2026-12-02,148954,Axis Global Innovation Fund of Fund - Direct Plan - Growth,17.61
+2026-12-02,148955,Axis Global Innovation Fund of Fund - Direct Plan - IDCW,17.60
+2026-12-02,148956,Axis Global Innovation Fund of Fund - Regular Plan - IDCW,16.68
 2026-12-02,148957,ICICI Prudential Nifty Healthcare ETF,184.8550
 2026-12-02,148958,Parag Parikh Conservative Hybrid Fund - Direct Plan - Growth,16.1492
 2026-12-02,148959,Parag Parikh Conservative Hybrid Fund - Regular Plan - Growth,15.8794
@@ -4784,10 +4784,10 @@ date,scheme_code,scheme_name,nav
 2026-12-02,149053,Axis Floater Fund - Regular Plan - Monthly IDCW,1004.9754
 2026-12-02,149054,Axis Floater Fund - Regular Plan - Daily IDCW,1009.3853
 2026-12-02,149055,Axis Floater Fund - Direct Plan - Annual IDCW,1401.0041
-2026-12-02,149056,Kotak Global Innovation Overseas Equity Active FOF,13.1042
-2026-12-02,149058,Kotak Global Innovation Overseas Equity Active FOF,13.1046
-2026-12-02,149059,Kotak Global Innovation Overseas Equity Active FOF,13.9531
-2026-12-02,149060,Kotak Global Innovation Overseas Equity Active FOF,13.9509
+2026-12-02,149056,Kotak Global Innovation Overseas Equity Active FOF - Regular Plan-Growth,13.1042
+2026-12-02,149058,Kotak Global Innovation Overseas Equity Active FOF - Regular Plan -IDCW Option,13.1046
+2026-12-02,149059,Kotak Global Innovation Overseas Equity Active FOF- Direct Plan -Growth,13.9531
+2026-12-02,149060,Kotak Global Innovation Overseas Equity Active FOF- Direct Plan - IDCW Option,13.9509
 2026-12-02,149066,Tata Business Cycle Fund-Direct Plan-IDCW Payout,20.3912
 2026-12-02,149067,Tata Business Cycle Fund-Direct Plan-IDCW Reinvestment,20.3912
 2026-12-02,149068,Tata Business Cycle Fund-Regular Plan-Growth,18.7762
@@ -4815,10 +4815,10 @@ date,scheme_code,scheme_name,nav
 2026-12-02,149094,Nippon India Flexi Cap Fund - Direct Plan - Growth Plan - Growth Option,18.5550
 2026-12-02,149095,Nippon India Flexi Cap Fund - Direct Plan - IDCW Option,18.5550
 2026-12-02,149096,Nippon India Flexi Cap Fund - Regular Plan - IDCW Option,17.2506
-2026-12-02,149097,Bandhan US specific Equity Active FOF,17.603
-2026-12-02,149098,Bandhan US specific Equity Active FOF,18.586
-2026-12-02,149099,Bandhan US specific Equity Active FOF,18.586
-2026-12-02,149100,Bandhan US specific Equity Active FOF,17.603
+2026-12-02,149097,Bandhan US specific Equity Active FOF - IDCW - REGULAR PLAN,17.603
+2026-12-02,149098,Bandhan US specific Equity Active FOF - GROWTH - DIRECT PLAN,18.586
+2026-12-02,149099,Bandhan US specific Equity Active FOF - IDCW - DIRECT PLAN,18.586
+2026-12-02,149100,Bandhan US specific Equity Active FOF - GROWTH - REGULAR PLAN,17.603
 2026-12-02,149101,Mahindra Manulife Flexi Cap Fund - Regular Plan -Growth,16.3392
 2026-12-02,149102,Mahindra Manulife Flexi Cap Fund - Regular Plan -IDCW,12.9345
 2026-12-02,149103,Mahindra Manulife Flexi Cap Fund - Direct Plan -IDCW,14.4413
@@ -4853,26 +4853,26 @@ date,scheme_code,scheme_name,nav
 2026-12-02,149167,Axis Value Fund - Regular Plan - Growth,21.01
 2026-12-02,149168,Axis Value Fund - Direct Plan - IDCW,19.00
 2026-12-02,149169,Mirae Asset S&P 500 Top 50 ETF,61.5718
-2026-12-02,149170,Mirae Asset S&P 500 Top 50 ETF Fund of Fund,33.104
-2026-12-02,149171,Mirae Asset S&P 500 Top 50 ETF Fund of Fund,32.413
-2026-12-02,149180,HDFC Developed World Overseas Equity Passive FOF,20.615
-2026-12-02,149181,HDFC Developed World Overseas Equity Passive FOF,20.132
+2026-12-02,149170,Mirae Asset S&P 500 Top 50 ETF Fund of Fund - Direct Plan - Growth,33.104
+2026-12-02,149171,Mirae Asset S&P 500 Top 50 ETF Fund of Fund - Regular Plan - Growth,32.413
+2026-12-02,149180,HDFC Developed World Overseas Equity Passive FOF - Direct Plan - Growth Option,20.615
+2026-12-02,149181,HDFC Developed World Overseas Equity Passive FOF - Growth Option,20.132
 2026-12-02,149182,Kotak Multi Cap Fund-Regular Plan-Growth,20.686
 2026-12-02,149183,Kotak Multi Cap Fund- Regular Plan -IDCW Option,19.011
 2026-12-02,149185,Kotak Multi Cap Fund-Direct Plan-Growth,22.231
 2026-12-02,149187,Kotak Multi Cap Fund-Direct Plan-IDCW Option,20.431
 2026-12-02,149208,ICICI Prudential Nifty PSU Bond Plus SDL Sep 2027 40:60 Index Fund - Growth,13.3870
 2026-12-02,149210,ICICI Prudential Nifty PSU Bond Plus SDL Sep 2027 40:60 Index Fund - Direct Plan Growth,13.5189
-2026-12-02,149218,ICICI Prudential NASDAQ 100 Index Fund,21.5752
-2026-12-02,149219,ICICI Prudential NASDAQ 100 Index Fund,22.1018
-2026-12-02,149220,ICICI Prudential NASDAQ 100 Index Fund,21.5748
-2026-12-02,149221,ICICI Prudential NASDAQ 100 Index Fund,22.0997
+2026-12-02,149218,ICICI Prudential NASDAQ 100 Index Fund - Growth,21.5752
+2026-12-02,149219,ICICI Prudential NASDAQ 100 Index Fund - Direct Plan - Growth,22.1018
+2026-12-02,149220,ICICI Prudential NASDAQ 100 Index Fund - IDCW,21.5748
+2026-12-02,149221,ICICI Prudential NASDAQ 100 Index Fund - Direct Plan - IDCW,22.0997
 2026-12-02,149224,ICICI Prudential Nifty PSU Bond Plus SDL Sep 2027 40:60 Index Fund - Annual - IDCW,13.3869
 2026-12-02,149227,ICICI Prudential Nifty PSU Bond Plus SDL Sep 2027 40:60 Index Fund - Direct Plan Annual - IDCW,13.5189
-2026-12-02,149228,Mahindra Manulife Asia Pacific REITs FOF,9.7067
-2026-12-02,149229,Mahindra Manulife Asia Pacific REITs FOF,9.7067
-2026-12-02,149230,Mahindra Manulife Asia Pacific REITs FOF,10.1883
-2026-12-02,149231,Mahindra Manulife Asia Pacific REITs FOF,10.1883
+2026-12-02,149228,Mahindra Manulife Asia Pacific REITs FOF - Regular Plan - Growth,9.7067
+2026-12-02,149229,Mahindra Manulife Asia Pacific REITs FOF - Regular Plan - IDCW,9.7067
+2026-12-02,149230,Mahindra Manulife Asia Pacific REITs FOF - Direct Plan - Growth,10.1883
+2026-12-02,149231,Mahindra Manulife Asia Pacific REITs FOF - Direct Plan - IDCW,10.1883
 2026-12-02,149240,Motilal Oswal 5 Year G-Sec Fund Of Fund Direct -Growth,13.2356
 2026-12-02,149241,Motilal Oswal 5 Year G-Sec Fund Of Fund Regular -Growth,13.1839
 2026-12-02,149246,Edelweiss NIFTY PSU Bond Plus SDL Apr 2027 50:50 Index Fund - Direct Plan - IDCW,12.7627
@@ -4908,17 +4908,17 @@ date,scheme_code,scheme_name,nav
 2026-12-02,149286,DSP Nifty 50 Equal Weight ETF,353.9628
 2026-12-02,149287,HDFC NIFTY Next 50 Index Fund - Growth Option,17.022
 2026-12-02,149288,HDFC NIFTY Next 50 Index Fund - Direct Plan - Growth Option,17.3909
-2026-12-02,149289,Aditya Birla Sun Life US Equity Passive FOF,20.8721
-2026-12-02,149290,Aditya Birla Sun Life US Equity Passive FOF,20.4694
-2026-12-02,149291,Aditya Birla Sun Life US Equity Passive FOF,20.8692
-2026-12-02,149292,Aditya Birla Sun Life US Equity Passive FOF,20.4677
+2026-12-02,149289,Aditya Birla Sun Life US Equity Passive FOF-Direct IDCW,20.8721
+2026-12-02,149290,Aditya Birla Sun Life US Equity Passive FOF-Regular Growth,20.4694
+2026-12-02,149291,Aditya Birla Sun Life US Equity Passive FOF-Direct-Growth,20.8692
+2026-12-02,149292,Aditya Birla Sun Life US Equity Passive FOF-Regular IDCW,20.4677
 2026-12-02,149293,Aditya Birla Sun Life Nifty IT ETF,35.7420
-2026-12-02,149294,Aditya Birla Sun Life Business Cycle Fund,13.41
-2026-12-02,149295,Aditya Birla Sun Life Business Cycle Fund,17.54
-2026-12-02,149296,Aditya Birla Sun Life Business Cycle Fund,16.49
-2026-12-02,149297,Aditya Birla Sun Life Business Cycle Fund,14.28
-2026-12-02,149298,PGIM India Global Select Real Estate Securities Fund of Fund,13.16
-2026-12-02,149299,PGIM India Global Select Real Estate Securities Fund of Fund,12.62
+2026-12-02,149294,Aditya Birla Sun Life Business Cycle Fund-Regular IDCW Payout,13.41
+2026-12-02,149295,Aditya Birla Sun Life Business Cycle Fund-Direct Growth,17.54
+2026-12-02,149296,Aditya Birla Sun Life Business Cycle Fund-Regular-Growth,16.49
+2026-12-02,149297,Aditya Birla Sun Life Business Cycle Fund-Direct IDCW Payout,14.28
+2026-12-02,149298,PGIM India Global Select Real Estate Securities Fund of Fund - Direct Plan - Growth Option,13.16
+2026-12-02,149299,PGIM India Global Select Real Estate Securities Fund of Fund - Regular Plan - Growth Option,12.62
 2026-12-02,149302,BANDHAN MULTI CAP FUND - IDCW - REGULAR PLAN,15.695
 2026-12-02,149303,BANDHAN MULTI CAP FUND - GROWTH - DIRECT PLAN,19.412
 2026-12-02,149304,BANDHAN MULTI CAP FUND - IDCW - DIRECT PLAN,17.103
@@ -4994,10 +4994,10 @@ date,scheme_code,scheme_name,nav
 2026-12-02,149396,Groww Overnight Fund (formerly known as Indiabulls Overnight Fund)- Unclaimed Redemption < 3 Years,1317.9427
 2026-12-02,149397,Kotak Nifty Alpha 50 ETF,52.6149
 2026-12-02,149398,BHARAT Bond ETF - April 2032,1345.3398
-2026-12-02,149399,BHARAT Bond ETF FOF - April 2032,13.3738
-2026-12-02,149400,BHARAT Bond ETF FOF - April 2032,12.7803
-2026-12-02,149401,BHARAT Bond ETF FOF - April 2032,13.3737
-2026-12-02,149402,BHARAT Bond ETF FOF - April 2032,12.7803
+2026-12-02,149399,BHARAT Bond ETF FOF - April 2032 Regular Plan Growth,13.3738
+2026-12-02,149400,BHARAT Bond ETF FOF - April 2032 Regular Plan Dividend,12.7803
+2026-12-02,149401,BHARAT Bond ETF FOF - April 2032 Direct Growth,13.3737
+2026-12-02,149402,BHARAT Bond ETF FOF - April 2032 Direct Plan Dividend,12.7803
 2026-12-02,149403,DSP Nifty Midcap 150 Quality 50 ETF,24.1899
 2026-12-02,149404,Mahindra Manulife Balanced Advantage Fund - Regular Plan - Growth,15.4917
 2026-12-02,149405,Mahindra Manulife Balanced Advantage Fund - Regular Plan - IDCW,12.2685
@@ -5016,10 +5016,10 @@ date,scheme_code,scheme_name,nav
 2026-12-02,149432,SBI Fixed Maturity Plan (FMP) - Series 57 (1835 Days) - Regular Plan - Growth,13.3621
 2026-12-02,149433,SBI Fixed Maturity Plan (FMP) - Series 57 (1835 Days) - Regular Plan - Income Distribution cum Capital Withdrawal Option (IDCW),13.3625
 2026-12-02,149438,Motilal Oswal Nasdaq Q50 ETF,114.0714
-2026-12-02,149439,ICICI Prudential Passive Multi-Asset Fund of Funds,16.8899
-2026-12-02,149440,ICICI Prudential Passive Multi-Asset Fund of Funds,16.89
-2026-12-02,149441,ICICI Prudential Passive Multi-Asset Fund of Funds,17.2466
-2026-12-02,149442,ICICI Prudential Passive Multi-Asset Fund of Funds,17.2578
+2026-12-02,149439,ICICI Prudential Passive Multi-Asset Fund of Funds - Growth,16.8899
+2026-12-02,149440,ICICI Prudential Passive Multi-Asset Fund of Funds - IDCW,16.89
+2026-12-02,149441,ICICI Prudential Passive Multi-Asset Fund of Funds - Direct Plan - Growth,17.2466
+2026-12-02,149442,ICICI Prudential Passive Multi-Asset Fund of Funds - Direct Plan - IDCW,17.2578
 2026-12-02,149443,Franklin India Overnight Fund- Unclaimed IDCW Plan,13.2078
 2026-12-02,149444,Franklin India Overnight Fund- Unclaimed Redemption Investor EducationPlan,10.0000
 2026-12-02,149445,Franklin India Overnight Fund- Unclaimed IDCW Investor Education Plan,10.0000
@@ -5032,10 +5032,10 @@ date,scheme_code,scheme_name,nav
 2026-12-02,149452,Union Overnight Fund - Unclaimed Amounts Plan - IDCW Upto 3 years,1322.2629
 2026-12-02,149453,Union Overnight Fund - Unclaimed Amounts Plan - Redemption Beyond 3 years,1000.0000
 2026-12-02,149454,Union Overnight Fund - Unclaimed Amounts Plan - Redemption Upto 3 years,1322.2639
-2026-12-02,149455,ICICI Prudential Strategic Metal and Energy Equity Fund of Fund,30.9742
-2026-12-02,149456,ICICI Prudential Strategic Metal and Energy Equity Fund of Fund,29.6196
-2026-12-02,149457,ICICI Prudential Strategic Metal and Energy Equity Fund of Fund,29.6143
-2026-12-02,149458,ICICI Prudential Strategic Metal and Energy Equity Fund of Fund,30.9736
+2026-12-02,149455,ICICI Prudential Strategic Metal and Energy Equity Fund of Fund - Direct Plan Growth,30.9742
+2026-12-02,149456,ICICI Prudential Strategic Metal and Energy Equity Fund of Fund - Growth,29.6196
+2026-12-02,149457,ICICI Prudential Strategic Metal and Energy Equity Fund of Fund - IDCW,29.6143
+2026-12-02,149458,ICICI Prudential Strategic Metal and Energy Equity Fund of Fund - Direct Plan IDCW,30.9736
 2026-12-02,149459,SBI Fixed Maturity Plan (FMP) - Series 58 (1842 Days) - Regular Plan - Growth,13.4834
 2026-12-02,149460,SBI Fixed Maturity Plan (FMP) - Series 58 (1842 Days) - Direct Plan - Growth,13.5590
 2026-12-02,149461,SBI Fixed Maturity Plan (FMP) - Series 58 (1842 Days) - Direct Plan - Income Distribution cum Capital withdrawal option (IDCW),13.5593
@@ -5144,16 +5144,16 @@ date,scheme_code,scheme_name,nav
 2026-12-02,149803,UTI BSE Sensex Index Fund - Direct Plan - Growth Option,15.1355
 2026-12-02,149804,Navi Nifty Bank Index Fund- Direct Plan- Growth,16.835
 2026-12-02,149805,Navi Nifty Bank Index Fund- Regular Plan- Growth,16.2389
-2026-12-02,149814,DSP Global Innovation Overseas Equity Omni FoF,19.6528
-2026-12-02,149815,DSP Global Innovation Overseas Equity Omni FoF,20.5243
-2026-12-02,149816,DSP Global Innovation Overseas Equity Omni FoF,20.5243
-2026-12-02,149817,DSP Global Innovation Overseas Equity Omni FoF,19.6528
+2026-12-02,149814,DSP Global Innovation Overseas Equity Omni FoF - Regular - IDCW,19.6528
+2026-12-02,149815,DSP Global Innovation Overseas Equity Omni FoF - Direct - IDCW,20.5243
+2026-12-02,149816,DSP Global Innovation Overseas Equity Omni FoF - Direct - Growth,20.5243
+2026-12-02,149817,DSP Global Innovation Overseas Equity Omni FoF - Regular - Growth,19.6528
 2026-12-02,149826,JM Overnight Fund - (Direct) - Unclaimed Redemption I.E.F. - Growth Plan,1073.9936
 2026-12-02,149827,JM Overnight Fund - (Direct) - Unclaimed IDCW I.E.F. - Growth Plan,1073.9936
 2026-12-02,149828,JM Overnight Fund - (Direct) - Unclaimed IDCW - Growth Plan,1417.4955
 2026-12-02,149829,JM Overnight Fund - (Direct) - Unclaimed Redemption - Growth Plan,1412.0148
-2026-12-02,149830,Navi Total Stock Market US Specific Equity Passive FoF,21.5842
-2026-12-02,149831,Navi Total Stock Market US Specific Equity Passive FoF,21.5842
+2026-12-02,149830,Navi Total Stock Market US Specific Equity Passive FoF- Direct Plan- Growth,21.5842
+2026-12-02,149831,Navi Total Stock Market US Specific Equity Passive FoF- Regular Plan- Growth,21.5842
 2026-12-02,149832,BANDHAN NIFTY 100 INDEX FUND - DIRECT PLAN - GROWTH,15.9761
 2026-12-02,149833,BANDHAN NIFTY 100 INDEX FUND - REGULAR PLAN - GROWTH,15.6032
 2026-12-02,149834,BANDHAN NIFTY 100 INDEX FUND - REGULAR PLAN - IDCW,15.6057
@@ -5206,8 +5206,8 @@ date,scheme_code,scheme_name,nav
 2026-12-02,149895,Axis Nifty Smallcap 50 Index Fund - Direct Plan - IDCW,21.3545
 2026-12-02,149896,Axis Nifty Smallcap 50 Index Fund - Regular Plan - Growth Option,20.6221
 2026-12-02,149897,Axis Nifty Smallcap 50 Index Fund - Regular Plan - IDCW,20.6224
-2026-12-02,149910,Navi NASDAQ100 US Specific Equity Passive FOF,22.7127
-2026-12-02,149911,Navi NASDAQ100 US Specific Equity Passive FOF,22.5297
+2026-12-02,149910,Navi NASDAQ100 US Specific Equity Passive FOF- Direct- Growth,22.7127
+2026-12-02,149911,Navi NASDAQ100 US Specific Equity Passive FOF- Regular- Growth,22.5297
 2026-12-02,149914,Nippon India Fixed Maturity Plan-XLIII-Series 5- Direct Plan-Payout of IDCW,13.6844
 2026-12-02,149915,Nippon India Fixed Maturity Plan-XLIII-Series 5- Regular Plan-Growth Option,13.5550
 2026-12-02,149916,Nippon India Fixed Maturity Plan-XLIII-Series 5- Regular Plan-Payout of IDCW,13.5550
@@ -5228,8 +5228,8 @@ date,scheme_code,scheme_name,nav
 2026-12-02,149937,Axis Nifty Midcap 50 Index Fund - Regular Plan - IDCW Option,21.1073
 2026-12-02,149938,Axis Nifty Midcap 50 Index Fund - Regular Plan - Growth Option,21.1073
 2026-12-02,149959,Tata Nifty India Digital Exchange Traded Fund,91.5106
-2026-12-02,149960,Invesco India - Invesco EQQQ Nasdaq-100 ETF Fund of Fund,23.5405
-2026-12-02,149961,Invesco India - Invesco EQQQ Nasdaq-100 ETF Fund of Fund,23.7982
+2026-12-02,149960,Invesco India - Invesco EQQQ Nasdaq-100 ETF Fund of Fund - Regular Plan - Growth,23.5405
+2026-12-02,149961,Invesco India - Invesco EQQQ Nasdaq-100 ETF Fund of Fund - Direct Plan - Growth,23.7982
 2026-12-02,149962,HSBC CRISIL IBX 50:50 Gilt Plus SDL Apr 2028 Index Fund - Direct - Payout of IDCW,13.4695
 2026-12-02,149963,HSBC CRISIL IBX 50:50 Gilt Plus SDL Apr 2028 Index Fund - Regular - Growth,13.356
 2026-12-02,149964,HSBC CRISIL IBX 50:50 Gilt Plus SDL Apr 2028 Index Fund - Regular - payout of IDCW,13.3558
@@ -5335,10 +5335,10 @@ date,scheme_code,scheme_name,nav
 2026-12-02,150267,BARODA BNP PARIBAS India Consumption Fund - Regular Plan - IDCW Option,19.6041
 2026-12-02,150268,BARODA BNP PARIBAS India Consumption Fund - Regular Plan - Growth Option,31.7821
 2026-12-02,150269,BARODA BNP PARIBAS India Consumption Fund - Direct Plan - IDCW Option,22.8473
-2026-12-02,150284,Baroda BNP Paribas Aqua Fund of Fund,15.5084
-2026-12-02,150285,Baroda BNP Paribas Aqua Fund of Fund,16.4474
-2026-12-02,150286,Baroda BNP Paribas Aqua Fund of Fund,15.5084
-2026-12-02,150287,Baroda BNP Paribas Aqua Fund of Fund,16.4474
+2026-12-02,150284,Baroda BNP Paribas Aqua Fund of Fund - Regular Plan Growth,15.5084
+2026-12-02,150285,Baroda BNP Paribas Aqua Fund of Fund - Direct Plan - Growth Option,16.4474
+2026-12-02,150286,Baroda BNP Paribas Aqua Fund of Fund - Regular Plan - IDCW Option,15.5084
+2026-12-02,150287,Baroda BNP Paribas Aqua Fund of Fund - Direct Plan - IDCW Option,16.4474
 2026-12-02,150308,ICICI PRUDENTIAL HOUSING OPPORTUNITIES FUND - Growth,17.42
 2026-12-02,150309,ICICI PRUDENTIAL HOUSING OPPORTUNITIES FUND - IDCW,14.65
 2026-12-02,150310,ICICI PRUDENTIAL HOUSING OPPORTUNITIES FUND - Direct Plan Growth,18.39
@@ -5384,8 +5384,8 @@ date,scheme_code,scheme_name,nav
 2026-12-02,150386,Baroda BNP Paribas Flexi Cap Fund - Regular Plan - IDCW Option,13.5758
 2026-12-02,150387,Baroda BNP Paribas Flexi Cap Fund - Direct Plan - Growth Option,17.2332
 2026-12-02,150388,Baroda BNP Paribas Flexi Cap Fund - Direct Plan - IDCW Option,14.3923
-2026-12-02,150389,Quantum Nifty 50 ETF FOF,15.2075
-2026-12-02,150390,Quantum Nifty 50 ETF FOF,15.2862
+2026-12-02,150389,Quantum Nifty 50 ETF FOF - Regular Plan - Growth,15.2075
+2026-12-02,150390,Quantum Nifty 50 ETF FOF - Direct Plan - Growth,15.2862
 2026-12-02,150391,LIC MF Money Market Fund-Direct Plan-IDCW,1319.3119
 2026-12-02,150392,LIC MF Money Market Fund-Direct Plan-Growth,1319.3119
 2026-12-02,150393,LIC MF Money Market Fund-Regular Plan-Growth,1298.4527
@@ -5499,10 +5499,10 @@ date,scheme_code,scheme_name,nav
 2026-12-02,150571,Sundaram Flexicap Fund Direct Growth,15.8608
 2026-12-02,150572,Sundaram Flexicap Fund Direct Plan IDCW Reinvestment,13.1240
 2026-12-02,150573,Sundaram Flexicap Fund Direct Plan IDCW Payout,13.1240
-2026-12-02,150578,Edelweiss Gold and Silver ETF FOF,24.005
-2026-12-02,150579,Edelweiss Gold and Silver ETF FOF,24.819
-2026-12-02,150580,Edelweiss Gold and Silver ETF FOF,23.588
-2026-12-02,150581,Edelweiss Gold and Silver ETF FOF,25.237
+2026-12-02,150578,Edelweiss Gold and Silver ETF FOF - Direct Plan - IDCW,24.005
+2026-12-02,150579,Edelweiss Gold and Silver ETF FOF - Regular Plan - Growth,24.819
+2026-12-02,150580,Edelweiss Gold and Silver ETF FOF - Regular Plan - IDCW,23.588
+2026-12-02,150581,Edelweiss Gold and Silver ETF FOF - Direct Plan - Growth,25.237
 2026-12-02,150582,WhiteOak Capital Mid Cap Fund Direct Plan IDCW,23.652
 2026-12-02,150583,WhiteOak Capital Mid Cap Fund Regular Plan Growth,22.178
 2026-12-02,150584,WhiteOak Capital Mid Cap Fund Direct Plan Growth,23.652
@@ -5515,10 +5515,10 @@ date,scheme_code,scheme_name,nav
 2026-12-02,150591,BANDHAN NIFTY200 MOMENTUM 30 INDEX FUND - GROWTH - DIRECT PLAN,15.5676
 2026-12-02,150592,BANDHAN NIFTY200 MOMENTUM 30 INDEX FUND - GROWTH - REGULAR PLAN,15.1624
 2026-12-02,150593,BANDHAN NIFTY200 MOMENTUM 30 INDEX FUND - IDCW - REGULAR PLAN,15.1618
-2026-12-02,150594,Mirae Asset Global Electric & Autonomous Vehicles Equity Passive FOF,12.406
-2026-12-02,150595,Mirae Asset Global Electric & Autonomous Vehicles Equity Passive FOF,12.614
-2026-12-02,150596,Mirae Asset Global X Artificial Intelligence & Technology ETF Fund of Fund,31.052
-2026-12-02,150597,Mirae Asset Global X Artificial Intelligence & Technology ETF Fund of Fund,31.262
+2026-12-02,150594,Mirae Asset Global Electric & Autonomous Vehicles Equity Passive FOF - Regular Plan - Growth,12.406
+2026-12-02,150595,Mirae Asset Global Electric & Autonomous Vehicles Equity Passive FOF - Direct Plan - Growth,12.614
+2026-12-02,150596,Mirae Asset Global X Artificial Intelligence & Technology ETF Fund of Fund - Regular Plan - Growth,31.052
+2026-12-02,150597,Mirae Asset Global X Artificial Intelligence & Technology ETF Fund of Fund - Direct Plan- Growth,31.262
 2026-12-02,150610,Axis Silver ETF,150.9426
 2026-12-02,150615,Axis Silver Fund of Fund- Direct Plan-Growth Option,26.0686
 2026-12-02,150616,Axis Silver Fund of Fund- Direct Plan - IDCW Option,26.0683
@@ -5574,10 +5574,10 @@ date,scheme_code,scheme_name,nav
 2026-12-02,150685,ICICI PRUDENTIAL TRANSPORTATION AND LOGISTICS FUND - Direct Plan - Growth,23.82
 2026-12-02,150686,ICICI PRUDENTIAL TRANSPORTATION AND LOGISTICS FUND - IDCW,19.23
 2026-12-02,150687,ICICI PRUDENTIAL TRANSPORTATION AND LOGISTICS FUND - Direct Plan - IDCW,20.32
-2026-12-02,150688,Aditya Birla Sun Life Multi-Asset Passive FOF,17.8253
-2026-12-02,150689,Aditya Birla Sun Life Multi-Asset Passive FOF,17.8261
-2026-12-02,150690,Aditya Birla Sun Life Multi-Asset Passive FOF,17.5878
-2026-12-02,150691,Aditya Birla Sun Life Multi-Asset Passive FOF,17.5880
+2026-12-02,150688,Aditya Birla Sun Life Multi-Asset Passive FOF-Direct Growth,17.8253
+2026-12-02,150689,Aditya Birla Sun Life Multi-Asset Passive FOF-Direct IDCW,17.8261
+2026-12-02,150690,Aditya Birla Sun Life Multi-Asset Passive FOF-Regular Growth,17.5878
+2026-12-02,150691,Aditya Birla Sun Life Multi-Asset Passive FOF-Regular IDCW,17.5880
 2026-12-02,150702,Aditya Birla Sun Life Crisil IBX 50:50 Gilt Plus SDL Apr 2028 Index Fund-Direct Growth,13.4764
 2026-12-02,150703,Aditya Birla Sun Life Crisil IBX 50:50 Gilt Plus SDL Apr 2028 Index Fund-Regular Growth,13.3913
 2026-12-02,150704,Aditya Birla Sun Life Crisil IBX 50:50 Gilt Plus SDL APR 2028 Index Fund-Direct IDCW,13.4736
@@ -5620,10 +5620,10 @@ date,scheme_code,scheme_name,nav
 2026-12-02,150741,Tata Nifty Midcap 150 Momentum 50 Index Fund - Growth - Regular Plan,18.1776
 2026-12-02,150742,Tata Nifty Midcap 150 Momentum 50 Index Fund - IDCW Payout - Regular Plan,18.1776
 2026-12-02,150743,Tata Nifty Midcap 150 Momentum 50 Index Fund - IDCW Reinvestment - Regular Plan,18.1776
-2026-12-02,150748,Axis NASDAQ 100 US Specific Equity Passive FOF,26.5022
-2026-12-02,150749,Axis NASDAQ 100 US Specific Equity Passive FOF,26.9084
-2026-12-02,150750,Axis NASDAQ 100 US Specific Equity Passive FOF,26.5024
-2026-12-02,150751,Axis NASDAQ 100 US Specific Equity Passive FOF,26.9084
+2026-12-02,150748,Axis NASDAQ 100 US Specific Equity Passive FOF - Regular Plan - IDCW,26.5022
+2026-12-02,150749,Axis NASDAQ 100 US Specific Equity Passive FOF - Direct Plan - IDCW,26.9084
+2026-12-02,150750,Axis NASDAQ 100 US Specific Equity Passive FOF - Regular Plan - Growth,26.5024
+2026-12-02,150751,Axis NASDAQ 100 US Specific Equity Passive FOF - Direct Plan - Growth,26.9084
 2026-12-02,150770,Edelweiss CRISIL IBX 50:50 Gilt Plus SDL June 2027 Index Fund - Direct Plan - IDCW,11.7678
 2026-12-02,150771,Edelweiss CRISIL IBX 50:50 Gilt Plus SDL June 2027 Index Fund - Regular Plan - Growth,13.2533
 2026-12-02,150772,Edelweiss CRISIL IBX 50:50 Gilt Plus SDL June 2027 Index Fund - Regular Plan - IDCW,11.6346
@@ -5720,10 +5720,10 @@ date,scheme_code,scheme_name,nav
 2026-12-02,150931,ICICI Prudential Nifty Pharma Index Fund - IDCW,22.3434
 2026-12-02,150948,Kotak Silver ETF,14.6758
 2026-12-02,150987,BHARAT Bond ETF - April 2033,1304.8823
-2026-12-02,150988,BHARAT Bond ETF FOF - April 2033,13.0429
-2026-12-02,150989,BHARAT Bond ETF FOF - April 2033,13.043
-2026-12-02,150990,BHARAT Bond ETF FOF - April 2033,13.043
-2026-12-02,150991,BHARAT Bond ETF FOF - April 2033,13.043
+2026-12-02,150988,BHARAT Bond ETF FOF - April 2033 - Regular Plan - IDCW,13.0429
+2026-12-02,150989,BHARAT Bond ETF FOF - April 2033 - Direct Plan - Growth,13.043
+2026-12-02,150990,BHARAT Bond ETF FOF - April 2033 - Direct Plan - IDCW,13.043
+2026-12-02,150991,BHARAT Bond ETF FOF - April 2033 - Regular Plan - Growth,13.043
 2026-12-02,150992,HSBC Corporate Bond Fund - Regular Growth,78.1177
 2026-12-02,150993,HSBC Corporate Bond Fund - Regular Quarterly IDCW,10.7412
 2026-12-02,150994,HSBC Corporate Bond Fund - Regular Semi Annual IDCW,16.1652
@@ -6032,10 +6032,10 @@ date,scheme_code,scheme_name,nav
 2026-12-02,151531,UTI Long Term Fund - Regular Plan - Annual IDCW Option,10.8719
 2026-12-02,151532,UTI Long Term Fund - Regular Plan - Flexi IDCW Option,11.8068
 2026-12-02,151533,Aditya Birla Sun Life CRISIL Liquid Overnight ETF - IDCW Daily Reinvestment with Weekly Payout,1000.0000
-2026-12-02,151546,Bandhan US Treasury Bond 0-1 year specific Debt Passive FOF,13.1576
-2026-12-02,151547,Bandhan US Treasury Bond 0-1 year specific Debt Passive FOF,13.1576
-2026-12-02,151548,Bandhan US Treasury Bond 0-1 year specific Debt Passive FOF,13.1865
-2026-12-02,151549,Bandhan US Treasury Bond 0-1 year specific Debt Passive FOF,13.1865
+2026-12-02,151546,Bandhan US Treasury Bond 0-1 year specific Debt Passive FOF - REGULAR PLAN - GROWTH,13.1576
+2026-12-02,151547,Bandhan US Treasury Bond 0-1 year specific Debt Passive FOF- REGULAR PLAN- IDCW,13.1576
+2026-12-02,151548,Bandhan US Treasury Bond 0-1 year specific Debt Passive FOF - DIRECT PLAN - GROWTH,13.1865
+2026-12-02,151549,Bandhan US Treasury Bond 0-1 year specific Debt Passive FOF - DIRECT PLAN - IDCW,13.1865
 2026-12-02,151560,Aditya Birla Sun Life Nifty SDL SEP 2027 Index Fund-Regular Growth,12.9839
 2026-12-02,151561,Aditya Birla Sun Life Nifty SDL SEP 2027 Index Fund-Regular IDCW,12.9838
 2026-12-02,151562,Aditya Birla Sun Life Nifty SDL SEP 2027 Index Fund-Direct Growth,13.0974
@@ -6098,8 +6098,8 @@ date,scheme_code,scheme_name,nav
 2026-12-02,151737,DSP Gold ETF,12.0582
 2026-12-02,151738,UTI Nifty 500 Value 50 Index Fund - Regular Plan - Growth Option,21.2371
 2026-12-02,151739,UTI Nifty 500 Value 50 Index Fund - Direct Plan - Growth Option,21.5978
-2026-12-02,151745,WhiteOak Capital Multi Asset Allocation Fund,16.650
-2026-12-02,151746,WhiteOak Capital Multi Asset Allocation Fund,15.975
+2026-12-02,151745,WhiteOak Capital Multi Asset Allocation Fund Direct Plan Growth,16.650
+2026-12-02,151746,WhiteOak Capital Multi Asset Allocation Fund Regular Plan Growth,15.975
 2026-12-02,151747,Baroda BNP Paribas Value Fund - Regular Plan - Growth option,14.1525
 2026-12-02,151748,HDFC Defence Fund - IDCW Option,30.923
 2026-12-02,151749,HDFC Defence Fund - IDCW Option - Direct Plan,32.127
@@ -6306,10 +6306,10 @@ date,scheme_code,scheme_name,nav
 2026-12-02,152050,UTI Nifty Midcap 150 Exchange Traded Fund,229.9428
 2026-12-02,152051,Shriram Multi Asset Allocation Fund - Direct Growth,14.0731
 2026-12-02,152052,Shriram Multi Asset Allocation Fund - Regular Growth,13.2755
-2026-12-02,152053,DSP Multi Asset Allocation Fund,16.0439
-2026-12-02,152054,DSP Multi Asset Allocation Fund,14.4576
-2026-12-02,152055,DSP Multi Asset Allocation Fund,15.9098
-2026-12-02,152056,DSP Multi Asset Allocation Fund,16.7047
+2026-12-02,152053,DSP Multi Asset Allocation Fund - Regular - Growth,16.0439
+2026-12-02,152054,DSP Multi Asset Allocation Fund - Regular - IDCW,14.4576
+2026-12-02,152055,DSP Multi Asset Allocation Fund - Direct - IDCW,15.9098
+2026-12-02,152056,DSP Multi Asset Allocation Fund - Direct - Growth,16.7047
 2026-12-02,152057,HDFC Technology Fund - IDCW Option,12.231
 2026-12-02,152058,HDFC Technology Fund - Growth Option,12.231
 2026-12-02,152059,HDFC Technology Fund - Growth Option - Direct Plan,12.706
@@ -6342,8 +6342,8 @@ date,scheme_code,scheme_name,nav
 2026-12-02,152087,UTI Innovation Fund - Direct Plan - Growth Option,11.7672
 2026-12-02,152088,UTI Innovation Fund - Regular Plan - Payout of IDCW Optioni,11.2649
 2026-12-02,152089,UTI Innovation Fund - Direct Plan - Payout of IDCW Option,11.7672
-2026-12-02,152090,Motilal Oswal Developed Market Ex US ETFs Overseas Equity Passive FOF,17.5475
-2026-12-02,152091,Motilal Oswal Developed Market Ex US ETFs Overseas Equity Passive FOF,17.2485
+2026-12-02,152090,Motilal Oswal Developed Market Ex US ETFs Fund of Funds Direct Plan Growth,17.5475
+2026-12-02,152091,Motilal Oswal Developed Market Ex US ETFs Fund of Funds Regular Plan Growth,17.2485
 2026-12-02,152092,Groww Nifty Total Market Index Fund - Direct Plan - Growth,14.4682
 2026-12-02,152093,Edelweiss Multi Cap Fund - Direct Plan - IDCW,16.4701
 2026-12-02,152094,Edelweiss Multi Cap Fund - Direct Plan - Growth,16.9957
@@ -6378,14 +6378,14 @@ date,scheme_code,scheme_name,nav
 2026-12-02,152136,Helios Flexi Cap Fund - Regular Plan - Growth Option,16.35
 2026-12-02,152137,Helios Flexi Cap Fund - Regular Plan - IDCW Option,16.35
 2026-12-02,152138,Helios Flexi Cap Fund - Direct Plan - IDCW Option,17.07
-2026-12-02,152139,Aditya Birla Sun Life US Treasury 1-3 Year Bond ETFs Passive FOF,12.5960
-2026-12-02,152140,Aditya Birla Sun Life US Treasury 1-3 Year Bond ETFs Passive FOF,12.5960
-2026-12-02,152142,Aditya Birla Sun Life US Treasury 1-3 Year Bond ETFs Passive FOF,12.5782
-2026-12-02,152144,Aditya Birla Sun Life US Treasury 1-3 Year Bond ETFs Passive FOF,12.5770
-2026-12-02,152145,Aditya Birla Sun Life US Treasury 3-10 Year Bond ETFs Passive FOF,12.5969
-2026-12-02,152147,Aditya Birla Sun Life US Treasury 3-10 Year Bond ETFs Passive FOF,12.5769
-2026-12-02,152149,Aditya Birla Sun Life US Treasury 3-10 Year Bond ETFs Passive FOF,12.5770
-2026-12-02,152150,Aditya Birla Sun Life US Treasury 3-10 Year Bond ETFs Passive FOF,12.5968
+2026-12-02,152139,Aditya Birla Sun Life US Treasury 1-3 Year Bond ETFs Fund Of Funds-Direct IDCW Payout,12.5960
+2026-12-02,152140,Aditya Birla Sun Life US Treasury 1-3 Year Bond ETFs Fund Of Funds-Direct Growth,12.5960
+2026-12-02,152142,Aditya Birla Sun Life US Treasury 1-3 Year Bond ETFs Fund Of Funds-Regular Growth,12.5782
+2026-12-02,152144,Aditya Birla Sun Life US Treasury 1-3 Year Bond ETFs Fund Of Funds-Regular IDCW,12.5770
+2026-12-02,152145,Aditya Birla Sun Life US Treasury 3-10 Year Bond ETFs Fund Of Funds-Direct IDCW,12.5969
+2026-12-02,152147,Aditya Birla Sun Life US Treasury 3-10 Year Bond ETFs Fund Of Funds-Regular Growth,12.5769
+2026-12-02,152149,Aditya Birla Sun Life US Treasury 3-10 Year Bond ETFs Fund Of Funds-Regular IDCW,12.5770
+2026-12-02,152150,Aditya Birla Sun Life US Treasury 3-10 Year Bond ETFs Fund Of Funds-Direct Growth,12.5968
 2026-12-02,152151,Helios Overnight Fund - Direct Plan - Daily IDCW Option,1000.0000
 2026-12-02,152152,Helios Overnight Fund - Direct Plan - Growth Option,1195.2096
 2026-12-02,152153,Helios Overnight Fund - Regular Plan - Growth Option,1193.3779
@@ -6455,10 +6455,10 @@ date,scheme_code,scheme_name,nav
 2026-12-02,152234,Motilal Oswal Small Cap Fund - Regular - IDCW,17.1277
 2026-12-02,152235,Motilal Oswal Small Cap Fund - Direct IDCW,17.7930
 2026-12-02,152237,Motilal Oswal Small Cap Fund - Direct - Growth,17.7931
-2026-12-02,152238,Axis US Specific Treasury Dynamic Debt Passive FOF,11.7423
-2026-12-02,152239,Axis US Specific Treasury Dynamic Debt Passive FOF,11.7424
-2026-12-02,152240,Axis US Specific Treasury Dynamic Debt Passive FOF,11.7599
-2026-12-02,152241,Axis US Specific Treasury Dynamic Debt Passive FOF,11.7589
+2026-12-02,152238,Axis US Specific Treasury Dynamic Debt Passive FOF - Regular Plan - IDCW Option,11.7423
+2026-12-02,152239,Axis US Specific Treasury Dynamic Debt Passive FOF - Regular Plan - Growth Option,11.7424
+2026-12-02,152240,Axis US Specific Treasury Dynamic Debt Passive FOF - Direct Plan - Growth Option,11.7599
+2026-12-02,152241,Axis US Specific Treasury Dynamic Debt Passive FOF - Direct Plan - IDCW Option,11.7589
 2026-12-02,152242,DSP Nifty Smallcap250 Quality 50 Index Fund - Regular - IDCW,10.2282
 2026-12-02,152243,DSP Nifty Smallcap250 Quality 50 Index Fund - Direct - Growth,11.0433
 2026-12-02,152244,DSP Nifty Smallcap250 Quality 50 Index Fund - Direct - IDCW,11.0433
@@ -6510,10 +6510,10 @@ date,scheme_code,scheme_name,nav
 2026-12-02,152316,Sundaram Multi Asset Allocation Fund Direct Plan IDCW Payout,12.9293
 2026-12-02,152321,WhiteOak Capital Banking & Financial Services Fund - Direct Growth,14.396
 2026-12-02,152322,WhiteOak Capital Banking & Financial Services Fund - Regular Growth,13.718
-2026-12-02,152323,BANDHAN MULTI ASSET ALLOCATION FUND,13.6720
-2026-12-02,152324,BANDHAN MULTI ASSET ALLOCATION FUND,14.5769
-2026-12-02,152325,BANDHAN MULTI ASSET ALLOCATION FUND,13.1028
-2026-12-02,152326,BANDHAN MULTI ASSET ALLOCATION FUND,13.9694
+2026-12-02,152323,Bandhan Multi Asset Allocation Fund - Direct Plan - IDCW,13.6720
+2026-12-02,152324,Bandhan Multi Asset Allocation Fund - Direct Plan - Growth,14.5769
+2026-12-02,152325,Bandhan Multi Asset Allocation Fund - Regular Plan - IDCW,13.1028
+2026-12-02,152326,Bandhan Multi Asset Allocation Fund - Regular Plan - Growth,13.9694
 2026-12-02,152327,Zerodha CASE Nifty 1D Rate Liquid ETF - Growth Option,117.2059
 2026-12-02,152328,Baroda BNP Paribas Nifty 50 Index Fund - Regular Plan - IDCW option,12.0070
 2026-12-02,152329,Baroda BNP Paribas Nifty 50 Index Fund - Direct Plan - Growth option,12.1358
@@ -6598,10 +6598,10 @@ date,scheme_code,scheme_name,nav
 2026-12-02,152433,Groww Nifty Smallcap 250 Index Fund - Regular Plan - Growth,11.8589
 2026-12-02,152434,Groww Nifty Smallcap 250 Index Fund - Regular Plan - Regular Plan - IDCW,11.8447
 2026-12-02,152436,Groww Nifty Smallcap 250 Index Fund - Direct Plan - IDCW,12.04
-2026-12-02,152437,Edelweiss Technology Fund,13.2237
-2026-12-02,152438,Edelweiss Technology Fund,13.2237
-2026-12-02,152439,Edelweiss Technology Fund,12.6233
-2026-12-02,152440,Edelweiss Technology Fund,12.6233
+2026-12-02,152437,Edelweiss Technology Fund - Direct Plan - Growth,13.2237
+2026-12-02,152438,Edelweiss Technology Fund - Direct Plan - IDCW,13.2237
+2026-12-02,152439,Edelweiss Technology Fund - Regular Plan - Growth,12.6233
+2026-12-02,152440,Edelweiss Technology Fund - Regular Plan - IDCW,12.6233
 2026-12-02,152441,Mahindra Manulife Multi Asset Allocation Fund- Regular Plan - Growth,13.8994
 2026-12-02,152443,Mahindra Manulife Multi Asset Allocation Fund- Direct Plan - Growth,14.5087
 2026-12-02,152444,Mahindra Manulife Multi Asset allocation Fund - Regular Plan - IDCW,13.0573
@@ -6615,10 +6615,10 @@ date,scheme_code,scheme_name,nav
 2026-12-02,152457,Mirae Asset Nifty Smallcap 250 Momentum Quality 100 ETF Fund of Fund - Regular Plan - Growth,10.641
 2026-12-02,152458,Mirae Asset Nifty Smallcap 250 Momentum Quality 100 ETF Fund of Fund - Regular Plan - IDCW,10.643
 2026-12-02,152459,Mirae Asset Nifty Smallcap 250 Momentum Quality 100 ETF Fund of Fund - Direct Plan - Growth,10.788
-2026-12-02,152460,Kotak Technology Fund,10.939
-2026-12-02,152461,Kotak Technology Fund,10.94
-2026-12-02,152462,Kotak Technology Fund,11.385
-2026-12-02,152463,Kotak Technology Fund,11.385
+2026-12-02,152460,Kotak Technology Fund - Regular Plan - Growth Option,10.939
+2026-12-02,152461,Kotak Technology Fund - Regular Plan - IDCW Option,10.94
+2026-12-02,152462,Kotak Technology Fund - Direct Plan - Growth Option,11.385
+2026-12-02,152463,Kotak Technology Fund - Direct Plan - IDCW Option,11.385
 2026-12-02,152464,Parag Parikh Dynamic Asset Allocation Fund - Regular Plan Growth,11.7921
 2026-12-02,152467,Parag Parikh Dynamic Asset Allocation Fund - Regular Plan - Monthly IDCW Reinvestment,10.0318
 2026-12-02,152468,Parag Parikh Dynamic Asset Allocation Fund - Direct Plan Growth,11.8953
@@ -6648,10 +6648,10 @@ date,scheme_code,scheme_name,nav
 2026-12-02,152520,Bandhan Long Term Fund - Direct Plan - Growth,11.3786
 2026-12-02,152521,HDFC NIFTY Realty Index Fund - Direct Plan,10.7591
 2026-12-02,152522,HDFC NIFTY Reality Index Fund - Regular Plan,10.6222
-2026-12-02,152527,DSP US Specific Debt Passive FoF,12.0273
-2026-12-02,152528,DSP US Specific Debt Passive FoF,12.0436
-2026-12-02,152529,DSP US Specific Debt Passive FoF,12.0436
-2026-12-02,152530,DSP US Specific Debt Passive FoF,12.0273
+2026-12-02,152527,DSP US Specific Debt Passive FoF - Regular - Growth,12.0273
+2026-12-02,152528,DSP US Specific Debt Passive FoF - Direct - Growth,12.0436
+2026-12-02,152529,DSP US Specific Debt Passive FoF - Direct - IDCW,12.0436
+2026-12-02,152530,DSP US Specific Debt Passive FoF - Regular - IDCW,12.0273
 2026-12-02,152535,Navi NiftyIT Index Fund - Direct Plan- Growth,9.7405
 2026-12-02,152536,Navi NiftyIT Index Fund - Regular Plan -Growth,9.5573
 2026-12-02,152537,PGIM India Retirement Fund - Direct Plan - Growth Option,13.42
@@ -6864,10 +6864,10 @@ date,scheme_code,scheme_name,nav
 2026-12-02,152771,Groww Nifty EV & New Age Automotive ETF FOF - Direct Plan - IDCW,9.8074
 2026-12-02,152772,Groww Nifty EV & New Age Automotive ETF FOF - Regular Plan - IDCW,9.7187
 2026-12-02,152773,Groww Nifty EV & New Age Automotive ETF FOF - Regular Plan - Growth,9.7186
-2026-12-02,152774,SBI Innovative Opportunities Fund,11.1143
-2026-12-02,152775,SBI Innovative Opportunities Fund,11.1148
-2026-12-02,152776,SBI Innovative Opportunities Fund,11.3893
-2026-12-02,152777,SBI Innovative Opportunities Fund,11.3893
+2026-12-02,152774,SBI Innovative Opportunities Fund - Regular Plan - Growth,11.1143
+2026-12-02,152775,SBI Innovative Opportunities Fund - Regular Plan - Income Distribution Cum Capital Withdrawal Option,11.1148
+2026-12-02,152776,SBI Innovative Opportunities Fund - Direct Plan - Growth,11.3893
+2026-12-02,152777,SBI Innovative Opportunities Fund - Direct Plan - Income Distribution Cum Capital Withdrawal Option,11.3893
 2026-12-02,152778,HDFC NIFTY500 Multicap 50:25:25 Index Fund - Direct Plan,10.3852
 2026-12-02,152779,HDFC NIFTY500 Multicap 50:25:25 index Fund - Regular Plan,10.2722
 2026-12-02,152780,BAJAJ FINSERV LARGE CAP FUND - REGULAR PLAN - GROWTH,10.677
@@ -6937,8 +6937,8 @@ date,scheme_code,scheme_name,nav
 2026-12-02,152846,Motilal Oswal Nifty India Defence ETF,105.8687
 2026-12-02,152847,Samco Multi Cap Fund - Direct Plan - Growth,9.54
 2026-12-02,152848,Samco Multi Cap Fund - Regular Plan - Growth,9.23
-2026-12-02,152849,WhiteOak Capital Arbitrage Fund,11.704
-2026-12-02,152850,WhiteOak Capital Arbitrage Fund,11.509
+2026-12-02,152849,WhiteOak Capital Arbitrage Fund Direct Plan Growth,11.704
+2026-12-02,152850,WhiteOak Capital Arbitrage Fund Regular Plan Growth,11.509
 2026-12-02,152851,Franklin India Medium to Long Duration Fund - Direct Growth,11.2855
 2026-12-02,152852,Franklin India Medium to Long Duration Fund - Direct - IDCW,10.5589
 2026-12-02,152853,Franklin India Medium to Long Duration Fund - Growth,11.1597
@@ -7145,8 +7145,8 @@ date,scheme_code,scheme_name,nav
 2026-12-02,153089,UTI Nifty Midcap 150 Index Fund - Direct Plan - Growth Option,10.9069
 2026-12-02,153090,Samco Arbitrage Fund - Direct Plan - Growth,11.09
 2026-12-02,153091,Samco Arbitrage Fund - Regular Plan - Growth,10.83
-2026-12-02,153092,Samco Multi Asset Allocation Fund,12.26
-2026-12-02,153093,Samco Multi Asset Allocation Fund,11.89
+2026-12-02,153092,Samco Multi Asset Allocation Fund - Direct Plan - Growth,12.26
+2026-12-02,153093,Samco Multi Asset Allocation Fund - Regular Plan - Growth,11.89
 2026-12-02,153094,Quantum Ethical Fund - Direct Plan Growth Option,10.29
 2026-12-02,153095,Quantum Ethical Fund - Regular Plan Growth Option,10.01
 2026-12-02,153096,HDFC Nifty India Digital Index Fund - Growth Option - Regular,8.8226
@@ -7706,10 +7706,10 @@ date,scheme_code,scheme_name,nav
 2026-12-02,153709,Groww Nifty 50 Index Fund Direct IDCW,10.3032
 2026-12-02,153710,Groww Nifty 50 Index Fund Regular Growth,10.2062
 2026-12-02,153711,Groww Nifty 50 Index Fund Regular IDCW,10.2062
-2026-12-02,153712,Edelweiss Income Plus Arbitrage Omni Fund of Funds,10.7506
-2026-12-02,153713,Edelweiss Income Plus Arbitrage Omni Fund of Funds,10.7148
-2026-12-02,153714,Edelweiss Income Plus Arbitrage Omni Fund of Funds,10.532
-2026-12-02,153715,Edelweiss Income Plus Arbitrage Omni Fund of Funds,10.5675
+2026-12-02,153712,Edelweiss Income Plus Arbitrage Active Fund of Funds - Direct Plan Growth,10.7506
+2026-12-02,153713,Edelweiss Income Plus Arbitrage Active Fund of Funds - Regular-Growth,10.7148
+2026-12-02,153714,Edelweiss Income Plus Arbitrage Active Fund of Fund - Regular - Dividend- Payout,10.532
+2026-12-02,153715,Edelweiss Income Plus Arbitrage Active Fund of Funds - Direct-Dividend-Payout,10.5675
 2026-12-02,153716,SBI Nifty100 Low Volatility 30 Index Fund- Regular Plan- Growth,10.4268
 2026-12-02,153717,SBI Nifty100 Low Volatility 30 Index Fund- Regular Plan- Income Cum Distribution Capital Withdrawal Option (IDCW),10.4268
 2026-12-02,153718,SBI Nifty100 Low Volatility 30 Index Fund- Direct Plan- Growth,10.4820
@@ -7760,10 +7760,10 @@ date,scheme_code,scheme_name,nav
 2026-12-02,153773,360 ONE Multi Asset Allocation Fund - Direct Plan - IDCW,11.6531
 2026-12-02,153774,360 ONE Multi Asset Allocation Fund - Direct Plan - Growth,11.6531
 2026-12-02,153775,360 ONE Multi Asset Allocation Fund - Regular Plan - IDCW,11.4185
-2026-12-02,153776,Edelweiss Multi Asset Omni Fund of Fund,11.2802
-2026-12-02,153777,Edelweiss Multi Asset Omni Fund of Fund,11.2802
-2026-12-02,153778,Edelweiss Multi Asset Omni Fund of Fund,11.0927
-2026-12-02,153779,Edelweiss Multi Asset Omni Fund of Fund,11.0927
+2026-12-02,153776,Edelweiss Multi Asset Omni Fund of Fund- Direct Plan - Growth,11.2802
+2026-12-02,153777,Edelweiss Multi Asset Omni Fund of Fund- Direct Plan - IDCW,11.2802
+2026-12-02,153778,Edelweiss Multi Asset Omni Fund of Fund- Regular Plan - IDCW,11.0927
+2026-12-02,153779,Edelweiss Multi Asset Omni Fund of Fund- Regular Plan - Growth,11.0927
 2026-12-02,153780,Motilal Oswal Gold ETF,122.8167
 2026-12-02,153781,Kotak Nifty Alpha 50 Index Fund - Direct Plan - Growth,10.658
 2026-12-02,153782,Kotak Nifty Alpha 50 Index Fund - Direct Plan - IDCW - Payout & Reinvestment,10.658
@@ -7798,10 +7798,10 @@ date,scheme_code,scheme_name,nav
 2026-12-02,153813,Mirae Asset Gold Silver Passive FoF - Direct Plan - IDCW,12.571
 2026-12-02,153814,Mirae Asset Gold Silver Passive FoF - Regular Plan - Growth,12.479
 2026-12-02,153815,Mirae Asset Gold Silver Passive FoF - Regular Plan - IDCW,12.476
-2026-12-02,153816,Mirae Asset Multi Factor Passive FOF,11.023
-2026-12-02,153817,Mirae Asset Multi Factor Passive FOF,11.021
-2026-12-02,153818,Mirae Asset Multi Factor Passive FOF,10.949
-2026-12-02,153819,Mirae Asset Multi Factor Passive FOF,10.931
+2026-12-02,153816,Mirae Asset Multi Factor Passive FOF - Direct Plan - Growth,11.023
+2026-12-02,153817,Mirae Asset Multi Factor Passive FOF - Direct Plan - IDCW,11.021
+2026-12-02,153818,Mirae Asset Multi Factor Passive FOF - Regular Plan - Growth,10.949
+2026-12-02,153819,Mirae Asset Multi Factor Passive FOF - Regular Plan - IDCW,10.931
 2026-12-02,153820,Motilal Oswal Silver ETF,150.3184
 2026-12-02,153821,Groww Multi Asset Allocation Fund Direct Growth,10.4748
 2026-12-02,153822,Union Diversified Equity All Cap Active FOF - Regular Plan - Growth Option,11.1226
@@ -7813,10 +7813,10 @@ date,scheme_code,scheme_name,nav
 2026-12-02,153828,ANGEL ONE GOLD ETF FOF - REGULAR GROWTH,11.2073
 2026-12-02,153829,Axis Nifty500 Quality 50 Index Fund - Direct Plan - Growth Option,10.0179
 2026-12-02,153830,Axis Nifty500 Quality 50 Index Fund - Regular Plan - Growth Option,9.9135
-2026-12-02,153831,SBI Dynamic Asset Allocation Active FoF,10.5023
-2026-12-02,153832,SBI Dynamic Asset Allocation Active FoF,10.6369
-2026-12-02,153833,SBI Dynamic Asset Allocation Active FoF,10.6362
-2026-12-02,153834,SBI Dynamic Asset Allocation Active FoF,10.5023
+2026-12-02,153831,SBI Dynamic Asset Allocation Active FoF - Regular Plan - Growth,10.5023
+2026-12-02,153832,SBI Dynamic Asset Allocation Active FoF - Direct Plan - Growth,10.6369
+2026-12-02,153833,SBI Dynamic Asset Allocation Active FoF- Direct Plan- Income Cum Distribution Capital Withdrawal Option,10.6362
+2026-12-02,153834,SBI Dynamic Asset Allocation Active FoF - Regular Plan - Income Distribution Cum Capital Withdrawal Option,10.5023
 2026-12-02,153837,Zerodha CASE Nifty Smallcap 100 ETF,11.2117
 2026-12-02,153838,Bandhan BSE India Sector Leaders Index Fund - Direct Plan - Growth,10.1107
 2026-12-02,153839,Bandhan BSE India Sector Leaders Index Fund - Regular Plan - Growth,10.0215
@@ -7899,10 +7899,10 @@ date,scheme_code,scheme_name,nav
 2026-12-02,153921,Kotak Gold Silver Passive FOF - Direct Plan - Growth,11.084
 2026-12-02,153922,Kotak Gold Silver Passive FOF - Regular Plan - Growth,11.046
 2026-12-02,153923,Groww Nifty Smallcap250 ETF,10.4223
-2026-12-02,153924,Axis Income Plus Arbitrage Passive FOF,10.6585
-2026-12-02,153925,Axis Income Plus Arbitrage Passive FOF,10.6585
-2026-12-02,153926,Axis Income Plus Arbitrage Passive FOF,10.6198
-2026-12-02,153927,Axis Income Plus Arbitrage Passive FOF,10.6237
+2026-12-02,153924,Axis Income Plus Arbitrage Passive FOF - Direct Plan - Growth Option,10.6585
+2026-12-02,153925,Axis Income Plus Arbitrage Passive FOF - Direct Plan - IDCW Option,10.6585
+2026-12-02,153926,Axis Income Plus Arbitrage Passive FOF - Regular Plan - IDCW Option,10.6198
+2026-12-02,153927,Axis Income Plus Arbitrage Passive FOF - Regular Plan - Growth Option,10.6237
 2026-12-02,153928,Motilal Oswal Nifty 100 ETF,26.7413
 2026-12-02,153929,Bandhan Silver ETF,153.2705
 2026-12-02,153930,Bandhan Gold ETF,124.1706
@@ -7935,12 +7935,12 @@ date,scheme_code,scheme_name,nav
 2026-12-02,153957,ANGEL ONE NIFTY TOTAL MARKET MOMENTUM QUALITY 50 ETF,10.3665
 2026-12-02,153958,HDFC BSE India Sector Leaders Index Fund - Regular Plan - Growth Option,9.867
 2026-12-02,153959,HDFC BSE India Sector Leaders India Fund - Direct Plan - Growth Option,9.9172
-2026-12-02,153960,Axis Multi-Asset Omni FoF,10.8397
-2026-12-02,153961,Axis Multi-Asset Omni FoF,10.8397
-2026-12-02,153962,Axis Multi-Asset Omni FoF,10.7177
-2026-12-02,153963,Axis Multi-Asset Omni FoF,10.7177
-2026-12-02,153964,Parag Parikh Flexi Cap Fund,96.5098
-2026-12-02,153965,Parag Parikh Flexi Cap Fund,87.8024
+2026-12-02,153960,Axis Multi-Asset Omni FoF - Direct Plan - Growth,10.8397
+2026-12-02,153961,Axis Multi-Asset Omni FoF - Direct Plan - IDCW,10.8397
+2026-12-02,153962,Axis Multi-Asset Omni FoF - Regular Plan - IDCW,10.7177
+2026-12-02,153963,Axis Multi-Asset Omni FoF - Regular Plan - Growth,10.7177
+2026-12-02,153964,Parag Parikh Flexi Cap Fund - Direct Plan - IDCW,96.5098
+2026-12-02,153965,Parag Parikh Flexi Cap Fund - Regular Plan - IDCW,87.8024
 2026-12-02,153966,Edelweiss Nifty 50 ETF - Growth,25.963
 2026-12-02,153967,Kotak Rural Opportunities Fund - Direct Plan - IDCW Divdend - Payouout & Reinvestment,9.995
 2026-12-02,153968,Kotak Rural Opportunities Fund - Regular Plan - IDCW Dividend - Payout & Reinvestment,9.839
@@ -7994,7 +7994,7 @@ date,scheme_code,scheme_name,nav
 2026-12-02,154025,DSP Nifty Midcap 150 ETF,22.7711
 2026-12-02,154026,Navi Nifty Midsmall 400 Index Fund - Regular - Growth,10.5552
 2026-12-02,154027,Navi Nifty midsmallcap 400 Index Fund- Direct - Growth,10.6452
-2026-12-02,154028,Groww Multi Asset Omni FOF,10.5314
+2026-12-02,154028,Groww Multi Asset Omni FOF Direct Growth,10.5314
 2026-12-02,154029,Kotak Nifty500 Momentum 50 Index Fund - Direct Plan - IDCW - Payout & Investment,10.414
 2026-12-02,154030,Kotak Nifty500 Momentum 50 Index Fund - Regular Plan - Growth,10.38
 2026-12-02,154031,Kotak Nifty500 Momentum 50 Index Fund - Regular Plan - IDCW - Payout & Reinvestment,10.38
@@ -8015,9 +8015,9 @@ date,scheme_code,scheme_name,nav
 2026-12-02,154054,Abakkus Liquid Fund - Regular Plan - Quarterly IDCW Reinvestment,101.0687
 2026-12-02,154055,Abakkus Liquid Fund - Direct Plan - Monthly IDCW Reinvestment,100.3060
 2026-12-02,154056,Abakkus Liquid Fund - Regular Plan - Weekly IDCW Reinvestment,100.0920
-2026-12-02,154057,Groww Multi Asset Omni FOF,10.4234
-2026-12-02,154058,Groww Multi Asset Omni FOF,10.5314
-2026-12-02,154059,Groww Multi Asset Omni FOF,10.4234
+2026-12-02,154057,Groww Multi Asset Omni FOF Regular Growth,10.4234
+2026-12-02,154058,Groww Multi Asset Omni FOF Direct IDCW,10.5314
+2026-12-02,154059,Groww Multi Asset Omni FOF Regular IDCW,10.4234
 2026-12-02,154060,Mirae Asset Nifty Top 20 Equal Weight ETF,9.6149
 2026-12-02,154061,Mirae Asset BSE 500 Dividend Leaders 50 ETF,35.1615
 2026-12-02,154062,Motilal Oswal Nifty MNC ETF,31.1998
@@ -8029,8 +8029,8 @@ date,scheme_code,scheme_name,nav
 2026-12-02,154068,Tata BSE Multicap Consumption 50:30:20 Index Fund - Direct Plan IDCW Reinvestment Option,10.0162
 2026-12-02,154069,Tata BSE Multicap Consumption 50:30:20 Index Fund - Direct Plan IDCW Payout Option,10.0162
 2026-12-02,154070,JioBlackRock Overnight Fund - Unclaimed Redemption - Upto 3 years - Growth Option,1053.1015
-2026-12-02,154072,Edelweiss Silver ETF Fund of Fund,6.6255
-2026-12-02,154075,Edelweiss Silver ETF Fund of Fund,6.5983
+2026-12-02,154072,Edelweiss Silver ETF Fund of Fund - Direct Plan Growth Option,6.6255
+2026-12-02,154075,Edelweiss Silver ETF Fund of Fund - Regular Plan Growth Option,6.5983
 2026-12-02,154076,JioBlackRock Arbitrage Fund - Direct Plan - Growth Option,10.6768
 2026-12-02,154077,Axis Gold and Silver Passive FOF - Regular Plan - Growth,8.1211
 2026-12-02,154078,Axis Gold and Silver Passive FOF - Direct Plan - Growth,8.1537
@@ -8074,10 +8074,10 @@ date,scheme_code,scheme_name,nav
 2026-12-02,154120,Mahindra Manulife Innovation Opportunities Fund - Regular - Growth,11.1352
 2026-12-02,154121,Mahindra Manulife Innovation Opportunities Fund - Direct - Growth,11.2974
 2026-12-02,154122,Mahindra Manulife Innovation Opportunities Fund - Direct - IDCW,11.2974
-2026-12-02,154123,Sundaram Income Plus Arbitrage Active FoF,10.5090
-2026-12-02,154124,Sundaram Income Plus Arbitrage Active FoF,10.5090
-2026-12-02,154125,Sundaram Income Plus Arbitrage Active FoF,10.4840
-2026-12-02,154127,Sundaram Income Plus Arbitrage Active FoF,10.4840
+2026-12-02,154123,Sundaram Income Plus Arbitrage Active FoF Fund-Direct-Growth,10.5090
+2026-12-02,154124,Sundaram Income Plus Arbitrage Active FoF Fund-Direct-IDCW,10.5090
+2026-12-02,154125,Sundaram Income Plus Arbitrage Active FoF Fund-Regular-IDCW,10.4840
+2026-12-02,154127,Sundaram Income Plus Arbitrage Active FoF Fund-Regular-Growth,10.4840
 2026-12-02,154129,Bandhan Gold ETF FOF-Direct-Growth,8.1068
 2026-12-02,154130,Bandhan Gold ETF FOF-Regular-Growth,8.0738
 2026-12-02,154131,THE WEALTH COMPANY GOLD ETF FOF DIRECT GROWTH,7.9172
@@ -8112,20 +8112,20 @@ date,scheme_code,scheme_name,nav
 2026-12-02,154162,WhiteOak Capital Consumption Opportunities Fund Regular Plan Growth,10.798
 2026-12-02,154163,Groww Nifty PSE ETF,96.83
 2026-12-02,154164,Groww Nifty PSE ETF FOF Direct Growth,9.3092
-2026-12-02,154165,DSP Multi Asset Omni Fund of Funds,10.4479
-2026-12-02,154166,DSP Multi Asset Omni Fund of Funds,10.5088
-2026-12-02,154167,DSP Multi Asset Omni Fund of Funds,10.5088
-2026-12-02,154168,DSP Multi Asset Omni Fund of Funds,10.4479
+2026-12-02,154165,DSP Multi Asset Omni Fund of Funds - Regular - Growth,10.4479
+2026-12-02,154166,DSP Multi Asset Omni Fund of Funds - Direct - IDCW,10.5088
+2026-12-02,154167,DSP Multi Asset Omni Fund of Funds - Direct - Growth,10.5088
+2026-12-02,154168,DSP Multi Asset Omni Fund of Funds - Regular - IDCW,10.4479
 2026-12-02,154169,Mirae Asset Nifty 500 Healthcare ETF,23.4729
 2026-12-02,154170,Axis BSE India Sectors Leaders Index Fund- Regular Plan- Growth Option,9.9571
 2026-12-02,154171,Axis BSE India Sectors Leaders Index Fund- Direct Plan- Growth Option,10.0259
 2026-12-02,154172,Groww Nifty PSE ETF FOF Direct IDCW,9.3092
 2026-12-02,154173,Groww Nifty PSE ETF FOF Regular Growth,9.2876
 2026-12-02,154174,Groww Nifty PSE ETF FOF Regular IDCW,9.2876
-2026-12-02,154175,SBI Quality Fund,10.9281
-2026-12-02,154176,SBI Quality Fund,10.9281
-2026-12-02,154177,SBI Quality Fund,11.0256
-2026-12-02,154178,SBI Quality Fund,11.0256
+2026-12-02,154175,SBI Quality Fund - Regular Plan - Growth,10.9281
+2026-12-02,154176,SBI Quality Fund - Regular Plan - Income Distribution Cum Capital Withdrawal,10.9281
+2026-12-02,154177,SBI Quality Fund - Direct Plan - Growth,11.0256
+2026-12-02,154178,SBI Quality Fund - Direct Plan - Income Distribution Cum Capital Withdrawal,11.0256
 2026-12-02,154179,HDFC Nifty India Consumption Index Fund - Direct Growth Plan,10.3065
 2026-12-02,154180,HDFC Nifty India Consumption Index  Fund - Regular Growth Plan,10.2702
 2026-12-02,154181,Mirae Asset Nifty India Infrastructure & Logistics ETF,11.8910
@@ -8153,12 +8153,12 @@ date,scheme_code,scheme_name,nav
 2026-12-02,154205,ANGEL ONE SILVER ETF,5.835
 2026-12-02,154206,ANGEL ONE SILVER ETF FOF -DIRECT GROWTH,5.2956
 2026-12-02,154207,ANGEL ONE SILVER ETF FOF -REGULAR GROWTH,5.2756
-2026-12-02,154208,Edelweiss Gold ETF Fund of Fund,7.6963
-2026-12-02,154209,Edelweiss Gold ETF Fund of Fund,7.6687
+2026-12-02,154208,Edelweiss Gold ETF Fund of Fund Direct Plan Growth Option,7.6963
+2026-12-02,154209,Edelweiss Gold ETF Fund of Fund Regular Plan Growth Option,7.6687
 2026-12-02,154210,TRUSTMF MID CAP FUND -DIRECT -GROWTH,12.38
 2026-12-02,154211,TRUSTMF MID CAP FUND -REGULAR-GROWTH,12.23
-2026-12-02,154212,Capitalmind Multi Asset Allocation Fund,9.9580
-2026-12-02,154213,Capitalmind Multi Asset Allocation Fund,9.8527
+2026-12-02,154212,Capitalmind Multi Asset Allocation Fund-Direct-IDCW,9.9580
+2026-12-02,154213,Capitalmind Multi Asset Allocation Fund-Regular-IDCW,9.8527
 2026-12-02,154214,Abakkus Small Cap Fund - Regular  Plan - Growth,12.3010
 2026-12-02,154215,Abakkus Small Cap Fund - Direct Plan - Growth,12.4190
 2026-12-02,154216,Mirae Asset Nifty Metal ETF FOF - Direct Plan - Growth,9.587
@@ -8174,8 +8174,8 @@ date,scheme_code,scheme_name,nav
 2026-12-02,154226,Old Bridge Flexi Cap Fund Regular Growth,11.03
 2026-12-02,154227,Old Bridge Flexi Cap Fund Regular IDCW,11.03
 2026-12-02,154228,Old Bridge Flexi Cap Fund Direct IDCW,11.16
-2026-12-02,154231,Capitalmind Multi Asset Allocation Fund,9.8527
-2026-12-02,154232,Capitalmind Multi Asset Allocation Fund,9.9580
+2026-12-02,154231,Capitalmind Multi Asset Allocation Fund-Regular-Growth,9.8527
+2026-12-02,154232,Capitalmind Multi Asset Allocation Fund-Direct-Growth,9.9580
 2026-12-02,154233,Capitalmind Arbitrage Fund-regular-Growth,10.4064
 2026-12-02,154234,Capitalmind Arbitrage Fund-Direct-IDCW,10.4654
 2026-12-02,154235,Capitalmind Arbitrage Fund-Regular-IDCW,10.4066
@@ -8204,8 +8204,8 @@ date,scheme_code,scheme_name,nav
 2026-12-02,154262,HDFC INCOME PLUS ARBITRAGE OMNI FOF - GROWTH OPTION - DIRECT PLAN,10.5128
 2026-12-02,154263,HDFC INCOME PLUS ARBITRAGE OMNI FOF - IDCW OPTION - DIRECT PLAN,10.5128
 2026-12-02,154264,HDFC INCOME PLUS ARBITRAGE OMNI FOF - IDCW OPTION - REGULAR PLAN,10.4869
-2026-12-02,154265,ICICI Prudential Diversified Equity All Cap Active FOF,10.8899
-2026-12-02,154266,ICICI Prudential Diversified Equity All Cap Active FOF,10.9699
+2026-12-02,154265,ICICI Prudential Diversified Equity All Cap Active FOF - Growth,10.8899
+2026-12-02,154266,ICICI Prudential Diversified Equity All Cap Active FOF - Direct Plan - Growth,10.9699
 2026-12-02,154267,The Wealth Company Small Cap Fund- Regular-IDCW,11.5643
 2026-12-02,154268,The Wealth Company Small Cap Fund- Regular-Growth,11.565
 2026-12-02,154269,The Wealth Company Small Cap Fund- Direct-Growth,11.7178
@@ -8225,15 +8225,15 @@ date,scheme_code,scheme_name,nav
 2026-12-02,154283,Groww Nifty PSU Bank Index Fund Direct IDCW,11.3451
 2026-12-02,154284,Groww Nifty PSU Bank Index Fund Regular Growth,11.305
 2026-12-02,154285,Groww Nifty PSU Bank Index Fund Regular IDCW,11.305
-2026-12-02,154286,Kotak Quality Overseas Equity Active FOF,11.024
-2026-12-02,154287,Kotak Quality Overseas Equity Active FOF,11.075
-2026-12-02,154288,Kotak Quality Overseas Equity Active FOF,11.075
-2026-12-02,154289,Kotak Quality Overseas Equity Active FOF,11.024
+2026-12-02,154286,Kotak Quality Overseas Equity Active FOF - Regular Plan - Growth,11.024
+2026-12-02,154287,Kotak Quality Overseas Equity Active FOF - Direct Plan - Growth-,11.075
+2026-12-02,154288,Kotak Quality Overseas Equity Active FOF - Direct Plan - IDCW,11.075
+2026-12-02,154289,Kotak Quality Overseas Equity Active FOF - Regular Plan - IDCW,11.024
 2026-12-02,154294,HSBC Gold ETF,108.1574
-2026-12-02,154295,HSBC Gold ETF Fund of Fund,8.5443
-2026-12-02,154296,HSBC Gold ETF Fund of Fund,8.5222
-2026-12-02,154297,HSBC Gold ETF Fund of Fund,8.5443
-2026-12-02,154298,HSBC Gold ETF Fund of Fund,8.5222
+2026-12-02,154295,HSBC Gold ETF Fund of fund - Direct Growth,8.5443
+2026-12-02,154296,HSBC Gold ETF Fund of fund - Regular IDCW,8.5222
+2026-12-02,154297,HSBC Gold ETF Fund of fund - Direct IDCW,8.5443
+2026-12-02,154298,HSBC Gold ETF Fund of fund - Regular Growth,8.5222
 2026-12-02,154299,Mirae Asset Nifty 500 Value 50 ETF,15.6549
 2026-12-02,154301,Choice Nifty 50 Index Fund - Direct Plan Growth,11.1143
 2026-12-02,154302,Choice Nifty 50 Index Fund - Regular Plan Growth,11.0927
@@ -8250,10 +8250,10 @@ date,scheme_code,scheme_name,nav
 2026-12-02,154313,Edelweiss Nifty LargeMidcap250 Plus 8-13 yr G-Sec 70-30 Index Fund Regular Plan Monthly IDCW,10.9273
 2026-12-02,154314,Edelweiss Nifty LargeMidcap250 Plus 8-13 yr G-Sec 70-30 Index Fund - Direct Plan - Quarterly IDCW,10.9785
 2026-12-02,154315,Edelweiss Nifty LargeMidcap250 Plus 8-13 yr G-Sec 70-30 Index Fund - Regular Plan - Quarterly IDCW,10.9274
-2026-12-02,154316,Kotak Multi Asset Active FOF,10.004
-2026-12-02,154317,Kotak Multi Asset Active FOF,10.004
-2026-12-02,154318,Kotak Multi Asset Active FOF,9.96
-2026-12-02,154319,Kotak Multi Asset Active FOF,9.959
+2026-12-02,154316,Kotak Multi Asset Active FOF - Direct - Growth,10.004
+2026-12-02,154317,Kotak Multi Asset Active FOF - Direct - IDCW,10.004
+2026-12-02,154318,Kotak Multi Asset Active FOF - Regular- IDCW,9.96
+2026-12-02,154319,Kotak Multi Asset Active FOF - Regular - Growth,9.959
 2026-12-02,154320,Groww Arbitrage Fund Direct Growth,10.3815
 2026-12-02,154321,Zerodha CASE Nifty LargeMidcap250 Plus 8-13 Yr G-Sec 70:30 Index Fund - Direct Plan - Growth Option,10.3532
 2026-12-02,154322,Motilal Oswal BSE Top 10 Banks ETF,19.2729
@@ -8360,8 +8360,8 @@ date,scheme_code,scheme_name,nav
 2026-12-02,154440,ALPHAGREP MULTI ASSET ALLOCATION FUND-REGULAR-GROWTH,10.0270
 2026-12-02,154442,ALPHAGREP MULTI ASSET ALLOCATION FUND-REGULAR-IDCW,10.0270
 2026-12-02,154443,ALPHAGREP MULTI ASSET ALLOCATION FUND-DIRECT-IDCW,10.0927
-2026-12-02,154449,ICICI Prudential Multi-Asset Active FOF,10.0134
-2026-12-02,154450,ICICI Prudential Multi-Asset Active FOF,9.9718
+2026-12-02,154449,ICICI Prudential Multi-Asset Active FOF - Direct Plan - Growth,10.0134
+2026-12-02,154450,ICICI Prudential Multi-Asset Active FOF - Growth,9.9718
 2026-12-02,154451,NJ Momentum Fund - Direct Growth,10.38
 2026-12-02,154452,NJ Momentum Fund - Regular Growth,10.32
 2026-12-02,154453,NJ Momentum Fund - Regular IDCW,10.32
@@ -8451,18 +8451,18 @@ date,scheme_code,scheme_name,nav
 2026-12-02,154561,Edelweiss Nifty REITs & Realty Index Fund - Regular Growth,10.0492
 2026-12-02,154563,ICICI Prudential Life Cycle Fund 2031 - Growth,9.7519
 2026-12-02,154564,ICICI Prudential Life Cycle Fund 2031 - Direct Plan - Growth,9.7760
-2026-12-02,154565,ALPHAGREP LIQUID OMNI FOF,1019.0990
-2026-12-02,154566,ALPHAGREP LIQUID OMNI FOF,1019.0990
-2026-12-02,154567,ALPHAGREP LIQUID OMNI FOF,1018.5505
-2026-12-02,154568,ALPHAGREP LIQUID OMNI FOF,1018.5505
+2026-12-02,154565,AlphaGrep Liquid Omni FoF- Direct Growth,1019.0990
+2026-12-02,154566,AlphaGrep Liquid Omni FoF- Direct IDCW,1019.0990
+2026-12-02,154567,AlphaGrep Liquid Omni FoF- Regular Growth,1018.5505
+2026-12-02,154568,AlphaGrep Liquid Omni FoF- Regular IDCW,1018.5505
 2026-12-02,154569,Kotak Nifty Bank Index Fund - Direct - IDCW,11.034
 2026-12-02,154570,Kotak Nifty Bank Index Fund - Regular - Growth,11.024
 2026-12-02,154571,Kotak Nifty Bank Index Fund - Direct - Growth,11.034
 2026-12-02,154572,Kotak Nifty Bank Index Fund - Regular - IDCW,11.024
-2026-12-02,154573,Kotak Diversified Equity All Cap Omni FOF,10.277
-2026-12-02,154574,Kotak Diversified Equity All Cap Omni FOF,10.307
-2026-12-02,154575,Kotak Diversified Equity All Cap Omni FOF,10.307
-2026-12-02,154576,Kotak Diversified Equity All Cap Omni FOF,10.277
+2026-12-02,154573,Kotak Diversified Equity All Cap Omni FOF - Regular - IDCW,10.277
+2026-12-02,154574,Kotak Diversified Equity All Cap Omni FOF - Direct - Growth,10.307
+2026-12-02,154575,Kotak Diversified Equity All Cap Omni FOF - Direct - IDCW,10.307
+2026-12-02,154576,Kotak Diversified Equity All Cap Omni FOF - Regular - Growth,10.277
 2026-12-02,154577,ICICI Prudential Life Cycle Fund 2036 - Growth,10.1362
 2026-12-02,154578,ICICI Prudential Life Cycle Fund 2036 - Direct Plan - Growth,10.1648
 2026-12-02,154579,ICICI Prudential Life Cycle Fund 2041 - Growth,10.5002
@@ -8571,24 +8571,24 @@ date,scheme_code,scheme_name,nav
 2026-12-02,154721,Mirae Asset BSE Information Technology Index Fund - Direct Plan - IDCW,11.3450
 2026-12-02,154722,Mirae Asset BSE Information Technology Index Fund - Regular Plan - Growth,11.3245
 2026-12-02,154723,Mirae Asset BSE Information Technology Index Fund - Regular Plan - IDCW,11.3245
-2026-12-02,154724,Shriram Gold ETF Passive FOF,8.4139
-2026-12-02,154726,Shriram Gold ETF Passive FOF,8.4217
-2026-12-02,154727,Shriram Gold ETF Passive FOF,8.4217
-2026-12-02,154728,Shriram Gold ETF Passive FOF,8.414
-2026-12-02,154730,Kotak Multi Sector Omni FOF,11.066
-2026-12-02,154731,Kotak Multi Sector Omni FOF,11.05
-2026-12-02,154732,Kotak Multi Sector Omni FOF,11.066
-2026-12-02,154733,Kotak Multi Sector Omni FOF,11.05
+2026-12-02,154724,Shriram Gold ETF Passive FOF-Regular-Growth,8.4139
+2026-12-02,154726,Shriram Gold ETF Passive FOF-Direct-IDCWREINVESTMENT,8.4217
+2026-12-02,154727,Shriram Gold ETF Passive FOF-Direct-Growth,8.4217
+2026-12-02,154728,Shriram Gold ETF Passive FOF-Regular-IDCWREINVESTMENT,8.414
+2026-12-02,154730,Kotak Multi Sector Omni FOF - Direct Plan - Growth,11.066
+2026-12-02,154731,Kotak Multi Sector Omni FOF - Regular Plan - Growth,11.05
+2026-12-02,154732,Kotak Multi Sector Omni FOF - Direct Plan - IDCW - Payout & Reinvestment,11.066
+2026-12-02,154733,Kotak Multi Sector Omni FOF - Regular Plan - IDCW - Payout & Reinvestment,11.05
 2026-12-02,154734,Helios Balanced Advantage Fund - Direct Plan - Monthly IDCW Option,10.79
 2026-12-02,154735,Helios Balanced Advantage Fund - Regular Plan - Monthly IDCW Option,10.90
 2026-12-02,154736,LAKSHYA OVERNIGHT FUND-Direct,1010.8066
 2026-12-02,154737,LAKSHYA OVERNIGHT FUND-Regular,1010.5779
 2026-12-02,154738,Axis Nifty500 Low Volatility 50 Index Fund - Direct Plan - Growth Option,10.7431
 2026-12-02,154739,Axis Nifty500 Low Volatility 50 Index Fund - Regular Plan - Growth Option,10.7270
-2026-12-02,154740,ICICI Prudential Contra Fund,10.54
-2026-12-02,154741,ICICI Prudential Contra Fund,10.53
-2026-12-02,154742,ICICI Prudential Contra Fund,10.53
-2026-12-02,154743,ICICI Prudential Contra Fund,10.54
+2026-12-02,154740,ICICI Prudential Contra Fund - Direct Plan - Growth,10.54
+2026-12-02,154741,ICICI Prudential Contra Fund - Growth,10.53
+2026-12-02,154742,ICICI Prudential Contra Fund - IDCW,10.53
+2026-12-02,154743,ICICI Prudential Contra Fund - Direct Plan - IDCW,10.54
 2026-12-02,154744,Tata CRISIL-IBX Financial Services 3-6 Months Debt Index Fund-Regular Plan-Growth,10.1005
 2026-12-02,154745,Tata CRISIL-IBX Financial Services 3-6 Months Debt Index Fund-Regular Plan-IDCW Payout,10.1005
 2026-12-02,154746,Tata CRISIL-IBX Financial Services 3-6 Months Debt Index Fund-Regular Plan-IDCW Reinvestment,10.1005
@@ -8612,8 +8612,8 @@ date,scheme_code,scheme_name,nav
 2026-12-02,154764,Zerodha CASE Nifty Next 100 ETF,10.8408
 2026-12-02,154765,HDFC FTSE India Equity ETF-Growth Option,33.592
 2026-12-02,154768,DSP BSE Insurance ETF,15.3412
-2026-12-02,154769,WhiteOak Capital Diversified Equity Small Cap Active FOF,10.307
-2026-12-02,154770,WhiteOak Capital Diversified Equity Small Cap Active FOF,10.320
+2026-12-02,154769,WhiteOak Capital Diversified Equity Small Cap Active FOF Regular Plan Growth,10.307
+2026-12-02,154770,WhiteOak Capital Diversified Equity Small Cap Active FOF Direct Plan Growth,10.320
 2026-12-02,154771,Aditya Birla Sun Life BSE Total Market Index Fund - Direct Plan - Growth Option,11.0491
 2026-12-02,154772,Aditya Birla Sun Life BSE Toatl Market Index Fund - Regular Plan - Growth Option,11.0392
 2026-12-02,154774,Aditya Birla Sun Life BSE Total Market ETF,11.0548
@@ -8684,11 +8684,11 @@ date,scheme_code,scheme_name,nav
 2026-12-02,154847,WhiteOak Capital Balanced Hybrid Fund Regular Plan IDCW,13.709
 2026-12-02,154848,WhiteOak Capital Aggressive Hybrid Fund Direct Plan IDCW,10.933
 2026-12-02,154849,WhiteOak Capital Aggressive Hybrid Fund Regular Plan IDCW,10.848
-2026-12-02,154850,WhiteOak Capital Multi Asset Allocation Fund,16.650
-2026-12-02,154851,WhiteOak Capital Multi Asset Allocation Fund,15.975
+2026-12-02,154850,WhiteOak Capital Multi Asset Allocation Fund Direct Plan IDCW,16.650
+2026-12-02,154851,WhiteOak Capital Multi Asset Allocation Fund Regular Plan IDCW,15.975
 2026-12-02,154852,ICICI Prudential BSE Power ETF,71.9687
-2026-12-02,154853,Navi Multi Asset Omni FoF,9.8107
-2026-12-02,154854,Navi Multi Asset Omni FoF,9.8014
+2026-12-02,154853,Navi Multi Asset Omni Fund of Fund Direct Growth,9.8107
+2026-12-02,154854,Navi Multi Asset Omni Funf of Fund Regular Growth,9.8014
 2026-12-02,154855,UTI Nifty India New Age Consumption Index Fund - Direct Growth Option,10.08
 2026-12-02,154856,UTI Nifty India New Age Consumption Index Fund - Regular Growth Option,10.075
 2026-12-02,154858,Aditya Birla Sun Life Fixed Maturity Plan-Series VB (136 Days) - Direct IDCW Reinvest,10.0720
