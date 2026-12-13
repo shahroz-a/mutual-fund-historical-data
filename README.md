@@ -35,12 +35,12 @@ The dataset is organized as plain CSV files:
 <!-- DATASET_STATS_START -->
 | Metric | Value |
 | --- | --- |
-| Historical rows | 37,496,790 |
-| Latest rows | 37,799 |
-| Unique scheme codes | 37,799 |
-| Date range | 2006-04-01 to 2026-12-10 |
-| Latest NAV date | 2026-12-10 |
-| Last validation | 2026-12-10T15:43:29+00:00 |
+| Historical rows | 37,515,602 |
+| Latest rows | 37,834 |
+| Unique scheme codes | 37,834 |
+| Date range | 2006-04-01 to 2026-12-13 |
+| Latest NAV date | 2026-12-13 |
+| Last validation | 2026-12-13T15:41:39+00:00 |
 | Validation status | passed |
 <!-- DATASET_STATS_END -->
 
