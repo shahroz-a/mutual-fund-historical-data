@@ -1,15 +1,15 @@
 {
-  "as_of": "2026-12-13",
+  "as_of": "2026-12-14",
   "files": [
     {
-      "date_max": "2026-12-13",
+      "date_max": "2026-12-14",
       "date_min": "2006-04-03",
       "exists": true,
       "invalid_rows": 0,
       "issues": {},
       "path": "data/latest.csv",
       "rows": 37834,
-      "sha256": "7f48f85d75f1c58abb5b2f607200cfadf2d039be9a367bf985c8ecffc737e5ef",
+      "sha256": "5002158e57fe93d1f83b4cb9e5b28ee49c59f0a6f9dc3271c17eeb49c56807c0",
       "size_bytes": 3076941,
       "unique_scheme_codes": 37834,
       "valid_rows": 37834,
@@ -105834,11 +105834,11 @@
       "invalid_rows": 0,
       "issues": {},
       "path": "data/Year/2026/12/11.csv",
-      "rows": 8738,
-      "sha256": "e9245ff0d78d78fa2768cbc7d5cee79024ba1499ba593de00b3985203b70cc2d",
-      "size_bytes": 522185,
-      "unique_scheme_codes": 8738,
-      "valid_rows": 8738,
+      "rows": 8780,
+      "sha256": "d0916bc583a408d9c3e66bfee53483cc69b7cb7fe97f71f09bbe4b595e3984ee",
+      "size_bytes": 524896,
+      "unique_scheme_codes": 8780,
+      "valid_rows": 8780,
       "warnings": {}
     },
     {
@@ -105868,21 +105868,35 @@
       "unique_scheme_codes": 712,
       "valid_rows": 712,
       "warnings": {}
+    },
+    {
+      "date_max": "2026-12-14",
+      "date_min": "2026-12-14",
+      "exists": true,
+      "invalid_rows": 0,
+      "issues": {},
+      "path": "data/Year/2026/12/14.csv",
+      "rows": 6,
+      "sha256": "1f28d9cf659635756b5d731e0113e3fb76d9439ec43f9e76af75948260f849e5",
+      "size_bytes": 348,
+      "unique_scheme_codes": 6,
+      "valid_rows": 6,
+      "warnings": {}
     }
   ],
-  "generated_at": "2026-12-13T15:41:39+00:00",
+  "generated_at": "2026-12-14T15:43:09+00:00",
   "issues": {},
   "status": "passed",
   "summary": {
-    "date_max": "2026-12-13",
+    "date_max": "2026-12-14",
     "date_min": "2006-04-01",
-    "files": 7562,
-    "historical_rows": 37515602,
+    "files": 7563,
+    "historical_rows": 37515650,
     "invalid_rows": 0,
     "latest_rows": 37834,
-    "rows": 37553436,
+    "rows": 37553484,
     "unique_scheme_codes": 37834,
-    "valid_rows": 37553436
+    "valid_rows": 37553484
   },
   "warnings": {}
 }
