@@ -1,16 +1,16 @@
 {
-  "as_of": "2026-12-14",
+  "as_of": "2026-12-15",
   "files": [
     {
-      "date_max": "2026-12-14",
+      "date_max": "2026-12-15",
       "date_min": "2006-04-03",
       "exists": true,
       "invalid_rows": 0,
       "issues": {},
       "path": "data/latest.csv",
       "rows": 37834,
-      "sha256": "5002158e57fe93d1f83b4cb9e5b28ee49c59f0a6f9dc3271c17eeb49c56807c0",
-      "size_bytes": 3076941,
+      "sha256": "b3ea9cd89cf4be660d0e2fd687cbd2932bb696ec23686f5fd865bc41ce4f2fe6",
+      "size_bytes": 3076962,
       "unique_scheme_codes": 37834,
       "valid_rows": 37834,
       "warnings": {}
@@ -105876,27 +105876,41 @@
       "invalid_rows": 0,
       "issues": {},
       "path": "data/Year/2026/12/14.csv",
-      "rows": 6,
-      "sha256": "1f28d9cf659635756b5d731e0113e3fb76d9439ec43f9e76af75948260f849e5",
-      "size_bytes": 348,
-      "unique_scheme_codes": 6,
-      "valid_rows": 6,
+      "rows": 8780,
+      "sha256": "fa8b4641354732adba60581062376c8f24cd2762465fd47fec59d532a597bf0b",
+      "size_bytes": 524926,
+      "unique_scheme_codes": 8780,
+      "valid_rows": 8780,
+      "warnings": {}
+    },
+    {
+      "date_max": "2026-12-15",
+      "date_min": "2026-12-15",
+      "exists": true,
+      "invalid_rows": 0,
+      "issues": {},
+      "path": "data/Year/2026/12/15.csv",
+      "rows": 75,
+      "sha256": "6726f0b313acb63ddc1c6d5d48adc9116b0cf486bd89eb188bd7541ffd4ab304",
+      "size_bytes": 3979,
+      "unique_scheme_codes": 75,
+      "valid_rows": 75,
       "warnings": {}
     }
   ],
-  "generated_at": "2026-12-14T15:43:09+00:00",
+  "generated_at": "2026-12-15T15:42:34+00:00",
   "issues": {},
   "status": "passed",
   "summary": {
-    "date_max": "2026-12-14",
+    "date_max": "2026-12-15",
     "date_min": "2006-04-01",
-    "files": 7563,
-    "historical_rows": 37515650,
+    "files": 7564,
+    "historical_rows": 37524499,
     "invalid_rows": 0,
     "latest_rows": 37834,
-    "rows": 37553484,
+    "rows": 37562333,
     "unique_scheme_codes": 37834,
-    "valid_rows": 37553484
+    "valid_rows": 37562333
   },
   "warnings": {}
 }
