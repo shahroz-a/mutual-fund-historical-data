@@ -1,27 +1,27 @@
 # Dataset Validation Report
 
-- Generated at: `2026-12-16T15:40:37+00:00`
-- Validation date: `2026-12-16`
+- Generated at: `2026-12-17T15:40:49+00:00`
+- Validation date: `2026-12-17`
 - Status: `passed`
 
 ## Summary
 
 | Metric | Value |
 | --- | --- |
-| Files | 7565 |
-| Total rows | 37571075 |
-| Valid rows | 37571075 |
+| Files | 7566 |
+| Total rows | 37579866 |
+| Valid rows | 37579866 |
 | Invalid rows | 0 |
-| Historical rows | 37533235 |
-| Latest rows | 37840 |
-| Unique scheme codes | 37840 |
-| Date range | 2006-04-01 to 2026-12-16 |
+| Historical rows | 37542025 |
+| Latest rows | 37841 |
+| Unique scheme codes | 37841 |
+| Date range | 2006-04-01 to 2026-12-17 |
 
 ## Files
 
 | File | Rows | Invalid | Unique schemes | Date range | SHA-256 |
 | --- | ---: | ---: | ---: | --- | --- |
-| data/latest.csv | 37840 | 0 | 37840 | 2006-04-03 to 2026-12-16 | `dd291008d7185027ae3f90bc21b2c7e42f0d80b87fa9a8d2e6364148934fdc71` |
+| data/latest.csv | 37841 | 0 | 37841 | 2006-04-03 to 2026-12-17 | `a94680c19156c1a3aa7852c83938e86b1f1787ebb88ada9397799becd76a61ae` |
 | data/Year/2006/04/01.csv | 82 | 0 | 82 | 2006-04-01 to 2006-04-01 | `b62ef71842f9cc29358819c6d45f5dddfc66640b1740ccc13ef6709643ca54d9` |
 | data/Year/2006/04/02.csv | 386 | 0 | 386 | 2006-04-02 to 2006-04-02 | `6534c09a9932610a0565c78756c5baf4671ae8e6af5952152fc0874a36d4b5bb` |
 | data/Year/2006/04/03.csv | 1738 | 0 | 1738 | 2006-04-03 to 2006-04-03 | `29f05f2152ab58a27d17eb8880685f6ecb4f63efb7cd236bf478b639664bc5b8` |
@@ -7584,8 +7584,9 @@
 | data/Year/2026/12/12.csv | 606 | 0 | 606 | 2026-12-12 to 2026-12-12 | `dddb7074fb5f7cc1d8e151b77c3ca858b34ad9d64a8dd89139a5e54232f61cd6` |
 | data/Year/2026/12/13.csv | 712 | 0 | 712 | 2026-12-13 to 2026-12-13 | `bf2d43f9592e6863adac9110f8248ac939ae33222a33fc199e5aa99dbb55c741` |
 | data/Year/2026/12/14.csv | 8780 | 0 | 8780 | 2026-12-14 to 2026-12-14 | `fa8b4641354732adba60581062376c8f24cd2762465fd47fec59d532a597bf0b` |
-| data/Year/2026/12/15.csv | 8784 | 0 | 8784 | 2026-12-15 to 2026-12-15 | `ab95dfa3ed5cc73f89952248f3c89081340651d097085b35f9d6c6835cbdede3` |
-| data/Year/2026/12/16.csv | 27 | 0 | 27 | 2026-12-16 to 2026-12-16 | `1dce483a6e7df13bd96d2c9cb96f4eea96dfc258b69e9e1c7f9027af4d5ee136` |
+| data/Year/2026/12/15.csv | 8786 | 0 | 8786 | 2026-12-15 to 2026-12-15 | `901f24dc5bd176c04f4fc5dcdf4961bb8ff7a8d12f77947f0a5297dd9567b090` |
+| data/Year/2026/12/16.csv | 8768 | 0 | 8768 | 2026-12-16 to 2026-12-16 | `2c19b50a4708941aa8afbd7aa8ac48806872558f02a4fc81ed609993cfeaad16` |
+| data/Year/2026/12/17.csv | 47 | 0 | 47 | 2026-12-17 to 2026-12-17 | `db9fcf2ea756505747c8b12508e2466c9722fd918cb1cb758adaa6c03d82f901` |
 
 ## Issues
 
