@@ -718,6 +718,8 @@ date,scheme_code,scheme_name,nav
 2026-12-18,106260,Nippon India Growth Mid Cap Fund,1386.1833
 2026-12-18,106316,Invesco India Balanced Advantage Fund,17.55
 2026-12-18,106317,Invesco India Balanced Advantage Fund,55.27
+2026-12-18,106369,Sundaram Global Brand Theme-Equity Active FOF,30.2997
+2026-12-18,106370,Sundaram Global Brand Theme-Equity Active FOF,40.3173
 2026-12-18,106383,UTI Short Term Fund,25.256
 2026-12-18,106384,UTI Short Term Fund,47.7747
 2026-12-18,106425,UTI - India Consumer Fund,59.7857
@@ -1826,6 +1828,8 @@ date,scheme_code,scheme_name,nav
 2026-12-18,119596,Sundaram Financial Services Opportunities Fund,34.7701
 2026-12-18,119597,Sundaram Financial Services Opportunities Fund,127.5035
 2026-12-18,119598,SBI Large Cap Fund,109.9996
+2026-12-18,119601,Sundaram Global Brand Theme-Equity Active FOF,34.9032
+2026-12-18,119602,Sundaram Global Brand Theme-Equity Active FOF,44.7350
 2026-12-18,119604,SBI AGGRESSIVE HYBRID FUND,105.9369
 2026-12-18,119605,Aditya Birla Sun Life Gilt Fund,88.8735
 2026-12-18,119606,Aditya Birla Sun Life Gilt Fund,11.3652
@@ -2711,6 +2715,14 @@ date,scheme_code,scheme_name,nav
 2026-12-18,131896,Aditya Birla Sun Life Income Plus Arbitrage Active FOF,40.2029
 2026-12-18,131897,Aditya Birla Sun Life Income Plus Arbitrage Active FOF,26.7214
 2026-12-18,131898,Aditya Birla Sun Life Income Plus Arbitrage Active FOF,42.6747
+2026-12-18,132003,Aditya Birla Sun Life Global Excellence Equity Fund Of Fund,40.5702
+2026-12-18,132005,Aditya Birla Sun Life Global Excellence Equity Fund Of Fund,40.5451
+2026-12-18,132009,Aditya Birla Sun Life Global Excellence Equity Fund Of Fund,43.4901
+2026-12-18,132010,Aditya Birla Sun Life Global Excellence Equity Fund Of Fund,43.5123
+2026-12-18,132138,Aditya Birla Sun Life Global Emerging Opportunities Fund,28.6712
+2026-12-18,132139,Aditya Birla Sun Life Global Emerging Opportunities Fund,28.6760
+2026-12-18,132140,Aditya Birla Sun Life Global Emerging Opportunities Fund,30.2443
+2026-12-18,132141,Aditya Birla Sun Life Global Emerging Opportunities Fund,26.7495
 2026-12-18,132174,Aditya Birla Sun Life Aggressive Hybrid Omni FOF,45.0735
 2026-12-18,132175,Aditya Birla Sun Life Aggressive Hybrid Omni FOF,40.4278
 2026-12-18,132178,Aditya Birla Sun Life Conservative Hybrid Active FOF,35.9739
@@ -4209,6 +4221,10 @@ date,scheme_code,scheme_name,nav
 2026-12-18,147716,ITI Overnight Fund,1002.1073
 2026-12-18,147717,ITI Overnight Fund,1004.4218
 2026-12-18,147718,ITI Overnight Fund,1004.3740
+2026-12-18,147724,Kotak Pioneer Fund,36.502
+2026-12-18,147725,Kotak Pioneer Fund,40.717
+2026-12-18,147727,Kotak Pioneer Fund,40.722
+2026-12-18,147728,Kotak Pioneer Fund,36.518
 2026-12-18,147729,Mahindra Manulife Ultra Short Term Fund,1121.3524
 2026-12-18,147730,Mahindra Manulife Ultra Short Term Fund,1001.4606
 2026-12-18,147731,Mahindra Manulife Ultra Short Term Fund,1546.1083
@@ -4471,6 +4487,10 @@ date,scheme_code,scheme_name,nav
 2026-12-18,148591,Union Aggressive Hybrid Fund,19.55
 2026-12-18,148592,Union Aggressive Hybrid Fund,20.94
 2026-12-18,148593,Union Aggressive Hybrid Fund,18.81
+2026-12-18,148594,DSP Value Fund,24.7390
+2026-12-18,148595,DSP Value Fund,25.9330
+2026-12-18,148596,DSP Value Fund,19.6420
+2026-12-18,148597,DSP Value Fund,17.2910
 2026-12-18,148598,ICICI Prudential QUANT FUND,23.42
 2026-12-18,148599,ICICI Prudential QUANT FUND,14.98
 2026-12-18,148600,ICICI Prudential QUANT FUND,24.38
@@ -4756,6 +4776,10 @@ date,scheme_code,scheme_name,nav
 2026-12-18,149053,Axis Floating Interest Rates Fund,1009.0942
 2026-12-18,149054,Axis Floating Interest Rates Fund,1011.0682
 2026-12-18,149055,Axis Floating Interest Rates Fund,1406.9315
+2026-12-18,149056,Kotak Global Innovation Overseas Equity Active FOF,13.0313
+2026-12-18,149058,Kotak Global Innovation Overseas Equity Active FOF,13.0317
+2026-12-18,149059,Kotak Global Innovation Overseas Equity Active FOF,13.8819
+2026-12-18,149060,Kotak Global Innovation Overseas Equity Active FOF,13.8798
 2026-12-18,149066,Tata Business Cycle Fund,20.2557
 2026-12-18,149067,Tata Business Cycle Fund,20.2557
 2026-12-18,149068,Tata Business Cycle Fund,18.6410
@@ -4823,6 +4847,8 @@ date,scheme_code,scheme_name,nav
 2026-12-18,149169,Mirae Asset S&P 500 Top 50 ETF,60.5761
 2026-12-18,149170,Mirae Asset S&P 500 Top 50 ETF Fund of Fund,31.647
 2026-12-18,149171,Mirae Asset S&P 500 Top 50 ETF Fund of Fund,30.981
+2026-12-18,149180,HDFC Developed World Overseas Equity Passive FOF,20.104
+2026-12-18,149181,HDFC Developed World Overseas Equity Passive FOF,19.63
 2026-12-18,149182,Kotak Multi Cap Fund,20.882
 2026-12-18,149183,Kotak Multi Cap Fund,19.191
 2026-12-18,149185,Kotak Multi Cap Fund,22.452
@@ -5106,6 +5132,10 @@ date,scheme_code,scheme_name,nav
 2026-12-18,149803,UTI BSE Sensex Index Fund,15.1379
 2026-12-18,149804,Navi Nifty Bank Index Fund,16.8664
 2026-12-18,149805,Navi Nifty Bank Index Fund,16.2628
+2026-12-18,149814,DSP Global Innovation Overseas Equity Omni FoF,19.7340
+2026-12-18,149815,DSP Global Innovation Overseas Equity Omni FoF,20.6170
+2026-12-18,149816,DSP Global Innovation Overseas Equity Omni FoF,20.6170
+2026-12-18,149817,DSP Global Innovation Overseas Equity Omni FoF,19.7340
 2026-12-18,149826,JM Overnight Fund,1073.9936
 2026-12-18,149827,JM Overnight Fund,1073.9936
 2026-12-18,149828,JM Overnight Fund,1421.2007
@@ -5293,6 +5323,10 @@ date,scheme_code,scheme_name,nav
 2026-12-18,150267,Baroda BNP Paribas India Consumption Fund,19.8710
 2026-12-18,150268,Baroda BNP Paribas India Consumption Fund,32.2149
 2026-12-18,150269,Baroda BNP Paribas India Consumption Fund,23.1728
+2026-12-18,150284,Baroda BNP Paribas Aqua Fund of Fund,14.8720
+2026-12-18,150285,Baroda BNP Paribas Aqua Fund of Fund,15.7791
+2026-12-18,150286,Baroda BNP Paribas Aqua Fund of Fund,14.8720
+2026-12-18,150287,Baroda BNP Paribas Aqua Fund of Fund,15.7791
 2026-12-18,150308,ICICI PRUDENTIAL HOUSING OPPORTUNITIES FUND,17.13
 2026-12-18,150309,ICICI PRUDENTIAL HOUSING OPPORTUNITIES FUND,14.41
 2026-12-18,150310,ICICI PRUDENTIAL HOUSING OPPORTUNITIES FUND,18.09

@@ -1,16 +1,16 @@
 {
-  "as_of": "2026-12-20",
+  "as_of": "2026-12-21",
   "files": [
     {
-      "date_max": "2026-12-20",
+      "date_max": "2026-12-21",
       "date_min": "2006-04-03",
       "exists": true,
       "invalid_rows": 0,
       "issues": {},
       "path": "data/latest.csv",
       "rows": 37857,
-      "sha256": "3c792c369206bf1796f0da2f1fab387dd84ce8a8c344b37c6cc9e020d79d2b79",
-      "size_bytes": 3078655,
+      "sha256": "0a1c5f82da9205f05ebcd8da919edde946ba870603d559861fdc2b59a6060977",
+      "size_bytes": 3078654,
       "unique_scheme_codes": 37857,
       "valid_rows": 37857,
       "warnings": {}
@@ -105932,11 +105932,11 @@
       "invalid_rows": 0,
       "issues": {},
       "path": "data/Year/2026/12/18.csv",
-      "rows": 8749,
-      "sha256": "c8d9f40ea759c77c4cbef80d2ce11307f0079e980107e9d094de9d06c0e347ec",
-      "size_bytes": 523057,
-      "unique_scheme_codes": 8749,
-      "valid_rows": 8749,
+      "rows": 8783,
+      "sha256": "8e26c32124612aad2c4e21fc5bef5c64e4d4fc1483f6d247c15e7ba2d57dd897",
+      "size_bytes": 525360,
+      "unique_scheme_codes": 8783,
+      "valid_rows": 8783,
       "warnings": {}
     },
     {
@@ -105966,21 +105966,35 @@
       "unique_scheme_codes": 711,
       "valid_rows": 711,
       "warnings": {}
+    },
+    {
+      "date_max": "2026-12-21",
+      "date_min": "2026-12-21",
+      "exists": true,
+      "invalid_rows": 0,
+      "issues": {},
+      "path": "data/Year/2026/12/21.csv",
+      "rows": 32,
+      "sha256": "dea1f9628ebf7e226e159a097b25aa9ebabbdd1f1389b895420d7e30da8ca699",
+      "size_bytes": 1836,
+      "unique_scheme_codes": 32,
+      "valid_rows": 32,
+      "warnings": {}
     }
   ],
-  "generated_at": "2026-12-20T15:39:06+00:00",
+  "generated_at": "2026-12-21T15:42:17+00:00",
   "issues": {},
   "status": "passed",
   "summary": {
-    "date_max": "2026-12-20",
+    "date_max": "2026-12-21",
     "date_min": "2006-04-01",
-    "files": 7569,
-    "historical_rows": 37560817,
+    "files": 7570,
+    "historical_rows": 37560883,
     "invalid_rows": 0,
     "latest_rows": 37857,
-    "rows": 37598674,
+    "rows": 37598740,
     "unique_scheme_codes": 37857,
-    "valid_rows": 37598674
+    "valid_rows": 37598740
   },
   "warnings": {}
 }
