@@ -1,18 +1,18 @@
 {
-  "as_of": "2026-12-22",
+  "as_of": "2026-12-23",
   "files": [
     {
-      "date_max": "2026-12-22",
+      "date_max": "2026-12-23",
       "date_min": "2006-04-03",
       "exists": true,
       "invalid_rows": 0,
       "issues": {},
       "path": "data/latest.csv",
-      "rows": 37861,
-      "sha256": "86953c3ca83dd5cd2d178e10d712d0438d4b16de08c7f874c263b3bb05fac508",
-      "size_bytes": 3078777,
-      "unique_scheme_codes": 37861,
-      "valid_rows": 37861,
+      "rows": 37866,
+      "sha256": "ab613fcc05d11518bb77f6cd3b73ae4e2f98a2f78229967b6222a7f49f8834f9",
+      "size_bytes": 3079113,
+      "unique_scheme_codes": 37866,
+      "valid_rows": 37866,
       "warnings": {}
     },
     {
@@ -105975,8 +105975,8 @@
       "issues": {},
       "path": "data/Year/2026/12/21.csv",
       "rows": 8772,
-      "sha256": "a1d98dfb96606342694292f3003c831c4a94209015f3535852c8e63d2f19c52f",
-      "size_bytes": 524669,
+      "sha256": "08eaba8dc0b56afbf8f40178037e70383647b2c1e6b2b60eda9f1456d7f08c58",
+      "size_bytes": 524671,
       "unique_scheme_codes": 8772,
       "valid_rows": 8772,
       "warnings": {}
@@ -105988,27 +105988,41 @@
       "invalid_rows": 0,
       "issues": {},
       "path": "data/Year/2026/12/22.csv",
-      "rows": 52,
-      "sha256": "1a565f889fcefd37f2d815120ddfebc653b8d5100056068dbbb8e04a3d450365",
-      "size_bytes": 2668,
-      "unique_scheme_codes": 52,
-      "valid_rows": 52,
+      "rows": 8773,
+      "sha256": "9ee1beb19b2f9417b2ecc4a13046ddf8df0abf7b8b44262b21d10af5223e35cf",
+      "size_bytes": 524683,
+      "unique_scheme_codes": 8773,
+      "valid_rows": 8773,
+      "warnings": {}
+    },
+    {
+      "date_max": "2026-12-23",
+      "date_min": "2026-12-23",
+      "exists": true,
+      "invalid_rows": 0,
+      "issues": {},
+      "path": "data/Year/2026/12/23.csv",
+      "rows": 10,
+      "sha256": "1b4294f43af8cc17a2ff196e852bef244074c37f0673bf80c8ffe9f5554222e8",
+      "size_bytes": 548,
+      "unique_scheme_codes": 10,
+      "valid_rows": 10,
       "warnings": {}
     }
   ],
-  "generated_at": "2026-12-22T15:39:51+00:00",
+  "generated_at": "2026-12-23T15:41:58+00:00",
   "issues": {},
   "status": "passed",
   "summary": {
-    "date_max": "2026-12-22",
+    "date_max": "2026-12-23",
     "date_min": "2006-04-01",
-    "files": 7571,
-    "historical_rows": 37569675,
+    "files": 7572,
+    "historical_rows": 37578406,
     "invalid_rows": 0,
-    "latest_rows": 37861,
-    "rows": 37607536,
-    "unique_scheme_codes": 37861,
-    "valid_rows": 37607536
+    "latest_rows": 37866,
+    "rows": 37616272,
+    "unique_scheme_codes": 37866,
+    "valid_rows": 37616272
   },
   "warnings": {}
 }
