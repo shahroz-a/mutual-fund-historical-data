@@ -4077,8 +4077,8 @@ date,scheme_code,scheme_name,nav
 2022-05-11,106366,UTI - FIIF Quarterly Interval Plan III,27.902
 2020-12-10,106367,UTI - FIIF Quarterly Interval Plan III,10.065
 2019-02-25,106368,UTI Fixed  Income Interval Fund ( Quarterly Interval Plan - III) - Inst Growth Plan,24.9465
-2026-12-23,106369,Sundaram Global Brand Theme-Equity Active FOF,31.1248
-2026-12-23,106370,Sundaram Global Brand Theme-Equity Active FOF,41.4152
+2026-12-24,106369,Sundaram Global Brand Theme-Equity Active FOF,31.3242
+2026-12-24,106370,Sundaram Global Brand Theme-Equity Active FOF,41.6806
 2008-08-26,106371,Birla Sun Life Fixed Term Plan - Series AA- INSTITUTIONAL GROWTH,10.9429
 2008-08-26,106372,Birla Sun Life Fixed Term Plan - Series AA - RETAIL GROWTH,10.8987
 2008-08-26,106373,Birla Sun Life Fixed Term Plan - Series AA - INSTITUTIONAL DIVIDEND,10.0
@@ -14337,8 +14337,8 @@ date,scheme_code,scheme_name,nav
 2026-12-24,119598,SBI Large Cap Fund,108.0422
 2016-07-22,119599,Sundaram Entertainment Opportunities Fund -Direct Plan - Growth Option,21.3857
 2016-07-22,119600,Sundaram Entertainment Opportunities Fund - Direct Plan - Dividend Option,15.6453
-2026-12-23,119601,Sundaram Global Brand Theme-Equity Active FOF,35.8583
-2026-12-23,119602,Sundaram Global Brand Theme-Equity Active FOF,45.9591
+2026-12-24,119601,Sundaram Global Brand Theme-Equity Active FOF,36.0890
+2026-12-24,119602,Sundaram Global Brand Theme-Equity Active FOF,46.2548
 2018-05-04,119603,Sundaram Gilt Fund - Direct Plan - Growth Option,27.6262
 2026-12-24,119604,SBI AGGRESSIVE HYBRID FUND,104.1509
 2026-12-24,119605,Aditya Birla Sun Life Gilt Fund,88.8884
@@ -32196,10 +32196,10 @@ date,scheme_code,scheme_name,nav
 2022-10-27,147720,SBI Fixed Maturity Plan (FMP) - Series 20 (1109 Days) - Direct Plan - Growth,12.2109
 2022-10-27,147721,SBI Fixed Maturity Plan (FMP) - Series 20 (1109 Days) - Regular Plan - Growth,12.1186
 2022-10-27,147722,SBI Fixed Maturity Plan (FMP) - Series 20(1109 Days) - Direct Plan - Income Distribution cum Capital Withdrawal Option (IDCW),12.2109
-2026-12-23,147724,Kotak Pioneer Fund,36.252
-2026-12-23,147725,Kotak Pioneer Fund,40.445
-2026-12-23,147727,Kotak Pioneer Fund,40.45
-2026-12-23,147728,Kotak Pioneer Fund,36.268
+2026-12-24,147724,Kotak Pioneer Fund,36.049
+2026-12-24,147725,Kotak Pioneer Fund,40.219
+2026-12-24,147727,Kotak Pioneer Fund,40.225
+2026-12-24,147728,Kotak Pioneer Fund,36.065
 2026-12-24,147729,Mahindra Manulife Ultra Short Term Fund,1121.7795
 2026-12-24,147730,Mahindra Manulife Ultra Short Term Fund,1000.9949
 2026-12-24,147731,Mahindra Manulife Ultra Short Term Fund,1547.5279
@@ -33263,8 +33263,8 @@ date,scheme_code,scheme_name,nav
 2026-09-23,149173,SBI Fixed Maturity Plan (FMP) - Series 50 (1843 Days),13.3326
 2026-09-23,149174,SBI Fixed Maturity Plan (FMP) - Series 50 (1843 Days),13.4420
 2026-09-23,149175,SBI Fixed Maturity Plan (FMP) - Series 50 (1843 Days),13.4420
-2026-12-23,149180,HDFC Developed World Overseas Equity Passive FOF,20.395
-2026-12-23,149181,HDFC Developed World Overseas Equity Passive FOF,19.913
+2026-12-24,149180,HDFC Developed World Overseas Equity Passive FOF,20.414
+2026-12-24,149181,HDFC Developed World Overseas Equity Passive FOF,19.931
 2026-12-24,149182,Kotak Multi Cap Fund,20.388
 2026-12-24,149183,Kotak Multi Cap Fund,18.737
 2026-12-24,149185,Kotak Multi Cap Fund,21.924
@@ -33649,10 +33649,10 @@ date,scheme_code,scheme_name,nav
 2026-12-24,149803,UTI BSE Sensex Index Fund,14.8705
 2026-12-24,149804,Navi Nifty Bank Index Fund,16.6196
 2026-12-24,149805,Navi Nifty Bank Index Fund,16.0226
-2026-12-22,149814,DSP Global Innovation Overseas Equity Omni FoF,19.4593
-2026-12-22,149815,DSP Global Innovation Overseas Equity Omni FoF,20.3319
-2026-12-22,149816,DSP Global Innovation Overseas Equity Omni FoF,20.3319
-2026-12-22,149817,DSP Global Innovation Overseas Equity Omni FoF,19.4593
+2026-12-23,149814,DSP Global Innovation Overseas Equity Omni FoF,19.6473
+2026-12-23,149815,DSP Global Innovation Overseas Equity Omni FoF,20.5288
+2026-12-23,149816,DSP Global Innovation Overseas Equity Omni FoF,20.5288
+2026-12-23,149817,DSP Global Innovation Overseas Equity Omni FoF,19.6473
 2024-11-18,149818,Sundaram Overnight Fund Unclaimed Redemption upto three years,1180.3624
 2024-11-18,149819,Sundaram Overnight Fund Unclaimed Redemption  beyond three years,1000.0
 2024-11-18,149820,Sundaram Overnight Fund Unclaimed IDCW beyond three years,1000.0
@@ -35183,7 +35183,7 @@ date,scheme_code,scheme_name,nav
 2026-12-24,151956,LIC MF Short Term Fund,12.8216
 2026-12-24,151959,LIC MF Short Term Fund,16.7946
 2026-12-24,151960,LIC MF Short Term Fund,16.7965
-2026-12-24,151961,LIC MF Gold Exchange Traded Fund,112.4489
+2026-12-28,151961,LIC MF Gold Exchange Traded Fund,111.7211
 2026-12-24,151973,LIC MF Gold ETF Fund of Fund,32.0439
 2026-12-24,151974,LIC MF Gold ETF Fund of Fund,33.9259
 2026-12-24,151986,LIC MF Medium to Long Term Fund,16.2075
@@ -36395,9 +36395,9 @@ date,scheme_code,scheme_name,nav
 2026-12-24,153327,Helios Mid Cap Fund,14.17
 2026-12-24,153328,Groww Nifty 200 ETF FOF,11.8474
 2026-12-24,153329,Groww Nifty 200 ETF,11.6147
-2026-12-24,153330,ANGEL ONE NIFTY TOTAL MARKET INDEX FUND,12.0592
-2026-12-24,153331,ANGEL ONE NIFTY TOTAL MARKET INDEX FUND,11.8964
-2026-12-24,153332,ANGEL ONE NIFTY TOTAL MARKET ETF,12.0738
+2026-12-28,153330,ANGEL ONE NIFTY TOTAL MARKET INDEX FUND,12.0931
+2026-12-28,153331,ANGEL ONE NIFTY TOTAL MARKET INDEX FUND,11.9288
+2026-12-28,153332,ANGEL ONE NIFTY TOTAL MARKET ETF,12.1077
 2026-12-24,153333,Edelweiss CRISIL IBX AAA Bond NBFC HFC Jun 2027 Index Fund,10.6961
 2026-12-24,153334,Edelweiss CRISIL IBX AAA Bond NBFC HFC Jun 2027 Index Fund,11.3726
 2026-12-24,153335,Edelweiss CRISIL IBX AAA Bond NBFC HFC Jun 2027 Index Fund,11.4133
@@ -36508,7 +36508,7 @@ date,scheme_code,scheme_name,nav
 2026-12-24,153448,Kotak Energy Opportunities Fund,10.407
 2026-12-24,153449,Kotak Energy Opportunities Fund,10.149
 2026-12-24,153450,Kotak Energy Opportunities Fund,10.149
-2026-12-27,153451,ANGEL ONE NIFTY 1D RATE LIQUID ETF - GROWTH,1092.9514
+2026-12-28,153451,ANGEL ONE NIFTY 1D RATE LIQUID ETF - GROWTH,1093.1224
 2026-12-24,153452,Groww Nifty 500 Momentum 50 ETF,11.0762
 2026-12-24,153453,Groww Nifty 500 Momentum 50 ETF FOF,10.9896
 2026-12-24,153454,Groww Nifty 500 Momentum 50 ETF FOF,11.0017
@@ -36579,9 +36579,9 @@ date,scheme_code,scheme_name,nav
 2026-12-24,153526,Groww Silver ETF FOF,14.5171
 2026-12-24,153527,Groww Silver ETF FOF,14.4245
 2026-12-24,153528,Groww Silver ETF FOF,14.4244
-2026-12-24,153529,ANGEL ONE NIFTY 50 INDEX FUND,10.4219
-2026-12-24,153530,ANGEL ONE NIFTY 50 INDEX FUND,10.3399
-2026-12-24,153531,ANGEL ONE NIFTY 50 ETF,10.4581
+2026-12-28,153529,ANGEL ONE NIFTY 50 INDEX FUND,10.4672
+2026-12-28,153530,ANGEL ONE NIFTY 50 INDEX FUND,10.3842
+2026-12-28,153531,ANGEL ONE NIFTY 50 ETF,10.5036
 2026-12-24,153532,Motilal Oswal Nifty 50 Equal Weight ETF,33.9786
 2026-12-24,153533,Samco Large & Mid Cap Fund,9.78
 2026-12-24,153534,Samco Large & Mid Cap Fund,10.01
@@ -36849,8 +36849,8 @@ date,scheme_code,scheme_name,nav
 2026-12-24,153824,Union Diversified Equity All Cap Active FOF,11.2626
 2026-12-24,153825,Union Diversified Equity All Cap Active FOF,11.2626
 2026-12-24,153826,ANGEL ONE GOLD ETF,11.6723
-2026-12-24,153827,ANGEL ONE GOLD ETF FOF,11.3238
-2026-12-24,153828,ANGEL ONE GOLD ETF FOF,11.2511
+2026-12-28,153827,ANGEL ONE GOLD ETF FOF,11.2749
+2026-12-28,153828,ANGEL ONE GOLD ETF FOF,11.2019
 2026-12-24,153829,Axis Nifty500 Quality 50 Index Fund,9.8610
 2026-12-24,153830,Axis Nifty500 Quality 50 Index Fund,9.7531
 2026-12-24,153831,SBI Dynamic Asset Allocation Active FoF,10.5316
@@ -36970,9 +36970,9 @@ date,scheme_code,scheme_name,nav
 2026-12-24,153952,Groww Nifty Midcap 150 Index Fund,9.9796
 2026-12-24,153953,Groww Nifty Midcap 150 Index Fund,9.9082
 2026-12-24,153954,Groww Nifty Midcap 150 Index Fund,9.9082
-2026-12-24,153955,ANGEL ONE NIFTY TOTAL MARKET MOMENTUM QUALITY 50 INDEX FUND,10.1978
-2026-12-24,153956,ANGEL ONE NIFTY TOTAL MARKET MOMENTUM QUALITY 50 INDEX FUND,10.2754
-2026-12-24,153957,ANGEL ONE NIFTY TOTAL MARKET MOMENTUM QUALITY 50 ETF,10.2837
+2026-12-28,153955,ANGEL ONE NIFTY TOTAL MARKET MOMENTUM QUALITY 50 INDEX FUND,10.1605
+2026-12-28,153956,ANGEL ONE NIFTY TOTAL MARKET MOMENTUM QUALITY 50 INDEX FUND,10.2386
+2026-12-28,153957,ANGEL ONE NIFTY TOTAL MARKET MOMENTUM QUALITY 50 ETF,10.2468
 2026-12-24,153958,HDFC BSE India Sector Leaders Index Fund,9.648
 2026-12-24,153959,HDFC BSE India Sector Leaders Index Fund,9.6997
 2026-12-24,153960,Axis Multi-Asset Omni FoF,10.8658
@@ -37191,8 +37191,8 @@ date,scheme_code,scheme_name,nav
 2026-12-24,154203,Bajaj Finserv Ultra Short to Short Term Fund,1043.1625
 2026-12-24,154204,Bajaj Finserv Ultra Short to Short Term Fund,1050.0423
 2026-12-24,154205,ANGEL ONE SILVER ETF,5.6995
-2026-12-24,154206,ANGEL ONE SILVER ETF FOF,5.1686
-2026-12-24,154207,ANGEL ONE SILVER ETF FOF,5.1475
+2026-12-28,154206,ANGEL ONE SILVER ETF FOF,5.105
+2026-12-28,154207,ANGEL ONE SILVER ETF FOF,5.0839
 2026-12-24,154208,Edelweiss Gold ETF Fund of Fund,7.7272
 2026-12-24,154209,Edelweiss Gold ETF Fund of Fund,7.6973
 2026-12-24,154210,TRUSTMF MID CAP FUND,12.52
@@ -37384,10 +37384,10 @@ date,scheme_code,scheme_name,nav
 2026-12-24,154408,Tata Multi Sector Passive FOF,10.2893
 2026-12-24,154409,Tata Multi Sector Passive FOF,10.2893
 2026-12-24,154410,Tata Multi Sector Passive FOF,10.2893
-2026-12-27,154413,Choice Overnight Fund,102.6131
-2026-12-27,154414,Choice Overnight Fund,100.1000
-2026-12-27,154415,Choice Overnight Fund,102.5602
-2026-12-27,154416,Choice Overnight Fund,100.1000
+2026-12-28,154413,Choice Overnight Fund,102.6296
+2026-12-28,154414,Choice Overnight Fund,100.1000
+2026-12-28,154415,Choice Overnight Fund,102.5764
+2026-12-28,154416,Choice Overnight Fund,100.1000
 2026-12-24,154417,ICICI Prudential Balanced Hybrid Fund,10.09
 2026-12-24,154418,ICICI Prudential Balanced Hybrid Fund,10.04
 2026-12-24,154419,ICICI Prudential Balanced Hybrid Fund,10.04
@@ -37554,7 +37554,7 @@ date,scheme_code,scheme_name,nav
 2026-12-24,154621,Edelweiss Ultra Short Term Fund,1020.4565
 2026-12-24,154622,Edelweiss Ultra Short Term Fund,1018.8329
 2026-12-24,154623,Edelweiss Ultra Short Term Fund,1020.4566
-2026-12-27,154624,Choice Overnight Fund,102.0727
+2026-12-28,154624,Choice Overnight Fund,102.0897
 2026-12-24,154625,quant Silver ETF,15.0027
 2026-12-24,154626,Mirae Asset BSE LargeMid (60:40) Stable Dividend 50 ETF,37.5145
 2026-12-24,154627,Axis Nifty Energy ETF,18.0894
@@ -37636,8 +37636,8 @@ date,scheme_code,scheme_name,nav
 2026-12-24,154733,Kotak Multi Sector Omni FOF,11.032
 2026-12-24,154734,Helios Balanced Advantage Fund,10.84
 2026-12-24,154735,Helios Balanced Advantage Fund,10.94
-2026-12-27,154736,LAKSHYA OVERNIGHT FUND,1014.7521
-2026-12-27,154737,LAKSHYA OVERNIGHT FUND,1014.4404
+2026-12-28,154736,LAKSHYA OVERNIGHT FUND,1014.9107
+2026-12-28,154737,LAKSHYA OVERNIGHT FUND,1014.5957
 2026-12-24,154738,Axis Nifty500 Low Volatility 50 Index Fund,10.6357
 2026-12-24,154739,Axis Nifty500 Low Volatility 50 Index Fund,10.6146
 2026-12-24,154740,ICICI Prudential Contra Fund,10.35
@@ -37733,8 +37733,8 @@ date,scheme_code,scheme_name,nav
 2026-12-24,154837,Mirae Asset Fixed Maturity Plan - Series VI- 3 to 6 Months,10.1165
 2026-12-24,154838,Axis Nifty EV & New Age Automotive Index Fund,10.2034
 2026-12-24,154839,Axis Nifty EV & New Age Automotive Index Fund,10.1919
-2026-12-24,154840,Choice Large & Mid Cap Fund,10.4636
-2026-12-24,154841,Choice Large & Mid Cap Fund,10.4879
+2026-12-28,154840,Choice Large & Mid Cap Fund,10.5400
+2026-12-28,154841,Choice Large & Mid Cap Fund,10.5664
 2026-12-24,154842,WhiteOak Capital Equity Savings Fund,12.105
 2026-12-24,154843,WhiteOak Capital Equity Savings Fund,11.790
 2026-12-24,154844,WhiteOak Capital Balanced Advantage Fund,16.291
