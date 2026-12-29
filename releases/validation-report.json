@@ -1,16 +1,16 @@
 {
-  "as_of": "2026-12-28",
+  "as_of": "2026-12-29",
   "files": [
     {
-      "date_max": "2026-12-28",
+      "date_max": "2026-12-29",
       "date_min": "2006-04-03",
       "exists": true,
       "invalid_rows": 0,
       "issues": {},
       "path": "data/latest.csv",
       "rows": 37881,
-      "sha256": "42eb2fe72724029baeeb5e8a118ea18d052e4b64aff7938dcd2c9b7b15fa58fb",
-      "size_bytes": 3080042,
+      "sha256": "6c7c238968b49956586d62f1c0d6a6ef84eef413b6475a7efb51971c6e0aad44",
+      "size_bytes": 3080112,
       "unique_scheme_codes": 37881,
       "valid_rows": 37881,
       "warnings": {}
@@ -106072,27 +106072,41 @@
       "invalid_rows": 0,
       "issues": {},
       "path": "data/Year/2026/12/28.csv",
-      "rows": 24,
-      "sha256": "c761ca89429cd47b11cd93c37d04cfd3418e21c7177ce1a58c798adbdd6590f7",
-      "size_bytes": 1420,
-      "unique_scheme_codes": 24,
-      "valid_rows": 24,
+      "rows": 8716,
+      "sha256": "ad73b804dd4dbc7c35c3953f6b5cd7c9bf1fd8fc67a2685fe7d2bcddd47312a0",
+      "size_bytes": 520609,
+      "unique_scheme_codes": 8716,
+      "valid_rows": 8716,
+      "warnings": {}
+    },
+    {
+      "date_max": "2026-12-29",
+      "date_min": "2026-12-29",
+      "exists": true,
+      "invalid_rows": 0,
+      "issues": {},
+      "path": "data/Year/2026/12/29.csv",
+      "rows": 47,
+      "sha256": "92c68fb780354c857d1d0fdc1170b252d4d9714734c547042880da436714cfe0",
+      "size_bytes": 2404,
+      "unique_scheme_codes": 47,
+      "valid_rows": 47,
       "warnings": {}
     }
   ],
-  "generated_at": "2026-12-28T15:40:55+00:00",
+  "generated_at": "2026-12-29T15:42:32+00:00",
   "issues": {},
   "status": "passed",
   "summary": {
-    "date_max": "2026-12-28",
+    "date_max": "2026-12-29",
     "date_min": "2006-04-01",
-    "files": 7577,
-    "historical_rows": 37597785,
+    "files": 7578,
+    "historical_rows": 37606524,
     "invalid_rows": 0,
     "latest_rows": 37881,
-    "rows": 37635666,
+    "rows": 37644405,
     "unique_scheme_codes": 37881,
-    "valid_rows": 37635666
+    "valid_rows": 37644405
   },
   "warnings": {}
 }
