@@ -1,27 +1,27 @@
 # Dataset Validation Report
 
-- Generated at: `2026-12-30T15:48:22+00:00`
-- Validation date: `2026-12-30`
+- Generated at: `2026-12-31T15:42:08+00:00`
+- Validation date: `2026-12-31`
 - Status: `passed`
 
 ## Summary
 
 | Metric | Value |
 | --- | --- |
-| Files | 7579 |
-| Total rows | 37653208 |
-| Valid rows | 37653208 |
+| Files | 7580 |
+| Total rows | 37661995 |
+| Valid rows | 37661995 |
 | Invalid rows | 0 |
-| Historical rows | 37615315 |
-| Latest rows | 37893 |
-| Unique scheme codes | 37893 |
-| Date range | 2006-04-01 to 2026-12-30 |
+| Historical rows | 37624096 |
+| Latest rows | 37899 |
+| Unique scheme codes | 37899 |
+| Date range | 2006-04-01 to 2026-12-31 |
 
 ## Files
 
 | File | Rows | Invalid | Unique schemes | Date range | SHA-256 |
 | --- | ---: | ---: | ---: | --- | --- |
-| data/latest.csv | 37893 | 0 | 37893 | 2006-04-03 to 2026-12-30 | `3e95c4349df5fe583e93c42dcd0c34bf200e347416b4b49c9d757b9018e99825` |
+| data/latest.csv | 37899 | 0 | 37899 | 2006-04-03 to 2026-12-31 | `071f8831169d89de0ab67b1e43407ffd0abd387ee3e3530f0fc245a8bc1d5c7f` |
 | data/Year/2006/04/01.csv | 82 | 0 | 82 | 2006-04-01 to 2006-04-01 | `b62ef71842f9cc29358819c6d45f5dddfc66640b1740ccc13ef6709643ca54d9` |
 | data/Year/2006/04/02.csv | 386 | 0 | 386 | 2006-04-02 to 2006-04-02 | `6534c09a9932610a0565c78756c5baf4671ae8e6af5952152fc0874a36d4b5bb` |
 | data/Year/2006/04/03.csv | 1738 | 0 | 1738 | 2006-04-03 to 2006-04-03 | `29f05f2152ab58a27d17eb8880685f6ecb4f63efb7cd236bf478b639664bc5b8` |
@@ -7599,7 +7599,8 @@
 | data/Year/2026/12/27.csv | 707 | 0 | 707 | 2026-12-27 to 2026-12-27 | `e247b72a0c0a06835992f6444246be8238331b85728f6c0627a3eb93aedf169f` |
 | data/Year/2026/12/28.csv | 8716 | 0 | 8716 | 2026-12-28 to 2026-12-28 | `ad73b804dd4dbc7c35c3953f6b5cd7c9bf1fd8fc67a2685fe7d2bcddd47312a0` |
 | data/Year/2026/12/29.csv | 8778 | 0 | 8778 | 2026-12-29 to 2026-12-29 | `ea0049bcf4d3d6ec2f11cf45e830c43701c064946bceb67623ec4897d2e678f4` |
-| data/Year/2026/12/30.csv | 48 | 0 | 48 | 2026-12-30 to 2026-12-30 | `cfc91023e813dd40b2183e61856e7babb322ea9f56a44458a26153344d0be823` |
+| data/Year/2026/12/30.csv | 8802 | 0 | 8802 | 2026-12-30 to 2026-12-30 | `1cedea011387d0095d5af49b57e117d868b2e3e6e54818348d96e72e6157f756` |
+| data/Year/2026/12/31.csv | 27 | 0 | 27 | 2026-12-31 to 2026-12-31 | `de3d36a556e43013efc19a84b52bb4d37ab32fca3ff6fcb3129f2ba3e3cbc31f` |
 
 ## Issues
 
